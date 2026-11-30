@@ -130,7 +130,12 @@ export function findDistrictSpawn(data,walkableHeight,destinations=[]){
 function* geometryWork(data,{region=validateData(data),materials={},nightUniform={value:0},officialAppearance=null}={}){
  validateData(data,region);
  const group=new THREE.Group();group.name='district-'+region;group.userData={region,rawBounds:[...data.bounds],coordinateTransform:'identity',fullAppearanceVerified:false};
- const walls=createFacadeMaterials(materials,nightUniform),roof=new THREE.MeshStandardMaterial({color:'#8a9391',roughness:.94}),road=applyBlenderRoadFinish(new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#959991',roughness:.72,normalScale:new THREE.Vector2(.28,.28)}),{shadeFill:nightUniform}),ground=new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#979c93',roughness:.96});
+ const walls=createFacadeMaterials(materials,nightUniform),roof=new THREE.MeshStandardMaterial({color:'#8a9391',roughness:.94}),ground=new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#979c93',roughness:.96});
+ // Draped road areas share the DEM surface; bias draw depth without moving the walkable geometry.
+ const road=applyBlenderRoadFinish(new THREE.MeshStandardMaterial({
+  ...materials.aerial_asphalt_01,color:'#959991',roughness:.72,normalScale:new THREE.Vector2(.28,.28),
+  polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-5,
+ }),{shadeFill:nightUniform});
  const buckets=new Map(),batches=new Map(),hepMaterials=new Map(),walkableObjects=[],officialGeometryStats={buildings:0,surfaces:0,degenerateSurfaces:0,roadAreas:0,roadSurfaces:0,degenerateRoadSurfaces:0,roads:0,terrainTriangles:0,inventedFacades:0};
  const cellAt=(x,z)=>[Math.floor(x/256),Math.floor(z/256)];
  const skyAppearance=region==='umeda'?createUmedaSkyAppearance():null;if(skyAppearance)group.add(skyAppearance.group);

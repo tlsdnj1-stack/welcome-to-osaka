@@ -2790,10 +2790,10 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 72164,
+      "bytes": 72344,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "45893b29e7aaf5f17a48e8878dfb3df96c0f1918bf433fef2ba1b3794652a3ea",
+      "sha256": "83dd072fc8ad49bb7c5dfb4cd3fec610af06ca67b76cf5b18a333f26ddb136a7",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2819,8 +2819,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "osaka-landmark-signs",
-  "liveRevision": "8fd8e9a3d1d6a033c95c61bafb40e69294b1c64469229b6008102812a0a8bedf",
+  "liveBuilding": "osaka-landmark-signs-road-fix",
+  "liveRevision": "17ecc25113921b82077947409e755a1e59796a24404c813c7ceb7f2872be21f6",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
