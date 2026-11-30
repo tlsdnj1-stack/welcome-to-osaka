@@ -1,4 +1,5 @@
 import * as THREE from './assets/vendor/three/build/three.module.js';
+import {blenderKitGeometry} from './assets/namba-map/street-furniture/blender-kit.mjs';
 
 export function facadeAnchor(building,direction,pin=building?.center){
  if(!building||!pin)throw new Error('공식 점포 건물이나 위치가 없어');
@@ -89,8 +90,31 @@ export function createImaiStorefront(){
 
 export function createKinryuStorefront(){
  const {group,box,rod,add,finish}=kit('kinryu-storefront');const obstacles=[];
- box('dark',8.15,2.8,.06,0,1.4,.14);
- box('red',8.25,.4,1.35,0,3.02,.54);box('steel',8.32,.045,.07,0,3.23,1.23);
+ const blenderParts=['kinryuCanopy','counterEdge','ramenBowl'];
+ const parts=Object.fromEntries(blenderParts.map(name=>[name,blenderKitGeometry(name).clone()]));
+ add(parts.kinryuCanopy,'red',0,3.08,.51).scale.set(8.25,1,1);
+ box('steel',8.32,.045,.07,0,2.98,1.24);
+ box('dark',8.15,2.72,.06,0,1.4,.06);
+ for(const x of [-2.36,2.14]){
+  box('wood',3.68,2.08,.045,x,1.48,.13);
+  box('dark',3.46,1.17,.052,x,1.66,.17);
+  box('steel',3.50,.08,.24,x,1.04,.26);
+  for(const dx of [-1.69,-.56,.56,1.69])box('steel',.038,1.19,.085,x+dx,1.65,.22);
+  for(const dx of [-1.20,0,1.18]){
+   box('cream',.55,.41,.018,x+dx,2.46,.22);
+   for(const y of [2.39,2.46,2.53])box('red',.36,.021,.022,x+dx,y,.238);
+  }
+ }
+ add(parts.counterEdge,'wood',-.65,.96,.42).scale.set(5.95,.10,.44);
+ for(const x of [-3.15,-2.54,-1.12,-.59,.7,1.07]){
+  add(parts.ramenBowl,'cream',x,1.01,.48).scale.setScalar(.17);
+  add(new THREE.CylinderGeometry(.082,.082,.016,14),'bamboo',x,1.077,.48);
+ }
+ for(const x of [-2.86,-1.44,.57,2.64]){
+  rod('steel',[x,2.66,.65],[x,2.83,.65],.016);
+  add(new THREE.CylinderGeometry(.105,.15,.11,16),'dark',x,2.605,.65);
+  add(new THREE.SphereGeometry(.057,12,8),'warm',x,2.54,.65);
+ }
  for(const x of[-4.05,0,4.05])box('red',.13,3.15,.18,x,1.58,.86);
  box('red',8.15,.62,.15,0,.36,.3);
  for(const [x,z] of[[-2.5,1.1],[.2,1.1],[2.7,.9]]){
@@ -107,5 +131,5 @@ export function createKinryuStorefront(){
  box('red',.88,4.1,.36,3.37,5.4,.48);
  box('steel',.035,4.12,.03,2.91,5.4,.68);box('steel',.035,4.12,.03,3.83,5.4,.68);
  for(const x of[-3,-1.8,-.6,.6,1.8,3])add(new THREE.SphereGeometry(.045,8,5),'warm',x,2.77,1.02);
- group.userData.obstacles=obstacles;return finish();
+ group.userData.obstacles=obstacles;group.userData.blenderParts=blenderParts;return finish();
 }

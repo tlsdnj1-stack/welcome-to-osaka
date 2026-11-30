@@ -9,7 +9,7 @@ export function blenderKitGeometry(name){
   geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
   geometry.setIndex(indices);
   geometry.computeVertexNormals();
-  if(name==='quayStone'||name==='crabCarapace'){
+  if(['quayStone','crabCarapace','crabClaw','crabLeg','kinryuCanopy'].includes(name)){
    const uv=new Float32Array(positions.length/3*2);
    for(let i=0;i<positions.length/3;i++){uv[2*i]=positions[3*i]+.5;uv[2*i+1]=positions[3*i+(name==='quayStone'?2:1)]+.5;}
    geometry.setAttribute('uv',new THREE.BufferAttribute(uv,2));

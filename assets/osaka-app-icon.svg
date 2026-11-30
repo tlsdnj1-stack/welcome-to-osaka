@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Dotonbori at dusk: a coral sun above Ebisubashi and its reflection">
+  <defs>
+    <linearGradient id="night" x2=".22" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#231839"/>
+      <stop offset=".46" stop-color="#191e3b"/>
+      <stop offset="1" stop-color="#122e43"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffae67"/>
+      <stop offset=".58" stop-color="#ff765d"/>
+      <stop offset="1" stop-color="#e94769"/>
+    </linearGradient>
+    <linearGradient id="river" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#22465a"/>
+      <stop offset="1" stop-color="#142c40"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="72" y="72" width="880" height="880" rx="202"/></clipPath>
+  </defs>
+  <rect x="66" y="84" width="892" height="884" rx="209" fill="#100f26" opacity=".48"/>
+  <g clip-path="url(#tile)">
+    <path fill="url(#night)" d="M72 72h880v880H72z"/>
+    <circle cx="512" cy="432" r="248" fill="#ff6a68" opacity=".09"/>
+    <circle cx="512" cy="432" r="209" fill="#ff6a68" opacity=".17"/>
+    <circle cx="512" cy="432" r="176" fill="url(#sun)"/>
+    <path d="M365 493h294m-265 31h236m-198 31h160" stroke="#32203a" stroke-width="8" opacity=".34"/>
+    <path fill="#323251" d="M72 469h67V371h42v-45h87v157h59v68H72zm880-47h-77v-66h-57v-66h-80v179h-61v82h275z"/>
+    <path fill="#242640" d="M72 475h64v-48h80v84h103v92H72zm880-22h-60v-55h-83v98h-113v107h256z"/>
+    <path d="M249 346h-36v110h36zm563 27h-33v89h33z" fill="#351f44" stroke="#ee6387" stroke-width="6"/>
+    <path d="M225 368h12m-12 24h12m-12 24h12m553-13h9m-9 23h9m-9 23h9" stroke="#ffb095" stroke-width="6" stroke-linecap="round"/>
+    <path d="M282 516h33m-175-57h41m-41 27h41m708-14h30m-134 44h62m-122 12h32" stroke="#86d5c3" stroke-width="7" stroke-linecap="round" opacity=".78"/>
+    <path d="M72 594h880v358H72z" fill="url(#river)"/>
+    <path d="M72 694l203-62 72 18-275 133zm880 0l-203-62-72 18 275 133z" fill="#203141"/>
+    <path d="M96 611l125-27 111-31 113-15h134l113 15 111 31 125 27" fill="none" stroke="#100f28" stroke-width="74"/>
+    <path d="M96 600l125-27 111-31 113-15h134l113 15 111 31 125 27" fill="none" stroke="#6acebf" stroke-width="21"/>
+    <path d="M96 582l125-27 111-31 113-15h134l113 15 111 31 125 27" fill="none" stroke="#dcf4da" stroke-width="8" stroke-linecap="round"/>
+    <path d="M221 556v18m53-32v17m58-34v16m56-23v16m57-24v17m67-17v17m67-17v17m57-9v16m56-9v16m58 1v17m53-3v18" stroke="#8ee2c9" stroke-width="6"/>
+    <path d="M375 633h274m-238 37h202m-257 37h312m-237 37h162m-118 41h74" fill="none" stroke="#ff876b" stroke-width="10" stroke-linecap="round" opacity=".94"/>
+    <path d="M226 656h68m441 9h72m-584 69h111m365 15h102m-510 51h123m196 17h156m-412 38h204" fill="none" stroke="#72ccbf" stroke-width="7" stroke-linecap="round" opacity=".67"/>
+    <path d="M504 822h34m-112 15h63m61 22h57" stroke="#f95e84" stroke-width="7" stroke-linecap="round" opacity=".76"/>
+  </g>
+  <rect x="74" y="74" width="876" height="876" rx="200" fill="none" stroke="#f9d1d7" stroke-opacity=".15" stroke-width="4"/>
+</svg>

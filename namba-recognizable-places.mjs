@@ -49,6 +49,8 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
  for(const x of [-3.97,2.17])box(kinryu,.038,2.92,.035,x,5.48,.281,kinryuTrim);
  const kinryuLamp=new THREE.PointLight('#ffc385',0,7,2);
  kinryuLamp.name='kinryu-sign-wash';kinryuLamp.position.set(-.85,4.13,2.15);kinryu.add(kinryuLamp);
+ const kinryuCounterLight=new THREE.PointLight('#ffbc76',0,5,2);
+ kinryuCounterLight.name='kinryu-counter-light';kinryuCounterLight.position.set(-.52,2.14,1.23);kinryu.add(kinryuCounterLight);
  const kinryuStorefront=createKinryuStorefront();kinryu.add(kinryuStorefront,createKinryuDragon());
  const ib=data.buildings.find(b=>b.osmId===222964052),imf=facadeAnchor(ib,-1);
  const imai=pose(createImaiStorefront(),imf,ground(imf.x+imf.nx*.5,imf.z+imf.nz*.5));imai.scale.x=Math.min(1,imf.len/5.5);
@@ -124,7 +126,7 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
    kani,kani.userData.charcoalBanner,.76,5.9,{}));
  let night=false;
  const textureErrors=[];
-    const setNight=value=>{night=Boolean(value);kinryuTrim.emissiveIntensity=night?1.04:.09;kinryuLamp.intensity=night?17:0;for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
+    const setNight=value=>{night=Boolean(value);kinryuTrim.emissiveIntensity=night?1.04:.09;kinryuLamp.intensity=night?17:0;kinryuCounterLight.intensity=night?7:0;for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
  root.userData={places,labels,obstacles,decoratedBuildingIds:[...buildingIds],assetPaths:Object.values(appearanceAssetMap),textureErrors,photoFacades,expandedSignage,groundShops,ebisuFrontages,glicoThreeDetails,setNight,update(seconds,night){if(!Number.isFinite(seconds))return;kani.userData.update(seconds);glicoThreeDetails.userData.update(seconds,night);donki.userData.update(seconds,night);},
   async loadTextures(loader){
    textureErrors.length=0;const cache=new Map();

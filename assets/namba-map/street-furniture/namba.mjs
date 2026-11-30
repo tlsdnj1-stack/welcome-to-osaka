@@ -6087,18 +6087,6 @@ export const furniture = {
    ]
   },
   {
-   "x": 10.37,
-   "z": 28.88,
-   "headings": [
-    1.7245,
-    3.1163
-   ],
-   "roadGmlIds": [
-    "tran_75db2c0f-69f5-4bf6-a158-ab0b485b9e32",
-    "tran_70094e7f-0422-40c6-85d6-7e0b5c4efe55"
-   ]
-  },
-  {
    "x": 4.47,
    "z": 128.62,
    "headings": [
@@ -7763,16 +7751,6 @@ export const furniture = {
    "offsetSeconds": 35
   },
   {
-   "x": 15.71,
-   "z": 30.68,
-   "rot": 1.7245,
-   "junctionRank": 3,
-   "walkSeconds": 10,
-   "blinkSeconds": 4,
-   "redSeconds": 55,
-   "offsetSeconds": 60
-  },
-  {
    "x": 9.6,
    "z": 130.94,
    "rot": 1.6262,
@@ -8554,13 +8532,6 @@ export const furniture = {
    "rot": 4.7356,
    "text": "とまれ",
    "junctionRank": 2
-  },
-  {
-   "x": 3.45,
-   "z": 29.95,
-   "rot": 1.7245,
-   "text": "とまれ",
-   "junctionRank": 3
   },
   {
    "x": -2.52,
@@ -46277,34 +46248,6 @@ export const furniture = {
    "rot": 1.5455,
    "len": 7.2,
    "junctionRank": 2
-  },
-  {
-   "x": 3.84,
-   "z": 29.89,
-   "rot": 0.1537,
-   "len": 7.2,
-   "junctionRank": 3
-  },
-  {
-   "x": 16.89,
-   "z": 27.87,
-   "rot": 0.1537,
-   "len": 7.2,
-   "junctionRank": 3
-  },
-  {
-   "x": 10.2,
-   "z": 35.48,
-   "rot": 1.5455,
-   "len": 7.2,
-   "junctionRank": 3
-  },
-  {
-   "x": 10.53,
-   "z": 22.28,
-   "rot": 1.5455,
-   "len": 7.2,
-   "junctionRank": 3
   },
   {
    "x": -2.12,

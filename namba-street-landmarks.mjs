@@ -13,7 +13,7 @@ function kit(name,extraColors={}){
  function rod(key,a,b,r1=.06,r2=r1){const p=new THREE.Vector3(...a),q=new THREE.Vector3(...b),d=q.clone().sub(p);const m=add(new THREE.CylinderGeometry(r2,r1,d.length(),10),key,...p.add(q).multiplyScalar(.5).toArray());m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());return m;}
  function curve(key,points,r=.06){const path=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p))),g=new THREE.TubeGeometry(path,12,r,7,false),p=g.attributes.position;for(let i=0;i<p.count;i++){const t=Math.floor(i/8)/12,c=path.getPointAt(t),v=new THREE.Vector3().fromBufferAttribute(p,i).sub(c).multiplyScalar(1-t*.8).add(c);p.setXYZ(i,v.x,v.y,v.z);}g.computeVertexNormals();return add(g,key);}
  function finish(bones=[]){
-  group.updateMatrixWorld(true);const buckets=new Map();for(const m of group.children){const g=m.geometry.index?m.geometry.toNonIndexed():m.geometry.clone();g.applyMatrix4(m.matrixWorld);if(!buckets.has(m.material))buckets.set(m.material,{position:[],normal:[],uv:[],joints:[],parts:[]});const b=buckets.get(m.material),count=g.attributes.position.count,joint=m.userData.joint??0;b.parts.push({name:m.name||name+'-part',start:b.position.length/3,count,joint});for(const key of ['position','normal','uv'])b[key].push(...g.attributes[key].array);if(bones.length)for(let i=0;i<count;i++)b.joints.push(joint,0,0,0);g.dispose();m.geometry.dispose();}group.clear();
+   group.updateMatrixWorld(true);const buckets=new Map();for(const m of group.children){const g=m.geometry.index?m.geometry.toNonIndexed():m.geometry.clone();g.applyMatrix4(m.matrixWorld);if(!buckets.has(m.material))buckets.set(m.material,{position:[],normal:[],uv:[],joints:[],parts:[]});const b=buckets.get(m.material),count=g.attributes.position.count,joint=m.userData.joint??0;b.parts.push({name:m.name||name+'-part',start:b.position.length/3,count,joint,sourceGeometry:m.geometry.name});for(const key of ['position','normal','uv'])b[key].push(...g.attributes[key].array);if(bones.length)for(let i=0;i<count;i++)b.joints.push(joint,0,0,0);g.dispose();m.geometry.dispose();}group.clear();
   for(const [material,b] of buckets){const g=new THREE.BufferGeometry();for(const key of ['position','normal','uv'])g.setAttribute(key,new THREE.Float32BufferAttribute(b[key],key==='uv'?2:3));g.userData.parts=b.parts;if(bones.length){g.setAttribute('skinIndex',new THREE.Uint16BufferAttribute(b.joints,4));const weights=new Float32Array(b.joints.length);for(let i=0;i<weights.length;i+=4)weights[i]=1;g.setAttribute('skinWeight',new THREE.BufferAttribute(weights,4));}const mesh=bones.length?new THREE.SkinnedMesh(g,material):new THREE.Mesh(g,material);mesh.castShadow=true;mesh.receiveShadow=true;group.add(mesh);}
   // 관절 회전 중에도 끝부분의 광선 검사·컬링 경계를 보존해.
   if(bones.length){group.children[0].add(bones[0]);group.updateMatrixWorld(true);const skeleton=new THREE.Skeleton(bones);for(const mesh of group.children){mesh.bind(skeleton);mesh.computeBoundingSphere();mesh.boundingSphere.radius+=.25;}}
@@ -22,8 +22,16 @@ function kit(name,extraColors={}){
  return {group,box,oval,rod,curve,add,finish};
 }
 export function createKaniStorefront(width=14.5){
- const {group,box,oval,rod,curve,add,finish}=kit('kani-honten',{red:'#ba3728',lightRed:'#d65336',lantern:'#bf301c'});
+ const {group,box,oval,rod,curve,add,finish}=kit('kani-honten',{red:'#b1362a',lightRed:'#d45238',lantern:'#bb301d'});
  const fixed=new THREE.Bone(),bones=[fixed],motions=[];fixed.name='kani-fixed';
+ const legGeometry=blenderKitGeometry('crabLeg').clone(),jawGeometry=blenderKitGeometry('crabClaw').clone();
+ function armour(a,b,radius,depth=1){
+  const p=new THREE.Vector3(...a),q=new THREE.Vector3(...b),axis=q.clone().sub(p);
+  const m=add(legGeometry,'red',...p.lerp(q,.5).toArray());
+  m.name='kani-leg-armour';m.scale.set(radius,axis.length(),radius*depth);
+  m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),axis.normalize());
+  return m;
+ }
  function jointSince(start,pivot,side,index,claw=false){const bone=new THREE.Bone();bone.name='kani-joint-'+side+'-'+index;bone.position.fromArray(pivot);fixed.add(bone);const joint=bones.length;bones.push(bone);for(const mesh of group.children.slice(start))mesh.userData.joint=joint;motions.push({bone,side,index,claw});}
  box('cream',width,11.3,.1,0,5.65,.04);
  // 写真の縦リブ、柱・梁、薄い瓦端。一般窓をこの面に重ねない。
@@ -34,7 +42,8 @@ export function createKaniStorefront(width=14.5){
  for(const x of[-width*.32,-1.55,1.55,width*.32])box('salmon',.24,2.8,.3,x,1.4,.4).name='kani-entry-frame';
  for(const s of[-1,1]){box('glass',1.34,2.25,.10,s*.74,1.2,.26).name='kani-glazed-door';for(const y of[.12,2.32])box('frame',1.42,.055,.10,s*.74,y,.35);box('frame',.065,2.25,.10,s*1.43,1.2,.35);rod('frame',[s*.17,.95,.43],[s*.17,1.55,.43],.025);}
  box('white',width-.15,.83,.43,0,3.3,.49);box('red',width,.13,.74,0,2.84,.62);
- const canopy=box('warm',width-.2,.10,1.12,0,2.7,.88);canopy.rotation.x=.1;box('warm',width-.2,.16,.08,0,2.56,1.42);
+ const canopy=add(blenderKitGeometry('kinryuCanopy').clone(),'red',0,2.77,.80);
+ canopy.scale.set(width-.2,.63,.92);box('red',width-.2,.06,.08,0,2.63,1.46);
  const lantern=new THREE.BufferGeometry();
  lantern.setAttribute('position',new THREE.Float32BufferAttribute(paperLantern[0],3));
  lantern.setAttribute('uv',new THREE.Float32BufferAttribute(new Float32Array(paperLantern[0].length/3*2),2));
@@ -42,8 +51,8 @@ export function createKaniStorefront(width=14.5){
  let lanternGlow;
  for(let i=0;i<10;i++){
   const x=-width*.42+i*width*.84/9;
-  const light=add(lantern,'lantern',x,2.43,1.21);light.scale.set(.29,.255,.29);light.name='kani-red-paper-lantern';
-  lanternGlow=light.material;rod('frame',[x,2.57,1.21],[x,2.63,1.21],.031);
+  const light=add(lantern,'lantern',x,2.40,1.34);light.scale.set(.29,.27,.29);light.name='kani-red-paper-lantern';
+  lanternGlow=light.material;rod('frame',[x,2.52,1.34],[x,2.64,1.34],.026);
  }
  lanternGlow.emissive.set('#ff672a');lanternGlow.userData.nightDriven=true;
  for(let i=0;i<12;i++)box('cream',width*.075,.62,.055,-width*.44+i*width*.08,2.22,1.12).name='kani-noren-panel';
@@ -60,21 +69,33 @@ export function createKaniStorefront(width=14.5){
  carapace.scale.set(1.05,1.26,.48);carapace.name='kani-crab-shell';
  oval('red',[.59,.49,.21],[0,7.25,1.23]).name='kani-crab-crown';
  // 돌기 중심을 타원체 앞면에 맞춰야 갑각 내부에 묻히지 않아.
- for(let row=0;row<7;row++)for(let j=0;j<9;j++){const x=(j-4)*.19,y=6.12+row*.22,q=(x/1.05)**2+((y-6.8)/1.26)**2;if(q<.80)oval('lightRed',[.045,.042,.038],[x,y,1.05+.48*Math.sqrt(1-q)+.012]).name='kani-shell-nodule';}
+ const noduleGeometry=new THREE.SphereGeometry(1,7,4);
+ for(let i=0;i<61;i++){
+  const r=Math.sqrt((i+.5)/61)*.89,angle=i*2.39996,x=1.03*r*Math.cos(angle),dy=1.22*r*Math.sin(angle);
+  const d=.030+.024*(.5+.5*Math.sin(i*3.82));
+  const nodule=add(noduleGeometry,i%4?'red':'lightRed',x,6.8+dy,1.05+.48*Math.sqrt(1-r*r)+.024);
+  nodule.scale.set(d,d*.86,d*.72);nodule.name='kani-shell-nodule';
+ }
  for(const s of[-1,1]){
   rod('red',[s*.25,7.55,1.22],[s*.31,7.87,1.38],.07,.05);oval('dark',[.09,.11,.075],[s*.31,7.91,1.40]);
   for(let leg=0;leg<4;leg++){
    const y=7.2-leg*.50,a=[s*.75,7.18-leg*.34,1.03],b=[s*(2.45+(.12*leg)),y+.58-leg*.08,1.00],c=[s*(3.20+(.06*leg)),y+.18-leg*.16,.74];
    const start=group.children.length;
-   rod('red',a,b,.18,.11);oval('cream',[.115,.12,.12],b);rod('red',b,c,.10,.025);
+    const upper=armour(a,b,.188,1.06);upper.material.roughness=.34;
+    oval('lightRed',[.138,.128,.129],b);
+    const tip=b.map((v,i)=>v*.19+c[i]*.81);
+    armour(b,tip,.105);curve('red',[b,tip,c],.075);
    jointSince(start,a,s,leg);
   }
-  const start=group.children.length,a=[s*.78,7.64,1.12],b=[s*1.87,8.10,1.31],c=[s*1.72,8.73,1.45];rod('red',a,b,.18,.14);oval('cream',[.15,.15,.13],b);rod('red',b,c,.14,.23);
-  oval('lightRed',[.40,.26,.23],[s*1.46,8.91,1.48],s*.5);
-  const upper=new THREE.Shape();upper.moveTo(s*1.58,8.89);upper.bezierCurveTo(s*1.61,9.25,s*.93,9.48,s*.37,9.13);upper.bezierCurveTo(s*.78,9.18,s*1.16,8.99,s*1.58,8.89);upper.closePath();
-  const lower=new THREE.Shape();lower.moveTo(s*1.55,8.85);lower.bezierCurveTo(s*1.21,8.65,s*.70,8.87,s*.40,9.08);lower.bezierCurveTo(s*.89,8.97,s*1.14,9.03,s*1.55,8.85);lower.closePath();
-  for(const shape of[upper,lower])add(new THREE.ExtrudeGeometry(shape,{depth:.18,bevelEnabled:true,bevelThickness:.035,bevelSize:.035,bevelSegments:2,curveSegments:16}),'red',0,0,1.48).name='kani-crab-claw';
-  curve('cream',[[s*1.32,8.94,1.70],[s*.88,9.04,1.70],[s*.42,9.10,1.69]],.047);
+   const start=group.children.length,a=[s*.78,7.64,1.12],b=[s*1.87,8.10,1.31],c=[s*1.66,8.82,1.52];
+   armour(a,b,.21);oval('lightRed',[.155,.15,.144],b);armour(c,b,.235,1.12);
+   oval('red',[.41,.29,.26],[s*1.47,8.96,1.53],s*.5);
+   for(const [y,angle,size,isLower] of [[9.13,.035,1.25,false],[8.84,.20,1.18,true]]){
+    const jaw=add(jawGeometry,'red',s*1.56,y,1.55,0,s>0?Math.PI:0,0);
+    if(isLower)jaw.rotateX(Math.PI);
+    jaw.rotateOnWorldAxis(new THREE.Vector3(0,0,1),-s*angle);
+    jaw.scale.set(size,isLower?.90:1.12,1.20);jaw.name='kani-crab-claw';
+   }
   jointSince(start,a,s,4,true);
  }
  finish(bones);const entry=new THREE.PointLight('#ffe0b1',0,6,2);entry.name='kani-entry-light';entry.position.set(0,1.7,.7);group.children[0].add(entry);const lights=[];for(const x of[-2.6,2.6]){const light=new THREE.SpotLight('#fff0dc',0,17,.70,.55,2);light.name='kani-front-floodlight';light.position.set(x,10.8,3.8);light.target.position.set(x*.5,6.6,1.0);group.children[0].add(light,light.target);lights.push(light);}

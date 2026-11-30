@@ -19,6 +19,7 @@ import {loadDistrictMaruhachiFrontage} from './assets/namba-map/mitejima-maruhac
 export {loadDistrictMaruhachiFrontage};
 import {loadDistrictUmedaSkyTowerFaces} from './assets/namba-map/umeda-sky-tower-faces/loader.mjs';
 import {createUmedaReferenceDetails} from './osaka-umeda-reference.mjs';
+import {createBlenderFacades} from './osaka-blender-facade.mjs';
 export {loadDistrictUmedaSkyTowerFaces};
 
 const names={umeda:REGIONS.umeda,misenjima:REGIONS.misenjima};
@@ -540,7 +541,19 @@ export async function startDistrict({region,data,release}){
      ...(storeSignage?.children??[]).map(mesh=>mesh.userData.buildingGmlId).filter(Boolean),
     ],surfaceMaterials:materials,
    }):null;
-   if(frontages)scene.add(frontages);
+    if(frontages)scene.add(frontages);
+    const blenderFacades=createBlenderFacades(data.buildings,{
+     excludeBuildingIds:[
+      ...(region==='umeda'?umedaDedicatedExteriors:[]),
+      ...Object.entries(officialAppearance?.stats.byBuilding??{}).filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id),
+     ],
+     excludeSurfaceIds:[
+      ...(postOfficeSides?.userData.appliedSourceIds??[]),
+      ...(resonaFascia?.userData.applied?[resonaFascia.userData.sourceId]:[]),
+      ...(maruhachiFrontage?.userData.appliedSourceIds??[]),
+     ],
+    });
+    scene.add(blenderFacades);
    const [x0,z0,x1,z1]=data.bounds,cx=(x0+x1)/2,cz=(z0+z1)/2,span=Math.max(x1-x0,z1-z0);
    camera=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.1,span*6);
    renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;document.body.prepend(renderer.domElement);
@@ -640,7 +653,7 @@ export async function startDistrict({region,data,release}){
    for(const b of get('views').querySelectorAll('[data-view]'))b.onclick=()=>setView(b.dataset.view);get('timeBtn').onclick=()=>{setNight(!night);writeMapNight(night);};get('langBtn').onclick=()=>{lang=lang==='ko'?'ja':'ko';syncText();};get('sourceToggle').onclick=()=>{get('sourcePanel').hidden=!get('sourcePanel').hidden;};
   function resize(){camera.aspect=innerWidth/innerHeight;setFov();renderer.setSize(innerWidth,innerHeight,false);}addEventListener('resize',resize);
      let signFrame=0;
-     function render(time=0){const dt=Math.max(0,Math.min(.25,time-previousFrame));previousFrame=time;exploration.step(dt);if(!exploration.walking)controls.update();mapSky.update(camera,time);get('needle').style.transform='rotate('+(-controls.getAzimuthalAngle()*180/Math.PI)+'deg)';renderer.render(scene,camera);if(signDisplay&&view==='walk'&&(signFrame^=1))signDisplay.update();}
+     function render(time=0){const dt=Math.max(0,Math.min(.25,time-previousFrame));previousFrame=time;exploration.step(dt);if(!exploration.walking)controls.update();blenderFacades.userData.update(camera.position);mapSky.update(camera,time);get('needle').style.transform='rotate('+(-controls.getAzimuthalAngle()*180/Math.PI)+'deg)';renderer.render(scene,camera);if(signDisplay&&view==='walk'&&(signFrame^=1))signDisplay.update();}
    const api={publicRelease:true,independentRegion:region,release,data,scene,camera,renderer,controls,exploration,setNight,get night(){return night;},get language(){return lang;},get view(){return view;},walkableHeight,terrainHeight,walkableObjects,officialGeometryStats,skyAppearance:built.skyAppearance,officialAppearance:built.officialAppearance,storefronts,postOffice,postOfficeSides,resona,resonaFascia,station,stationExit1,stationLining,storeSignage,frontages,streetFurniture,hankyuExterior,hankyuGroundFrontage,skyFacade,skyTowerFaces,donkiFrontage,maruhachiFrontage,appearanceFailures,music,views,setView,travelTo,render,spawn,registry};window.__namba=api;
    setNight(readMapNight());startWalking();resize();render(0);await renderer.compileAsync(scene,camera);renderer.setAnimationLoop(t=>{try{render(t/1000);}catch(error){fail(error);}});status.hidden=true;return api;
  }catch(error){fail(error);throw error;}

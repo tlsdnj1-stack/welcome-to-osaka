@@ -4,8 +4,9 @@ import {blenderKitGeometry} from './assets/namba-map/street-furniture/blender-ki
 // 사진에서 보이는 정면을 재구성해. 뒷면·두께·세부 치수는 추정이고 측량 모델은 아니야.
 export function createKinryuDragon(){
  const group=new THREE.Group();group.name='kinryu-dragon';
- const colors={skin:'#39594c',scaleA:'#50745e',scaleB:'#79865a',belly:'#b39a56',rim:'#897348',bone:'#ded4aa',iris:'#668b88',dark:'#252a20',orb:'#c63324'};
- const materials=Object.fromEntries(Object.entries(colors).map(([name,color])=>{const m=new THREE.MeshStandardMaterial({color,roughness:name==='orb'?.33:.54,metalness:['belly','rim'].includes(name)?.28:.04});m.name='kinryu-dragon-'+name;return [name,m];}));
+ const colors={skin:'#315a4c',scaleA:'#416d58',scaleB:'#71815a',belly:'#9f8346',rim:'#726237',bone:'#ded4aa',iris:'#426c72',dark:'#20251d',orb:'#c63520'};
+ const bronze=new Set(['skin','scaleA','scaleB','belly','rim']);
+ const materials=Object.fromEntries(Object.entries(colors).map(([name,color])=>{const m=new THREE.MeshStandardMaterial({color,roughness:name==='orb'?.33:.46,metalness:bronze.has(name)?.25:.04});m.name='kinryu-dragon-'+name;return [name,m];}));
  const bumpBytes=new Uint8Array(128*128);for(let y=0;y<128;y++)for(let x=0;x<128;x++)bumpBytes[y*128+x]=Math.round(128+29*Math.sin(x*.73+y*.19)+18*Math.sin(y*1.1-x*.31));
  const bump=new THREE.DataTexture(bumpBytes,128,128,THREE.RedFormat);bump.wrapS=bump.wrapT=THREE.RepeatWrapping;bump.magFilter=bump.minFilter=THREE.LinearFilter;bump.needsUpdate=true;for(const key of ['skin','scaleA','scaleB','belly','rim']){materials[key].bumpMap=bump;materials[key].bumpScale=.006;}
  const parts=[];
@@ -57,9 +58,10 @@ export function createKinryuDragon(){
   if(row%2===0){const a=p.clone().addScaledVector(n,r*.82),tip=p.clone().addScaledVector(n,r+.23).addScaledVector(tangent,.08);curveTube([a.toArray(),a.clone().lerp(tip,.5).addScaledVector(b,-.025).toArray(),tip.toArray()],'rim',.065,7,6,.04);}
  }
  const head=[-2.75,5.7,1.05];
- loft([[.5,.11,.22,.26],[.22,.1,.4,.36],[-.18,.02,.33,.34],[-.55,-.11,.18,.29],[-1,-.14,.12,.24],[-1.25,-.1,.09,.2]],'skin',head);
+ const blenderParts=['kinryuUpperJaw','kinryuLowerJaw'];
+ add(blenderKitGeometry(blenderParts[0]).clone(),'skin',head);
  loft([[.14,-.25,.11,.25],[-.35,-.35,.15,.27],[-.85,-.38,.13,.24],[-1.13,-.29,.07,.17]],'dark',head);
- loft([[.16,-.4,.09,.22],[-.15,-.49,.07,.24],[-.55,-.55,.055,.25],[-.95,-.46,.04,.21],[-1.16,-.35,.025,.13]],'skin',head);
+ add(blenderKitGeometry(blenderParts[1]).clone(),'skin',head);
  sphere('belly',[head[0]-.78,head[1]-.31,head[2]+.045],[.35,.11,.17]);
  for(const z of [-1,1]){
   sphere('skin',[head[0]-.22,head[1]+.21,head[2]+z*.28],[.16,.125,.095]);
@@ -92,5 +94,5 @@ export function createKinryuDragon(){
  // 정적 부품은 재질별로 묶어. 사진·알파 데칼은 쓰지 않아.
  const buckets=new Map();for(const part of parts){part.updateMatrix();const geometry=part.geometry.index?part.geometry.toNonIndexed():part.geometry.clone();geometry.applyMatrix4(part.matrix);let bucket=buckets.get(part.material);if(!bucket){bucket={position:[],normal:[]};buckets.set(part.material,bucket);}for(const key of ['position','normal'])bucket[key].push(...geometry.attributes[key].array);geometry.dispose();part.geometry.dispose();}
  for(const [material,arrays] of buckets){const geometry=new THREE.BufferGeometry();for(const key of ['position','normal'])geometry.setAttribute(key,new THREE.Float32BufferAttribute(arrays[key],3));const p=geometry.attributes.position,colors=new Float32Array(p.count*3),uv=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),shade=.9+.065*Math.sin(x*17+y*9+z*13)+.035*Math.sin(x*41-y*23);colors.set([shade,shade,shade*.96],i*3);uv.set([x/.65,y/.65],i*2);}geometry.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));material.vertexColors=true;const mesh=new THREE.Mesh(geometry,material);mesh.name=material.name;mesh.castShadow=mesh.receiveShadow=true;group.add(mesh);}
- group.userData={referenceType:'사진 참고 3D 재구성',tailState:'2024-08-23 철거된 돌출 꼬리 제외',parts:['body','head','horns','whiskers','limbs','claws','scales','orb'],headAnchor:head,bodyAnchor:[-.55,6.8,.65],estimatedDimensions:true};return group;
+ group.userData={referenceType:'사진 참고 3D 재구성',tailState:'2024-08-23 철거된 돌출 꼬리 제외',parts:['body','head','horns','whiskers','limbs','claws','scales','orb'],blenderParts,headAnchor:head,bodyAnchor:[-.55,6.8,.65],estimatedDimensions:true};return group;
 }
