@@ -5,6 +5,7 @@ import {batchAvatarParts} from './namba-avatar-batching.mjs';
 import {createWallSkin} from './namba-wall-skins.mjs';
 import {createNarumiyaCandidate} from './namba-glico-narumiya-candidate.mjs';
 import {createKitaebisu} from './namba-glico-kitaebisu.mjs';
+import {photoBuildingFronts,addNippoSilky,addPantheon,addCrossHotelMidosuji,addMakotoyaDetails} from './namba-photo-building-fronts.mjs';
 import {hipRoof as hipMesh,knee as kneeMesh,heart as heartMesh,sanrioFascia,bladeCase,shochikuStonePanel,fukuhoDisplayLouver,royalFascia,makotoyaTileHood} from './assets/namba-map/blender-street-details.mjs';
 
 function detailGeometry([positions,indices]){
@@ -33,9 +34,10 @@ export function sourceFrontSurfaceGeometry(record,surface,heightAt){
 }
 
  export const sourceFronts=Object.freeze([
+   ...photoBuildingFronts,
    {id:'fukuho-shinsaibashi',buildingId:'bldg_f4a6d0d9-b534-4a85-80de-191704d229e6',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-66.2425,z:-113.168,nx:-.9999944,nz:-.003333,len:18.832},observedWalls:{west:'poly-0358c478-da1c-4db1-89b6-832499b6270a',south:'poly-7bc16769-06c9-49f4-8a89-3d6a74cecd1a'},address:'大阪市中央区心斎橋筋2-6-9',source:'https://www.audemarspiguet.com/en/stores/osaka',cornerSource:'https://watch-yoshida.co.jp/img/apboutique/photo07.jpg',upperSource:'https://bb-building.net/tatemono/osaka/1598.html',captureDate:null,notice:'오데마 피게와 YOSHIDA의 사진에서 서·남 1층과 모서리 시계를, 건물 사진에서 위쪽 창띠를 참고했다. 북·동쪽 마감, 층 높이, 전시 내용은 추정이다.'},
    {id:'mittsu-royal',buildingId:'bldg_2d282dbe-8bae-49d3-ba31-99848b78592b',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-32.83735,z:-147.72135,nx:-.0217252,nz:.999764,len:18.7381},observedWall:'poly-cd160427-3ca4-40ff-9254-4c27af8a9330',address:'大阪市中央区心斎橋筋2-7-11',source:'https://www.nippo-bldg.jp/building/detail/1068/',captureDate:null,notice:'건물주 사진의 남쪽 석재 띠, 기울어진 띠장, 양면 돌출 간판과 공용 입구를 참고했다. 광고 그림·입점 구성·가려진 벽면은 창작 보완이다.'},
-   {id:'mittsu-makotoya',buildingId:'bldg_22258c4c-6837-4207-84dd-bff12f4526e4',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-48.92965,z:-140.8407,nx:.01398166,nz:-.99990225,len:5.96528},observedWall:'poly-fa5031eb-3369-4308-bcdd-97734f366190',address:'大阪市中央区心斎橋筋2-6-16',source:'https://www.makotofood.co.jp/location/#104',captureDate:null,notice:'공식 점포 사진의 북쪽 목재 글판·벽부 간판·유리문·작은 차양을 참고했다. 상층·옆면과 촬영 이후의 상태는 미확인이다.'},
+   {id:'mittsu-makotoya',buildingId:'bldg_22258c4c-6837-4207-84dd-bff12f4526e4',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-48.92965,z:-140.8407,nx:.01398166,nz:-.99990225,len:5.96528},observedWall:'poly-fa5031eb-3369-4308-bcdd-97734f366190',address:'大阪市中央区心斎橋筋2-6-16',source:'https://www.makotofood.co.jp/location/#104',captureDate:null,comparisonSource:'https://www.google.com/maps/@34.6703721,135.5006511,5a,76y,92h,102t/data=!3m7!1e1!3m5!1sfmFLbtnJ7Z1sQp4BflutjQ!2e0',comparisonMonth:'2024-06',notice:'공식 점포 사진의 북쪽 목재 글판·벽부 간판·유리문·작은 차양과 2024년 거리 자료에 보이는 검은 상부 간판을 참고했다. 자료 시점이 다르며 상층·옆면 및 현재 상태는 미확인이다.'},
   {id:'nissou-souemoncho',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',front:{x:-49.9542,z:-35.23075,nx:-.0049606,nz:-.9999877,len:6.67328},replacedSurfaceIds:['poly-747f5509-bcc1-43bf-a08c-50752d892368'],replacedThroughY:8.625,source:'https://commons.wikimedia.org/wiki/File:Souemoncho-dori_2026.jpg',captureDate:'2026-09-20',notice:'소에몬초 북쪽 벽 저층과 돌출 간판의 사진에서 판독한 글자와 구조만 적용. 치수·상층·광고의 현재 상태·사진에서 가린 구간은 미확인.'},
   {id:'sanrio-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_53667908-2a62-43e5-8c6b-e526e6abf83a',front:{x:.03085,z:164.3615,nx:.9986333455,nz:-.052262455,len:7.915817879},frontSurfaceIds:['poly-22c70acd-e1bf-49e1-80ae-3472b4c9734c'],frontOpenings:[[-3.31,.025,3.31,3.02]],lowerStoreysReferenced:[1,2],lampClearance:5.7,replacedOsmSignId:'node/2326885936',source:'https://ebisubashisuji.or.jp/shops/sanrio_gift_gate/',operatorSource:'https://stores.sanrio.co.jp/8278100',address:'大阪市中央区難波1-8-3',notice:'본사·상점회 주소, OSM 점과 공식 동벽을 대조했다. 사진에 보이는 두 층의 열린 입구·가로줄 간판·여섯 창호를 재현했다. 임대 폭/깊이·촬영일·측후면·캐릭터 광고 미확인.'},
  {id:'popmart-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_8d0439b0-eade-43ad-9f25-0131fbaccf15',front:{x:-5.161,z:96.036,nx:.711,nz:.703,len:4.594},source:'https://ebisubashisuji.or.jp/shops/popmart/',address:'大阪市中央区道頓堀1-9-5',observedWalls:{east:'poly-01105011-f50b-4328-be01-3d381a88739c',corner:'poly-c9c7728a-1db1-49b4-9eea-3715f65dc1f7',south:'poly-746647c9-fcea-4c8d-a13f-0aa2d44eb60b'},notice:'상점회 사진에 나온 저층 두 높이 구간만 참고했다. 사진 촬영일·건물 전층·임대 경계·측후면 미확인. 원본 사진과 광고·캐릭터 도안은 배포하지 않는다.'},
@@ -120,7 +122,11 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
   g.updateMatrixWorld(true);const inverse=g.matrixWorld.clone().invert();
   const placeGeo=(name,geo,material)=>{geo.applyMatrix4(inverse);const m=new THREE.Mesh(geo,material);m.name=name;m.castShadow=m.receiveShadow=true;g.add(m);};
   const trimSurface=(normal,part,name,material,sourceId,depth=.13)=>{if(part.length<3)return;const front=part.map(p=>[p[0]+normal.x*depth,p[1],p[2]+normal.z*depth]),face=surfaceGeometry([front]);if(face)placeGeo(name+':'+sourceId,face,material);for(let i=0;i<part.length;i++){const a=part[i],c=part[(i+1)%part.length],side=surfaceGeometry([[front[i],front[(i+1)%part.length],[c[0]+normal.x*.045,c[1],c[2]+normal.z*.045],[a[0]+normal.x*.045,a[1],a[2]+normal.z*.045]]]);if(side)placeGeo(name+'-return:'+sourceId,side,material);}};
-     if(record.id==='fukuho-shinsaibashi'){
+      if(record.id==='nippo-silky'||record.id==='pantheon-shinsaibashi'){
+       const build=record.id==='nippo-silky'?addNippoSilky:addPantheon;
+       build(g,{building:b,ground,roof,box,label,lit,surfaceMaterials});
+       fronts.push({id:record.id,buildingId:b.gmlId,ground,height:roof,source:record.source,observedSurfaceIds:record.observedSurfaceIds,currentAppearanceVerified:false});
+      }else if(record.id==='fukuho-shinsaibashi'){
       const facadeStone=createWallSkin('stone','#c1b9a8',surfaceMaterials);
       facadeStone.emissive.set('#a48a69');facadeStone.emissiveIntensity=.14;
       const metal=new THREE.MeshStandardMaterial({color:'#929fa1',roughness:.65,metalness:.22});
@@ -265,6 +271,7 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
         box(g,'mittsu-makotoya-upper-glass',1.02,1.01,.027,x,5.81,.176,glass);
         box(g,'mittsu-makotoya-upper-mullion',.041,1.03,.046,x,5.81,.197,frame);
        }
+       addMakotoyaDetails(g,{box,label,lit,width:w});
       }
       fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,observedWall:record.observedWall,currentAppearanceVerified:false});
      }else if(record.id==='nissou-souemoncho'){
@@ -1663,7 +1670,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
     }
     trim(clip(clip(ring,1,podiumTop-.15,true),1,podiumTop+.02,false),'cross-podium-cornice',aluminium,.19);
    }
-   g.userData.currentAppearanceVerified=false;g.userData.provenance=[{url:record.source,photo:record.photo,referenceOnly:true,photoDateVerified:false,interpretation:'공식 정면 사진의 흰색 객실동·적갈색 기단·좁은 창을 참고. 후면·측면·창 배열/층높이/출입구는 추정이며 공식 지붕 단차/높이를 보존.'}];
+   addCrossHotelMidosuji(g,{building:b,ground,box,label,lit});
+   g.userData.currentAppearanceVerified=false;g.userData.provenance=[{url:record.source,photo:record.photo,referenceOnly:true,photoDateVerified:false,interpretation:'공식 정면 사진의 흰색 객실동·적갈색 기단·좁은 창과 큰 X 표지·사선 계단을 참고했다. 계단과 두 GML 부재의 치수·구획, 후면·측면은 추정이며 공식 지붕 단차/높이를 보존.'}];
    fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,qualityReview:'pending',currentAppearanceVerified:false});
   }else if(record.id==='shochikuza'){
    const h=Math.min(20.4591-ground,20.6),radius=w*.222,spring=h*.43;
@@ -2088,7 +2096,17 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
   const roaster=authoredInferredFronts.find(r=>r.id==='inferred-west-roaster'),rf=roaster.front,roasterArrival=[rf.x+rf.nx*5.6,rf.z+rf.nz*5.6],roasterY=heightAt(...roasterArrival);
   const sanrio=sourceFronts.find(r=>r.id==='sanrio-namba'),{x:sx,z:sz,nx:snx,nz:snz}=sanrio.front,sy=heightAt(sx+snx*.7,sz+snz*.7);
   places.push({id:'namba-sanrio',ko:'산리오 난바 · 1·2층 사진 참고',ja:'Sanrio Gift Gate なんば戎橋店・低層写真参考',arrival:[sx+snx*6.1,sz+snz*6.1],target:[sx,sy+3.3,sz],point:[sx,sy+3.8,sz],normal:[snx,0,snz],buildingIds:[sanrio.buildingId],placementEstimated:true,currentAppearanceVerified:false});
- places.push({id:'full-map-west-roaster',ko:'서쪽 가로 · 가상 로스터리 외관',ja:'西側街路・架空の珈琲焙煎室',arrival:roasterArrival,target:[rf.x+rf.nx*.95,roasterY+2.8,rf.z+rf.nz*.95],point:[rf.x,roasterY+2.8,rf.z],normal:[rf.nx,0,rf.nz],buildingIds:[roaster.buildingId],placementEstimated:true,currentAppearanceVerified:false});
+   places.push({id:'full-map-west-roaster',ko:'서쪽 가로 · 가상 로스터리 외관',ja:'西側街路・架空の珈琲焙煎室',arrival:roasterArrival,target:[rf.x+rf.nx*.95,roasterY+2.8,rf.z+rf.nz*.95],point:[rf.x,roasterY+2.8,rf.z],normal:[rf.nx,0,rf.nz],buildingIds:[roaster.buildingId],placementEstimated:true,currentAppearanceVerified:false});
+ const photoStops=[
+  ['cross','크로스 호텔 미도스지','クロスホテル大阪 御堂筋',[-79,-58],[-65,4.2,-63],[-1,0,0]],
+  ['mittsu-makotoya','마코토야 심사이바시점','ラーメンまこと屋 心斎橋店',[-48.5,-145.0],[-48.9,3.4,-140.85],[.014,0,-.9999]],
+  ['nippo-silky','닛포 실키 타워','日宝シルキータワー',[105,-203.9],[107.4,4.4,-201.3],[.029,0,-.9996]],
+  ['pantheon-shinsaibashi','판테온 빌딩','パンテオンビル',[94.9,-228.8],[98.4,2.75,-232.1],[-.744,0,.668]],
+ ];
+ for(const [id,ko,ja,arrival,target,normal] of photoStops){
+  const record=sourceFronts.find(r=>r.id===id);
+  places.push({id:`namba-photo-${id}`,ko,ja,arrival,target,point:target,normal,buildingIds:[record.buildingId],placementEstimated:true,currentAppearanceVerified:false});
+ }
  root.userData={fronts,labels,sourceFronts,authoredInferredFronts,places,generatedAdArt:{ready:artReady,kind:'generated-inferred',assets:glicoAdArt,currentAppearanceVerified:false},setNight(value){for(const [m,day]of environments)m.envMapIntensity=day*(value?.12:1);glass.emissiveIntensity=value?.22:.025;board.emissiveIntensity=value?.2:.025;for(const {m,day,night}of billboardLights)m.emissiveIntensity=value?Math.max(night,.95):day;for(const light of entranceLights)light.intensity=value?(light.userData.nightIntensity??8):0;for(const setNight of nightCallbacks)setNight(value);}};
  root.updateMatrixWorld(true);
 return root;

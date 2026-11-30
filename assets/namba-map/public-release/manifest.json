@@ -3,6 +3,13 @@
   "entrypoint": "namba-public.html",
   "files": [
     {
+      "bytes": 12312,
+      "license": "Project code",
+      "path": "namba-photo-building-fronts.mjs",
+      "sha256": "c20c4a8be33613187a339e11f8b3bc4c05b5425cae33573e5136a7bd25c8ca46",
+      "source": "town-shop: original Blender facade meshes placed from photo references; no photo files"
+    },
+    {
       "bytes": 3237,
       "license": "Project-created; no blanket open-source license granted",
       "path": "assets/osaka-app-icon.svg",
@@ -516,10 +523,10 @@
       "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
     },
     {
-      "bytes": 88385,
+      "bytes": 211572,
       "license": "Project-created; no blanket open-source license granted",
       "path": "assets/namba-map/blender-street-details.mjs",
-      "sha256": "38d9fa2a07fa25cae4110fe0c41ff727532c24b0ad0c07105a5071c80f4a29f6",
+      "sha256": "1a9580e48ad4b6422ad8a59d9ff4c70870087c56ee66ea7876f87b428fcf005c",
       "source": "town-shop:project-created"
     },
     {
@@ -2493,11 +2500,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 362945,
+      "bytes": 364721,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-glico-100m-specific.mjs",
       "permissionBasis": "",
-      "sha256": "d502b091f6b0706d020f52f693a4556beb0f1d9573cb0858f7b5511f41f90f68",
+      "sha256": "371420f38dbd75e4bbbc59ffeb79c59a18d5704e33d02780b6a92272fa5d755b",
       "source": "town-shop:project-created"
     },
     {
@@ -2687,11 +2694,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 61950,
+      "bytes": 62350,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "f47dc118c105fac05cf1052245ba76e3af5bd1a1b7e0cc3cec8ebf0428c21275",
+      "sha256": "0152190b2614fdc6ab85efe57b74ca78f5e6a9dc069aff309c6bb8811dd30f78",
       "source": "town-shop:project-created"
     },
     {
@@ -2840,8 +2847,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "osaka-blender-remodel-release",
-  "liveRevision": "03b8d4cf49817062963b2369ebc2e37dad75ad41cba94af05fe29589acd7c107",
+  "liveBuilding": "namba-photo-building-models",
+  "liveRevision": "8646ad48aaf48a0f5458dec102c1c0aa5a11e7ce0cf7e5cbdc59a62b6cecfe2e",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
