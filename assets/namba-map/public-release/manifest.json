@@ -1791,17 +1791,31 @@
       "source": "https://www.gsi.go.jp/"
     },
     {
-      "bytes": 3676,
+      "bytes": 4235,
       "license": "Project-authored documentation; PLATEAU/OSM attribution",
       "path": "assets/namba-map/street-furniture/README.md",
-      "sha256": "2374f55089566bf790a1b2a97dfd2b33f91a2060d75aecd7e02a0d4c4c3d5341",
+      "sha256": "e114efe444952099e9107d530986f4fe7ba79c6431ae2c9964bef1c4e94322dd",
       "source": "https://plateau.mlit.go.jp/"
     },
     {
-      "bytes": 25899,
+      "bytes": 45183,
+      "license": "Project-authored Blender geometry and procedural maps (MIT)",
+      "path": "assets/namba-map/street-furniture/blender-kit-data.mjs",
+      "sha256": "884992517f8e57d46f0b8833fe9e929c49421a55b410781868f651af9f8d9b22",
+      "source": "tools/build_osaka_street_kit.py"
+    },
+    {
+      "bytes": 3773,
+      "license": "Project-authored runtime (MIT)",
+      "path": "assets/namba-map/street-furniture/blender-kit.mjs",
+      "sha256": "d0ba3985e31353a3a47f64f7ade8e32075107adc1b891e82063e43d4a147b72c",
+      "source": "project-authored"
+    },
+    {
+      "bytes": 26935,
       "license": "Project-authored runtime; PLATEAU-derived estimated street furniture",
       "path": "assets/namba-map/street-furniture/index.mjs",
-      "sha256": "e8196f64f4bde41881b1805af493f4c8775dd04ec731e28ba35275e1b55b23df",
+      "sha256": "3bcc8b120a4a658135c5742992ad713a882ef8073074597af9cda1d6af8432b6",
       "source": "https://plateau.mlit.go.jp/"
     },
     {
@@ -2291,11 +2305,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 19627,
+      "bytes": 19735,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-city-skin.mjs",
       "permissionBasis": "",
-      "sha256": "85737279c41e38b1db7ebf107a8ddf05544de322ce16ab03b05a016ab6ac9408",
+      "sha256": "e81a7ab9fe311f4d1aebea6f2d7b24e29e573de954255a71e14cdbf249f5238b",
       "source": "town-shop:project-created"
     },
     {
@@ -2652,11 +2666,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 61336,
+      "bytes": 61321,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "22a2d34a4317b671775a255c0bff5ed3bb6ba45b64321d53e5935cbe2b15a05a",
+      "sha256": "6097ce92fefe49a10951e5ec6602106ebbe256bf85d2f262df5e8bfe936d6232",
       "source": "town-shop:project-created"
     },
     {
@@ -2734,11 +2748,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 11058,
+      "bytes": 10248,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-street-life.mjs",
       "permissionBasis": "",
-      "sha256": "5cc665febb9c9878199dbc9bdfde2ebf3d4519cc239541d1e56ea43ba14c8e10",
+      "sha256": "fac88c43efd3cf67fdd6a463b31fde4dab086d1dd48acd8ff9d97790e36eba26",
       "source": "town-shop:project-created"
     },
     {
@@ -2776,10 +2790,10 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 71913,
+      "bytes": 72098,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "674e6bf8ed53d363d146fd262d144613e83c426510f5d33346b10554d7c8060f",
+      "sha256": "c1a7f3a03e09211508ab25c2e84865c18e79e29df2fd37f7887c3e9f7a64ac09",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2805,8 +2819,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "osaka-street-frontages",
-  "liveRevision": "9c935d7201bf9cfb81c0e08432fee82b6ec7e3517240cc86e6d071a02af58621",
+  "liveBuilding": "osaka-blender-street-kit",
+  "liveRevision": "666f63427a41728040e05765807c16ff9f9b82611d47c389b8f6057019d419d8",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

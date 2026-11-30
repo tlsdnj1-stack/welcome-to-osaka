@@ -1,4 +1,5 @@
 import * as THREE from '../../vendor/three/build/three.module.js';
+import {applyBlenderRoadFinish,attachBlenderLamps,blenderKitGeometry} from './blender-kit.mjs';
 
 // PLATEAU roadAreas 기하로 위치를 계산한 일반 추정 도로가구(중앙점선·횡단보도·とまれ·신호등·역 안내).
 // 실시설계·현행 설치 여부와 무관한 절차형 표시이고 사진 픽셀은 쓰지 않았어.
@@ -120,7 +121,7 @@ function guideTexture(guide) {
   return texture;
 }
 
-export function createStreetFurniture({furniture, sampleGroundHeight, getListenerPosition, getNight} = {}) {
+export function createStreetFurniture({furniture, roadAreas=[], sampleGroundHeight, getListenerPosition, getNight} = {}) {
   const group = new THREE.Group();
   group.name = `${furniture?.region ?? 'unknown'}-street-furniture`;
   group.userData = {applied: false, source: furniture?.source?.mapdataSha256 ?? null,
@@ -157,7 +158,7 @@ export function createStreetFurniture({furniture, sampleGroundHeight, getListene
     }
   }
   const marking = new THREE.Mesh(new THREE.BufferGeometry(),
-    new THREE.MeshBasicMaterial({color: '#f0efe8', side: THREE.DoubleSide}));
+    applyBlenderRoadFinish(new THREE.MeshBasicMaterial({color: '#f0efe8', side: THREE.DoubleSide}),{paint:true}));
   marking.name = 'road-markings';
   marking.geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
   marking.geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
@@ -267,6 +268,25 @@ export function createStreetFurniture({furniture, sampleGroundHeight, getListene
   group.userData.poleCount = placed.length;
   group.userData.skippedPoles = skippedPoles;
   group.userData.wirePairs = wirePairs;
+  const roadRings=new Map(roadAreas.map(r=>[r.gmlId,r.rings[0]]));
+  const utilityLamps=placed.filter((_,i)=>i%2===0).map(p=>{
+    let yaw=p.rot+Math.PI/2;
+    const limit=roadRings.get(p.onRoad);
+    if(limit?.length){
+      let nearest=Infinity,side=1;
+      for(let i=1;i<limit.length;i++){
+        const a=limit[i-1],b=limit[i],dx=b[0]-a[0],dz=b[2]-a[2];
+        const t=Math.max(0,Math.min(1,((p.x-a[0])*dx+(p.z-a[2])*dz)/(dx*dx+dz*dz||1)));
+        const x=a[0]+dx*t-p.x,z=a[2]+dz*t-p.z,distance=x*x+z*z;
+        if(distance<nearest){nearest=distance;side=x*Math.sin(yaw)+z*Math.cos(yaw);}
+      }
+      if(side<0)yaw+=Math.PI;
+    }
+    return {position:new THREE.Vector3(p.x,p.y+2.3,p.z),yaw};
+  });
+  const diffuser=attachBlenderLamps(group,utilityLamps,{utility:true});
+  group.userData.lampCount=utilityLamps.length;
+  group.userData.setNight=night=>{diffuser.emissiveIntensity=night?1.25:.04;};
 
   const hasCanvas = typeof document !== 'undefined' && !!document.createElement;
   // 노면 문자 'とまれ': 진행 방향(rot)으로 글자가 세워진다. 플레인 업(-z)이 rot과 같아지게 +π.
@@ -300,6 +320,10 @@ export function createStreetFurniture({furniture, sampleGroundHeight, getListene
     return lensMatCache.get(key);
   };
   const TRAFFIC = [['#ff453a', '#4b1d1a'], ['#ffcf2e', '#4d3f12'], ['#30d17a', '#12452c']];
+  const signalShell=new THREE.MeshStandardMaterial({color:'#343b40',metalness:.35,roughness:.59});
+  const signalPole=new THREE.CylinderGeometry(.08,.12,4.35,10);
+  const signalBracket=new THREE.BoxGeometry(.13,.12,.31);
+  const vehicleLens=new THREE.CircleGeometry(.101,24);
   let signals = 0;
   const signalLamps = [];
   for (const s of furniture.signals) {
@@ -309,31 +333,27 @@ export function createStreetFurniture({furniture, sampleGroundHeight, getListene
     holder.name = `road-signal-${s.junctionRank}`;
     holder.rotation.y = s.rot + Math.PI;
     holder.userData.signalModel = 'traffic-3-aspect-plus-pedestrian';
-    const pole = new THREE.Mesh(new THREE.CylinderGeometry(.09, .12, 4.6, 8),
-      new THREE.MeshBasicMaterial({color: '#4a5057'}));
-    pole.position.y = 2.3;
-    const housing = new THREE.Mesh(new THREE.BoxGeometry(.34, 1.0, .26),
-      new THREE.MeshBasicMaterial({color: '#16181b'}));
-    housing.position.set(0, 4.05, .1);
-    const arm = new THREE.Mesh(new THREE.BoxGeometry(.1, .1, .26), new THREE.MeshBasicMaterial({color: '#4a5057'}));
-    arm.position.set(0, 4.05, 0);
-    // 3안 렌즈(위 적색·가운데 황색·아래 청색)와 각 상단 챙(visor). 점등 상태는 interval에서 재질 전환.
+    const pole = new THREE.Mesh(signalPole,signalShell);pole.name='traffic-pole';
+    pole.position.y = 2.175;
+    const housing = new THREE.Mesh(blenderKitGeometry('signalHousing'),signalShell);housing.name='traffic-housing';
+    housing.position.set(0, 4.17, .14);
+    const arm = new THREE.Mesh(signalBracket,signalShell);arm.name='traffic-bracket';
+    arm.position.set(0, 4.17, .02);
+    // 운전자가 보는 왼쪽부터 청·황·적. 점등 상태의 배열은 기존 적·황·청 순서 유지.
     const lenses = TRAFFIC.map(([litColor, dimColor], i) => {
-      const lens = new THREE.Mesh(new THREE.CircleGeometry(.1, 14), lensMaterial(litColor, dimColor, i === 2));
-      lens.position.set(0, 4.05 + (.3 - i * .3), .235);
-      const visor = new THREE.Mesh(new THREE.CylinderGeometry(.125, .125, .08, 10, 1, false, 0, Math.PI),
-        new THREE.MeshBasicMaterial({color: '#16181b'}));
-      visor.rotation.x = Math.PI / 2; visor.rotation.z = Math.PI;
-      visor.position.set(0, 4.05 + .055 + (.3 - i * .3), .21);
+      const x=.29-i*.29;
+      const lens = new THREE.Mesh(vehicleLens, lensMaterial(litColor, dimColor, i === 2));
+      lens.position.set(x, 4.17, .267);
+      const visor = new THREE.Mesh(blenderKitGeometry('signalVisor'),signalShell);
+      visor.position.set(x, 4.17, .26);
       visor.name = `traffic-visor-${i}`; lens.name = `traffic-lens-${['red', 'yellow', 'blue'][i]}`;
       holder.add(visor);
       return {lens, litColor, dimColor};
     });
-    const pedHead = new THREE.Mesh(new THREE.PlaneGeometry(.32, .76),
+    const pedHead = new THREE.Mesh(new THREE.PlaneGeometry(.30, .70),
       signalMats?.red ?? new THREE.MeshBasicMaterial({color: '#d0342c', side: THREE.DoubleSide}));
-    pedHead.position.set(0, 2.6, .146); pedHead.name = 'pedestrian-head';
-    const pedHousing = new THREE.Mesh(new THREE.BoxGeometry(.2, .8, .12),
-      new THREE.MeshBasicMaterial({color: '#16181b'}));
+    pedHead.position.set(0, 2.6, .18); pedHead.name = 'pedestrian-head';
+    const pedHousing = new THREE.Mesh(blenderKitGeometry('pedestrianHousing'),signalShell);pedHousing.name='pedestrian-housing';
     pedHousing.position.set(0, 2.6, .08);
     const button = new THREE.Mesh(new THREE.BoxGeometry(.1, .14, .06),
       new THREE.MeshBasicMaterial({color: '#f0b429'}));

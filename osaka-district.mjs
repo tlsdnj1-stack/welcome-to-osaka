@@ -11,6 +11,7 @@ import {createPublicFrontages} from './namba-public-frontages.mjs';
 import {assignRetroShopNames} from './namba-shop-names.mjs';
 import {SignDisplay} from './namba-sign-display.mjs';
 import {createMapSky,readMapNight,writeMapNight} from './namba-night-sky.mjs';
+import {applyBlenderRoadFinish} from './assets/namba-map/street-furniture/blender-kit.mjs';
 import {createOfficialAppearance} from './namba-official-appearance.mjs';
 import {REGIONS} from './namba-regions.mjs';
 import {createMapMusic} from './namba-map-audio.mjs';
@@ -129,7 +130,7 @@ export function findDistrictSpawn(data,walkableHeight,destinations=[]){
 function* geometryWork(data,{region=validateData(data),materials={},nightUniform={value:0},officialAppearance=null}={}){
  validateData(data,region);
  const group=new THREE.Group();group.name='district-'+region;group.userData={region,rawBounds:[...data.bounds],coordinateTransform:'identity',fullAppearanceVerified:false};
- const walls=createFacadeMaterials(materials,nightUniform),roof=new THREE.MeshStandardMaterial({color:'#8a9391',roughness:.94}),road=new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#767d80',roughness:.61,normalScale:new THREE.Vector2(.12,.12)}),ground=new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#979c93',roughness:.96});
+ const walls=createFacadeMaterials(materials,nightUniform),roof=new THREE.MeshStandardMaterial({color:'#8a9391',roughness:.94}),road=applyBlenderRoadFinish(new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#959991',roughness:.72,normalScale:new THREE.Vector2(.28,.28)})),ground=new THREE.MeshStandardMaterial({...materials.aerial_asphalt_01,color:'#979c93',roughness:.96});
  const buckets=new Map(),batches=new Map(),hepMaterials=new Map(),walkableObjects=[],officialGeometryStats={buildings:0,surfaces:0,degenerateSurfaces:0,roadAreas:0,roadSurfaces:0,degenerateRoadSurfaces:0,roads:0,terrainTriangles:0,inventedFacades:0};
  const cellAt=(x,z)=>[Math.floor(x/256),Math.floor(z/256)];
  const skyAppearance=region==='umeda'?createUmedaSkyAppearance():null;if(skyAppearance)group.add(skyAppearance.group);
@@ -460,7 +461,7 @@ export async function loadDistrictStreetFurniture({region,data,release,sampleGro
   const {furniture}=await import(`./${regionPath}`);
   if(furniture.region!==region)throw Error('도가구 정의 지역 불일치');
   const {createStreetFurniture}=await import('./assets/namba-map/street-furniture/index.mjs');
-  return createStreetFurniture({furniture,sampleGroundHeight,getListenerPosition,getNight});
+  return createStreetFurniture({furniture,roadAreas:data.roadAreas,sampleGroundHeight,getListenerPosition,getNight});
  }catch(error){failures.push({path,error:String(error)});return null;}
 }
 export async function loadDistrictStationLining({station,release,failures}){
@@ -608,7 +609,7 @@ export async function startDistrict({region,data,release}){
   function setFov(){const base=view==='walk'?58:52;camera.fov=2*Math.atan(Math.tan(base*Math.PI/360)/Math.min(1,camera.aspect))*180/Math.PI;camera.updateProjectionMatrix();}
   function startWalking(){down=lastTap=null;selected=null;marker.visible=false;get('travelPanel').hidden=true;get('travelConfirm').disabled=true;document.body.classList.remove('travel-map-active');view='walk';if(!exploration.walking)exploration.setWalking(true);setFov();syncText();}
   function setView(name){if(name==='walk'){startWalking();return;}const preset=views[name];if(!preset)return false;down=lastTap=null;selected=null;marker.visible=false;exploration.setWalking(false);view=name;get('travelPanel').hidden=name!=='top';get('travelConfirm').disabled=true;document.body.classList.toggle('travel-map-active',name==='top');camera.position.fromArray(preset.p);controls.target.fromArray(preset.t);controls.update();setFov();syncText();return true;}
-     function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;built.referenceDetails?.setNight(night);frontages?.userData.setNight(night);for(const facade of [resonaFascia,hankyuExterior,hankyuGroundFrontage])facade?.traverse(o=>{if(o.material?.isMeshBasicMaterial)o.material.color.setScalar(night?.25:1);});donkiFrontage?.userData.setNight?.(night);maruhachiFrontage?.traverse(o=>{if(o.material?.isMeshStandardMaterial&&o.material.map)o.material.color.setScalar(night?.7:1);});skyFacade?.setNight(night);skyTowerFaces?.traverse(o=>{if(o.material?.isMeshStandardMaterial)o.material.color.setScalar(night?.32:1);});syncText();}
+     function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;built.referenceDetails?.setNight(night);frontages?.userData.setNight(night);streetFurniture?.userData.setNight?.(night);for(const facade of [resonaFascia,hankyuExterior,hankyuGroundFrontage])facade?.traverse(o=>{if(o.material?.isMeshBasicMaterial)o.material.color.setScalar(night?.25:1);});donkiFrontage?.userData.setNight?.(night);maruhachiFrontage?.traverse(o=>{if(o.material?.isMeshStandardMaterial&&o.material.map)o.material.color.setScalar(night?.7:1);});skyFacade?.setNight(night);skyTowerFaces?.traverse(o=>{if(o.material?.isMeshStandardMaterial)o.material.color.setScalar(night?.32:1);});syncText();}
   function selectDestination(x,z){
    if(!onRoad(data,x,z)||!exploration.controller.canStand(x,z)){selected=null;marker.visible=false;get('travelConfirm').disabled=true;syncText();get('travelStatus').textContent=lang==='ja'?'建物と水を避けて地区内の道を選んでください。':'건물·물 밖의 구역 내 도로를 선택하세요.';return false;}
    selected=[x,z];marker.position.set(x,walkableHeight(x,z)+.06,z);marker.visible=true;get('travelConfirm').disabled=false;syncText();return true;

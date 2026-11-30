@@ -221,7 +221,7 @@ export function bankSegments(data){
  }
  return result;
 }
-export function createRiverwalkDetails(data,heightAt,waterY=-1.8,stoneMaps={}){
+export function createRiverwalkDetails(data,heightAt,waterY=-1.8,stoneMaps={},copingGeometry){
  const group=new THREE.Group();group.name='riverwalk-skin-details';const segments=bankSegments(data),metal=[],stone=[],plates=[],tmp=new THREE.Object3D(),axis=new THREE.Vector3(0,0,1);
  const height=p=>Math.max(waterY+.4,heightAt(p[0],p[1])??0);
  function box(list,p,w,h,d){tmp.position.set(...p);tmp.rotation.set(0,0,0);tmp.scale.set(w,h,d);tmp.updateMatrix();list.push(tmp.matrix.clone());}
@@ -233,6 +233,6 @@ export function createRiverwalkDetails(data,heightAt,waterY=-1.8,stoneMaps={}){
   const slabs=Math.ceil(length/.95);for(let j=0;j<slabs;j++){const p=at((j+.012)/slabs),q=at((j+.988)/slabs);beam(stone,p,q,height(p)+.065,height(q)+.065,.34,.09);}
  }
  const railMat=new THREE.MeshStandardMaterial({color:'#a0a59e',metalness:.85,roughness:.24,envMapIntensity:.9}),stoneMat=new THREE.MeshStandardMaterial({...stoneMaps,color:'#b6b4a8',roughness:.86,normalScale:new THREE.Vector2(.14,.14)}),plateMat=new THREE.MeshStandardMaterial({color:'#717773',metalness:.7,roughness:.4});
- for(const [list,material] of [[metal,railMat],[stone,stoneMat],[plates,plateMat]])if(list.length){const m=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),material,list.length);for(let i=0;i<list.length;i++)m.setMatrixAt(i,list[i]);m.instanceMatrix.needsUpdate=true;m.computeBoundingSphere();m.receiveShadow=true;group.add(m);}
+ for(const [list,material] of [[metal,railMat],[stone,stoneMat],[plates,plateMat]])if(list.length){const m=new THREE.InstancedMesh(list===stone&&copingGeometry?copingGeometry:new THREE.BoxGeometry(1,1,1),material,list.length);if(list===stone)m.name='riverbank-coping-stones';for(let i=0;i<list.length;i++)m.setMatrixAt(i,list[i]);m.instanceMatrix.needsUpdate=true;m.computeBoundingSphere();m.receiveShadow=true;group.add(m);}
  group.userData={bankSegments:segments.length,estimatedDetailPlacement:true};return group;
 }

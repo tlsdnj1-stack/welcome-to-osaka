@@ -11,6 +11,7 @@ import {surfaceGeometry,createTerrainSampler} from './namba-map-surfaces.mjs';
 import {createWalkableHeight,createRiverbankHeight,roadRibbonGeometry} from './namba-walkable-ground.mjs';
 import {bridgeApproachHeight,drapeBridgeGeometry} from './namba-bridge-access.mjs';
 import {createMapSky,readMapNight,writeMapNight} from './namba-night-sky.mjs';
+import {applyBlenderRoadFinish,blenderKitGeometry,createRiverRippleTexture} from './assets/namba-map/street-furniture/blender-kit.mjs';
 import {buildingProfile,applyCityFacade,createFacadeMaterials,createRiverwalkDetails,createGenericLivedInDetails,walkwayGeometry} from './namba-city-skin.mjs';
 import {clipArcadeWall} from './namba-arcade-openings.mjs';
 import {createExplorationMode} from './namba-exploration-mode.mjs';
@@ -99,8 +100,7 @@ const materials=Object.fromEntries(await Promise.all(materialNames.map(async nam
  const [map,normalMap,roughnessMap]=await Promise.all(['color','normal','roughness'].map(s=>texture(`materials/${name}-${s}.jpg`,s==='color')));
  return [name,{map,normalMap,roughnessMap}];
 })));
-const normalPixels=new Uint8Array(32*32*4);for(let y=0;y<32;y++)for(let x=0;x<32;x++){const k=(y*32+x)*4;normalPixels.set([128+Math.round(25*Math.sin(x*Math.PI/8)),128+Math.round(25*Math.cos(y*Math.PI/8)),250,255],k);}
-const waterNormal=new THREE.DataTexture(normalPixels,32,32);waterNormal.wrapS=waterNormal.wrapT=THREE.RepeatWrapping;waterNormal.needsUpdate=true;
+const waterNormal=createRiverRippleTexture();
 const allMaterials=[];
 function mat(options){const m=new THREE.MeshStandardMaterial(options);allMaterials.push(m);return m;}
 const concrete=materials.concrete_wall_003;
@@ -111,7 +111,7 @@ const curbMat=mat({...concrete,color:'#aaa493',roughness:.87});
 const metal=mat({color:'#777e7b',metalness:.8,roughness:.34});
 const darkMetal=mat({color:'#343b3d',metalness:.65,roughness:.46});
 const pavementMat=mat({...materials.pavement_01,color:'#aaa494',roughness:.68,normalScale:new THREE.Vector2(.35,.35),envMapIntensity:.4});
-const roadMat=mat({...materials.aerial_asphalt_01,color:'#8b9295',roughness:.61,normalScale:new THREE.Vector2(.12,.12),envMapIntensity:.45});
+const roadMat=applyBlenderRoadFinish(mat({...materials.aerial_asphalt_01,color:'#92958f',roughness:.72,normalScale:new THREE.Vector2(.28,.28),envMapIntensity:.35}));
 const groundMat=mat({...materials.aerial_asphalt_01,color:'#8b8c86',roughness:.83,normalScale:new THREE.Vector2(.3,.3)});
 
 const groups={walls:walls.map(()=>[]),roofs:[],curbs:[],pavement:[],roads:[]};
@@ -139,7 +139,8 @@ const terrainHeight=createTerrainSampler(data.terrain.triangles);
 const terrainGeo=new THREE.BufferGeometry();terrainGeo.setAttribute('position',new THREE.Float32BufferAttribute(data.terrain.positions,3));terrainGeo.computeVertexNormals();terrainGeo.setAttribute('uv',new THREE.Float32BufferAttribute(new Float32Array(data.terrain.positions.length/3*2),2));physicalUV(terrainGeo,30);
 const terrainMesh=mesh(terrainGeo,groundMat,scene,false);terrainMesh.userData.geometrySource='PLATEAU DEM';
 const waterGeo=new THREE.ShapeGeometry(shape(data.water.points));
-const water=new Water(waterGeo,{textureWidth:512,textureHeight:512,waterNormals:waterNormal,sunDirection:sun.position.clone().normalize(),sunColor:0xffd7aa,waterColor:0x314e48,distortionScale:1.5,fog:false});
+const water=new Water(waterGeo,{textureWidth:512,textureHeight:512,waterNormals:waterNormal,sunDirection:sun.position.clone().normalize(),sunColor:0xffd7aa,waterColor:0x314e48,distortionScale:2.0,fog:false});
+water.material.uniforms.size.value=1.8;
 water.rotation.x=-Math.PI/2;water.position.y=-1.8;scene.add(water);
 createReflectionThrottle(water,{everyN:2});const shadowRefresh=createShadowRefresh(renderer,{hz:30});
 
@@ -208,7 +209,7 @@ for(let i=0;i<data.water.points.length-1;i++){
  const bank=Math.max(water.position.y+.4,terrainHeight(x,z)??0),bottom=water.position.y-.2;
  groups.curbs.push(cubeGeo(.34,bank-bottom,len,x,(bank+bottom)/2,z,yaw));
 }
-const riverwalkDetails=createRiverwalkDetails(data,terrainHeight,water.position.y,concrete);scene.add(riverwalkDetails);
+const riverwalkDetails=createRiverwalkDetails(data,terrainHeight,water.position.y,concrete,blenderKitGeometry('quayStone'));scene.add(riverwalkDetails);
 function merged(list,m,shadow=true){if(!list.length)return;const normalized=list.map(g=>g.index?g.toNonIndexed():g);const g=mergeGeometries(normalized,false);if(!g)throw new Error('건물 지오메트리 결합 실패');const object=mesh(g,m,scene,shadow);for(const old of new Set([...list,...normalized]))old.dispose();list.length=0;return object;}
 groups.walls.forEach((list,i)=>{const m=merged(list,walls[i]);if(m){m.name='city-facade-'+i;m.userData.estimatedFacade=true;}});
 
@@ -304,8 +305,8 @@ const neonTopGlow=(()=>{const pos=[],col=[],pal=[[1,.16,.42],[.18,.92,1],[1,.84,
  pts.name='neon-top-glow';pts.raycast=()=>{};pts.visible=false;scene.add(pts);return pts;})();
 function setView(name){if(name==='walk'){startWalking();return;}const preset=views[name];if(!preset)return;mapDown=null;neonTopGlow.visible=name==='top';get('travelPanel').hidden=name!=='top';document.body.classList.toggle('travel-map-active',name==='top');selectedDestination=null;selectedPlace=null;arrivalPlace=null;mapSelectionInvalid=false;mapMarker.visible=false;get('travelPlace').value='';get('travelConfirm').disabled=true;exploration.setWalking(false);view=name;scene.fog.density=name==='top'?.00015:.00175;camera.position.set(...preset.p);controls.target.set(...preset.t);if(name==='cruise'){const shift=riverCruise.userData.boat.position.clone().sub(new THREE.Vector3(...preset.t).add(new THREE.Vector3(0,-.8,0)));camera.position.add(shift);controls.target.add(shift);cruiseLast.copy(riverCruise.userData.boat.position);}controls.update();setViewFov();applyLang();}
 let whiteBoardCache=null;
-function dimWhiteBoards(night){if(!whiteBoardCache){whiteBoardCache=[];const seen=new Set();scene.traverse(o=>{const ms=o.material&&(Array.isArray(o.material)?o.material:[o.material]);for(const m of ms||[]){if(!m||seen.has(m.uuid))continue;if(m.emissive){const e=m.emissive,i=m.emissiveIntensity??1;if((.2126*e.r+.7152*e.g+.0722*e.b)*i>.7){seen.add(m.uuid);whiteBoardCache.push([m,'e',i]);}}else if(m.color&&m.type==='MeshBasicMaterial'){const c=m.color,l=.2126*c.r+.7152*c.g+.0722*c.b;if(l>.8){seen.add(m.uuid);whiteBoardCache.push([m,'c',c.getHex()]);}}}});}for(const[m,k,v]of whiteBoardCache){if(k==='e')m.emissiveIntensity=night?v*.45:v;else if(k==='c'){if(!m.userData.__wc)m.userData.__wc=v;m.color.setHex(night?0x9a968a:m.userData.__wc);}}}
-function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;bloom.enabled=!night;bloom.strength=night?0:.18;bloom.threshold=night?1.3:1.15;bloom.radius=night?.2:.35;water.material.uniforms.fogColor.value.copy(scene.fog.color);water.material.uniforms.sunColor.value.set(night?'#172638':'#ffd7aa');water.material.uniforms.waterColor.value.set(night?'#0b283b':'#234a48');glico100m?.userData.setNight(night);glico100m?.userData.facilities?.userData.setNight(night);frontages.userData.setNight(night);roofTextures.setNight(night);donkiFrontage?.userData.setNight?.(night);recognizablePlaces.userData.setNight(night);dimWhiteBoards(night);applyLang();}
+function dimWhiteBoards(night){if(!whiteBoardCache){whiteBoardCache=[];const seen=new Set();scene.traverse(o=>{const ms=o.material&&(Array.isArray(o.material)?o.material:[o.material]);for(const m of ms||[]){if(!m||m.userData.nightDriven||seen.has(m.uuid))continue;if(m.emissive){const e=m.emissive,i=m.emissiveIntensity??1;if((.2126*e.r+.7152*e.g+.0722*e.b)*i>.7){seen.add(m.uuid);whiteBoardCache.push([m,'e',i]);}}else if(m.color&&m.type==='MeshBasicMaterial'){const c=m.color,l=.2126*c.r+.7152*c.g+.0722*c.b;if(l>.8){seen.add(m.uuid);whiteBoardCache.push([m,'c',c.getHex()]);}}}});}for(const[m,k,v]of whiteBoardCache){if(k==='e')m.emissiveIntensity=night?v*.45:v;else if(k==='c'){if(!m.userData.__wc)m.userData.__wc=v;m.color.setHex(night?0x9a968a:m.userData.__wc);}}}
+function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;bloom.enabled=!night;bloom.strength=night?0:.18;bloom.threshold=night?1.3:1.15;bloom.radius=night?.2:.35;water.material.uniforms.fogColor.value.copy(scene.fog.color);water.material.uniforms.sunColor.value.set(night?'#172638':'#ffd7aa');water.material.uniforms.waterColor.value.set(night?'#0b283b':'#234a48');glico100m?.userData.setNight(night);glico100m?.userData.facilities?.userData.setNight(night);frontages.userData.setNight(night);nambaStreetFurniture?.userData.setNight?.(night);roofTextures.setNight(night);donkiFrontage?.userData.setNight?.(night);recognizablePlaces.userData.setNight(night);dimWhiteBoards(night);applyLang();}
 const letterRay=new THREE.Raycaster();
 function labels(){get('needle').style.transform=`rotate(${-controls.getAzimuthalAngle()*180/Math.PI}deg)`;if(typeof window!=='undefined'&&!window.__rayidxDone){if(!window.__labelsAwaitingIndex){for(const l of labelNodes)if(l.el.style.display!=='none')l.el.style.display='none';window.__labelsAwaitingIndex=true;}return;}const now=performance.now();for(const l of labelCandidates(camera.position)){if(l.owner){l.owner.updateWorldMatrix(true,false);l.point.copy(l.owner.localToWorld(new THREE.Vector3(...l.localPoint)));l.normal.set(0,0,1).transformDirection(l.owner.matrixWorld);}const maxD=l.maxDistance??42,adx=camera.position.x-l.point.x,ady=camera.position.y-l.point.y,adz=camera.position.z-l.point.z;if(adx*adx+ady*ady+adz*adz>maxD*maxD){if(l.el.style.display!=='none')l.el.style.display='none';continue;}
  const to=camera.position.clone().sub(l.point),distance=to.length(),p=l.point.clone().applyMatrix4(camera.matrixWorldInverse),depth=-p.z;p.applyMatrix4(camera.projectionMatrix);

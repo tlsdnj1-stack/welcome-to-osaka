@@ -1,6 +1,7 @@
 import * as THREE from './assets/vendor/three/build/three.module.js';
 import {createExplorerController,pointInPolygon} from './namba-explorer.mjs';
 import {createAvatarCrowd} from './namba-avatar-crowd.mjs';
+import {attachBlenderLamps} from './assets/namba-map/street-furniture/blender-kit.mjs';
 // 발광 간판은 전부 유지하고 모바일 PBR의 전역 실광원 루프만 제한해.
 // 120Hz 화면에서 그림자 패스는 매 프레임 다시 그리지 않는다. 스케줄 초만 갱신 표시를 세워 GPU 여유를 남긴다.
 export function createShadowRefresh(renderer,{hz=30}={}){
@@ -43,7 +44,7 @@ export function createStreetLife(data,heightAt,{bridgeDecks=[],arcadeIds=[],walk
     let valid=true;for(let d=0;d<=len;d+=.5)if(!navigator.canStand(from[0]+dx*d,from[1]+dz*d)){valid=false;break;}
     if(valid&&navigator.canStand(...to))candidates.push({from,to,dx,dz,len,roadId:road.osmId,score:Math.hypot((a[0]+b[0])/2-e[0],(a[1]+b[1])/2-e[1])});
    }
-   for(let d=2;d<length-1;d+=22){const x=a[0]+dx*d+nx*width*.38,z=a[1]+dz*d+nz*width*.38;if(lamps.length<192&&lampAllowed(x,z)&&navigator.canStand(x,z)&&lamps.every(l=>Math.hypot(l.position.x-x,l.position.z-z)>17))lamps.push({position:new THREE.Vector3(x,navigator.heightAt(x,z),z),radius:.13,yaw:Math.atan2(nx,nz),placementEstimated:true});}
+   for(let d=2;d<length-1;d+=22){const x=a[0]+dx*d+nx*width*.38,z=a[1]+dz*d+nz*width*.38;if(lamps.length<192&&lampAllowed(x,z)&&navigator.canStand(x,z)&&lamps.every(l=>Math.hypot(l.position.x-x,l.position.z-z)>17))lamps.push({position:new THREE.Vector3(x,navigator.heightAt(x,z),z),radius:.13,yaw:Math.atan2(-nx,-nz),placementEstimated:true});}
   }
  }
  candidates.sort((a,b)=>a.score-b.score);
@@ -52,16 +53,18 @@ export function createStreetLife(data,heightAt,{bridgeDecks=[],arcadeIds=[],walk
   if(agents.some(a=>Math.hypot(a.position.x-x,a.position.z-z)<1.2)||lamps.some(l=>Math.hypot(l.position.x-x,l.position.z-z)<.6))continue;
   agents.push({position:new THREE.Vector3(x,navigator.heightAt(x,z),z),radius:.24,path,progress,dir:i%2?1:-1,speed:.7+(i%7)*.055,wait:0,phase:i*1.7,yaw:Math.atan2(path.dx,path.dz)+(i%2?0:Math.PI),moving:false});
  }
- const steel=new THREE.MeshStandardMaterial({color:'#465458',metalness:.65,roughness:.45}),glow=new THREE.MeshStandardMaterial({color:'#ffdfa8',emissive:'#ffce82',roughness:.4});
   const crowd=createAvatarCrowd(agents,{createAvatar});root.add(crowd);
- const meshes={},unitCylinder=new THREE.CylinderGeometry(1,1,1,8),unitBox=new THREE.BoxGeometry(1,1,1);
- function batch(name,geometry,material,count=agents.length){const m=new THREE.InstancedMesh(geometry,material,count);m.name=name;m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);m.frustumCulled=false;root.add(m);meshes[name]=m;return m;}
- const am=new THREE.Matrix4(),tmp=new THREE.Object3D(),world=new THREE.Matrix4();
- function place(name,index,x,y,z,sx,sy,sz,rx=0,ry=0,parent=am){tmp.position.set(x,y,z);tmp.rotation.set(rx,ry,0);tmp.scale.set(sx,sy,sz);tmp.updateMatrix();world.multiplyMatrices(parent,tmp.matrix);meshes[name].setMatrixAt(index,world);}
- const pole=batch('lamp-post',unitCylinder,steel,lamps.length),hood=batch('lamp-hood',unitBox,steel,lamps.length),bulb=batch('lamp-diffuser',unitBox,glow,lamps.length),foot=batch('lamp-base',unitBox,steel,lamps.length);
- for(let i=0;i<lamps.length;i++){const l=lamps[i];am.makeTranslation(l.position.x,l.position.y,l.position.z);place('lamp-post',i,0,2.1,0,.075,4.2,.075);place('lamp-hood',i,0,4.15,0,.52,.12,.52);place('lamp-diffuser',i,0,3.96,0,.34,.27,.34);place('lamp-base',i,0,.08,0,.29,.16,.29);}
+ const glow=attachBlenderLamps(root,lamps);
  const poolMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{power:{value:0}},vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.0);}',fragmentShader:'varying vec2 vUv;uniform float power;void main(){float a=pow(max(0.0,1.0-length(vUv*2.0-1.0)),2.0);gl_FragColor=vec4(vec3(1.0,.64,.28)*power,a*.25);}' });
- const poolGeo=new THREE.PlaneGeometry(7,7);poolGeo.rotateX(-Math.PI/2);batch('lamp-ground-pools',poolGeo,poolMat,lamps.length);for(let i=0;i<lamps.length;i++){const p=lamps[i].position;meshes['lamp-ground-pools'].setMatrixAt(i,new THREE.Matrix4().makeTranslation(p.x,p.y+.024,p.z));}
+ const poolGeo=new THREE.PlaneGeometry(7,7);poolGeo.rotateX(-Math.PI/2);
+ const pools=new THREE.InstancedMesh(poolGeo,poolMat,lamps.length);pools.name='lamp-ground-pools';root.add(pools);
+ const lampPosition=new THREE.Vector3(),poolMatrix=new THREE.Matrix4();
+ const atLampHead=(lamp,point)=>point.set(lamp.position.x+.86*Math.sin(lamp.yaw),lamp.position.y+3.96,lamp.position.z+.86*Math.cos(lamp.yaw));
+ for(let i=0;i<lamps.length;i++){
+  const p=atLampHead(lamps[i],lampPosition);
+  pools.setMatrixAt(i,poolMatrix.makeTranslation(p.x,(walkableHeight?.(p.x,p.z)??lamps[i].position.y)+.024,p.z));
+ }
+ pools.instanceMatrix.needsUpdate=true;pools.computeBoundingSphere();
  const lights=Array.from({length:4},()=>{const l=new THREE.PointLight('#ffe0ae',0,13,2);root.add(l);return l;});
  const sources=[{p:data.landmarks.glico.position,c:'#3f84ed',w:2.0},{p:[-13.8,15],c:'#48b3ef',w:1.4},{p:[-33.5,15],c:'#52a0ed',w:1.9},{p:[18,18],c:'#e5bf7b',w:2.0},{p:data.landmarks.donki.position,c:'#dfb64b',w:2.1}];
  function nearestWater([x,z]){let best=Infinity,p;for(let i=1;i<data.water.points.length;i++){const a=data.water.points[i-1],b=data.water.points[i],dx=b[0]-a[0],dz=b[1]-a[1],t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz||1))),q=[a[0]+dx*t,a[1]+dz*t],d=Math.hypot(q[0]-x,q[1]-z);if(d<best){best=d;p=q;}}return p;}
@@ -78,7 +81,7 @@ export function createStreetLife(data,heightAt,{bridgeDecks=[],arcadeIds=[],walk
   }
   crowd.userData.update(time,dt);
   const focus=player??{x:e[0],z:e[1]},near=lamps.slice().sort((a,b)=>a.position.distanceToSquared(new THREE.Vector3(focus.x,0,focus.z))-b.position.distanceToSquared(new THREE.Vector3(focus.x,0,focus.z)));
-  for(let i=0;i<lights.length;i++){const lamp=near[i];if(lamp)lights[i].position.copy(lamp.position).y+=3.85;lights[i].intensity=night&&lamp?60:0;}
+  for(let i=0;i<lights.length;i++){const lamp=near[i];if(lamp){atLampHead(lamp,lights[i].position);lights[i].position.y-=.12;}lights[i].intensity=night&&lamp?60:0;}
   glow.emissiveIntensity=night?.95:.03;poolMat.uniforms.power.value=night?.28:0;reflectionMat.uniforms.time.value=time;reflectionMat.uniforms.power.value=night?1:0;
  }
  root.userData={agents,lamps,lights,navigator,reflections,crowd,placementEstimated:true,notice:'가로등·보행자 위치와 이름 없는 실내등은 실제 보행로 위의 게임용 추정 배치야. 현장 전수측량이나 실제 인물 복제가 아니야.',update};update(0,false);return root;
