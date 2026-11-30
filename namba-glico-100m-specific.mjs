@@ -5,7 +5,7 @@ import {batchAvatarParts} from './namba-avatar-batching.mjs';
 import {createWallSkin} from './namba-wall-skins.mjs';
 import {createNarumiyaCandidate} from './namba-glico-narumiya-candidate.mjs';
 import {createKitaebisu} from './namba-glico-kitaebisu.mjs';
-import {hipRoof as hipMesh,knee as kneeMesh,heart as heartMesh,sanrioFascia,bladeCase,shochikuStonePanel,fukuhoDisplayLouver} from './assets/namba-map/blender-street-details.mjs';
+import {hipRoof as hipMesh,knee as kneeMesh,heart as heartMesh,sanrioFascia,bladeCase,shochikuStonePanel,fukuhoDisplayLouver,royalFascia,makotoyaTileHood} from './assets/namba-map/blender-street-details.mjs';
 
 function detailGeometry([positions,indices]){
  const geometry=new THREE.BufferGeometry();
@@ -34,6 +34,8 @@ export function sourceFrontSurfaceGeometry(record,surface,heightAt){
 
  export const sourceFronts=Object.freeze([
    {id:'fukuho-shinsaibashi',buildingId:'bldg_f4a6d0d9-b534-4a85-80de-191704d229e6',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-66.2425,z:-113.168,nx:-.9999944,nz:-.003333,len:18.832},observedWalls:{west:'poly-0358c478-da1c-4db1-89b6-832499b6270a',south:'poly-7bc16769-06c9-49f4-8a89-3d6a74cecd1a'},address:'大阪市中央区心斎橋筋2-6-9',source:'https://www.audemarspiguet.com/en/stores/osaka',cornerSource:'https://watch-yoshida.co.jp/img/apboutique/photo07.jpg',upperSource:'https://bb-building.net/tatemono/osaka/1598.html',captureDate:null,notice:'오데마 피게와 YOSHIDA의 사진에서 서·남 1층과 모서리 시계를, 건물 사진에서 위쪽 창띠를 참고했다. 북·동쪽 마감, 층 높이, 전시 내용은 추정이다.'},
+   {id:'mittsu-royal',buildingId:'bldg_2d282dbe-8bae-49d3-ba31-99848b78592b',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-32.83735,z:-147.72135,nx:-.0217252,nz:.999764,len:18.7381},observedWall:'poly-cd160427-3ca4-40ff-9254-4c27af8a9330',address:'大阪市中央区心斎橋筋2-7-11',source:'https://www.nippo-bldg.jp/building/detail/1068/',captureDate:null,notice:'건물주 사진의 남쪽 석재 띠, 기울어진 띠장, 양면 돌출 간판과 공용 입구를 참고했다. 광고 그림·입점 구성·가려진 벽면은 창작 보완이다.'},
+   {id:'mittsu-makotoya',buildingId:'bldg_22258c4c-6837-4207-84dd-bff12f4526e4',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-48.92965,z:-140.8407,nx:.01398166,nz:-.99990225,len:5.96528},observedWall:'poly-fa5031eb-3369-4308-bcdd-97734f366190',address:'大阪市中央区心斎橋筋2-6-16',source:'https://www.makotofood.co.jp/location/#104',captureDate:null,notice:'공식 점포 사진의 북쪽 목재 글판·벽부 간판·유리문·작은 차양을 참고했다. 상층·옆면과 촬영 이후의 상태는 미확인이다.'},
   {id:'nissou-souemoncho',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',front:{x:-49.9542,z:-35.23075,nx:-.0049606,nz:-.9999877,len:6.67328},replacedSurfaceIds:['poly-747f5509-bcc1-43bf-a08c-50752d892368'],replacedThroughY:8.625,source:'https://commons.wikimedia.org/wiki/File:Souemoncho-dori_2026.jpg',captureDate:'2026-09-20',notice:'소에몬초 북쪽 벽 저층과 돌출 간판의 사진에서 판독한 글자와 구조만 적용. 치수·상층·광고의 현재 상태·사진에서 가린 구간은 미확인.'},
   {id:'sanrio-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_53667908-2a62-43e5-8c6b-e526e6abf83a',front:{x:.03085,z:164.3615,nx:.9986333455,nz:-.052262455,len:7.915817879},frontSurfaceIds:['poly-22c70acd-e1bf-49e1-80ae-3472b4c9734c'],frontOpenings:[[-3.31,.025,3.31,3.02]],lowerStoreysReferenced:[1,2],lampClearance:5.7,replacedOsmSignId:'node/2326885936',source:'https://ebisubashisuji.or.jp/shops/sanrio_gift_gate/',operatorSource:'https://stores.sanrio.co.jp/8278100',address:'大阪市中央区難波1-8-3',notice:'본사·상점회 주소, OSM 점과 공식 동벽을 대조했다. 사진에 보이는 두 층의 열린 입구·가로줄 간판·여섯 창호를 재현했다. 임대 폭/깊이·촬영일·측후면·캐릭터 광고 미확인.'},
  {id:'popmart-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_8d0439b0-eade-43ad-9f25-0131fbaccf15',front:{x:-5.161,z:96.036,nx:.711,nz:.703,len:4.594},source:'https://ebisubashisuji.or.jp/shops/popmart/',address:'大阪市中央区道頓堀1-9-5',observedWalls:{east:'poly-01105011-f50b-4328-be01-3d381a88739c',corner:'poly-c9c7728a-1db1-49b4-9eea-3715f65dc1f7',south:'poly-746647c9-fcea-4c8d-a13f-0aa2d44eb60b'},notice:'상점회 사진에 나온 저층 두 높이 구간만 참고했다. 사진 촬영일·건물 전층·임대 경계·측후면 미확인. 원본 사진과 광고·캐릭터 도안은 배포하지 않는다.'},
@@ -186,6 +188,85 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
       box(g,'fukuho-clock-mount',.27,.11,.54,8.66,4.10,.23,steel);
       for(const [length,angle] of [[.22,1.0],[.29,-1.03]])box(g,'fukuho-clock-hand',.019,length,.017,8.66-Math.sin(angle)*length*.27,4.10+Math.cos(angle)*length*.27,.623,limestone).rotation.z=angle;
       fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,observedWalls:record.observedWalls,currentAppearanceVerified:false});
+     }else if(record.id==='mittsu-royal'||record.id==='mittsu-makotoya'){
+      const royal=record.id==='mittsu-royal';
+      const skin=createWallSkin('stone',royal?'#806966':'#797263',surfaceMaterials);
+      const frame=new THREE.MeshStandardMaterial({color:'#392e27',roughness:.6,metalness:.21});
+      skin.emissive.copy(skin.color);
+      skin.emissiveIntensity=.12;
+      frame.emissive.copy(frame.color);
+      frame.emissiveIntensity=.11;
+      const warm=lit('#c48e4d',.12,.65),paper=lit('#eee0b2',.22,.70);
+      for(const s of b.surfaces.filter(s=>s.kind==='WallSurface')){
+       const geo=surfaceGeometry(s.rings);if(!geo)continue;
+       const normal=new THREE.Vector3().fromBufferAttribute(geo.attributes.normal,0);geo.dispose();
+       trimSurface(normal,s.rings[0].slice(0,-1),record.id+'-stone',skin,s.sourceId,.055);
+      }
+      if(royal){
+       const fascia=new THREE.Mesh(detailGeometry(royalFascia),frame);
+       fascia.name='mittsu-royal-chamfered-fascia';fascia.position.set(0,3.58,.23);fascia.scale.set(w,.82,.71);g.add(fascia);
+       const ribbon=new THREE.MeshStandardMaterial({color:'#504346',roughness:.48,metalness:.22});
+       for(const y of [4.8,6.55,8.25])box(g,'mittsu-royal-stone-ribbon',w,.64,.045,0,y,.042,ribbon);
+       for(const y of [10,12,14.18,16.26,18.24,20.2])box(g,'mittsu-royal-tower-ribbon',6.72,.63,.05,-2.08,y,.063,ribbon);
+       for(const x of [-7.17,-4.13,-.68,3.22,6.73]){
+        box(g,'mittsu-royal-stone-pier',.19,3.25,.26,x-1.38,1.625,.095,skin);
+        box(g,'mittsu-royal-store-recess',2.74,2.92,.07,x,1.49,.11,frame);
+        box(g,'mittsu-royal-store-light',2.37,.087,.15,x,2.90,.29,warm);
+        if(x===-7.17){
+         for(let y=.18;y<2.49;y+=.12)box(g,'mittsu-royal-shutter-rib',2.33,.036,.11,x,y,.22,steel);
+        }else{
+         box(g,'mittsu-royal-entry-glass',2.4,2.52,.065,x,1.31,.21,glass);
+         for(const u of [-1.18,0,1.18])box(g,'mittsu-royal-entry-frame',.065,2.53,.12,x+u,1.31,.26,steel);
+        }
+       }
+       box(g,'mittsu-royal-directory',.58,1.76,.13,-3.14,1.35,.34,blue);
+       for(const [i,color] of ['#d4a7f0','#5498cc','#f7a972','#b69cc9'].entries())box(g,'mittsu-royal-directory-panel',.48,.28,.027,-3.14,1.92-i*.37,.423,lit(color,.16,.72));
+       const red=lit('#b42357',.25,1.08),blueEnd=lit('#2347a8',.18,.91);
+       const signX=-5.17,signY=10.37,signZ=.95;
+       box(g,'mittsu-royal-blade-case',.31,5.09,1.02,signX,signY,signZ,frame);
+       for(const y of [8.15,12.62])box(g,'mittsu-royal-sign-arm',.15,.13,1.0,signX,y,.42,steel);
+       for(const side of [-1,1]){
+        const end=new THREE.Group();end.position.set(signX+side*.162,signY,signZ);end.rotation.y=side*Math.PI/2;g.add(end);
+        box(end,'mittsu-royal-blade-red',.86,3.83,.03,0,-.10,0,red);
+        box(end,'mittsu-royal-blade-head',.86,.61,.03,0,2.11,0,blueEnd);
+        box(end,'mittsu-royal-blade-foot',.86,.23,.03,0,-2.14,0,blueEnd);
+        label(end,side<0?'mittsu-royal-blade':'mittsu-royal-blade-east','ロイヤルビル',[0,-.10,.018],{vertical:true,width:.66,height:3.54,size:.54,landmarkSign:true});
+        label(end,'mittsu-royal-nippo-'+side,'NIPPO',[0,2.11,.018],{width:.74,height:.35,size:.15,landmarkSign:true});
+       }
+       box(g,'mittsu-royal-lower-display',.22,2.72,.83,signX,6.06,.83,frame);
+       for(const side of [-1,1])box(g,'mittsu-royal-lower-display-light',.025,2.47,.69,signX+side*.117,6.06,.83,warm);
+      }else{
+       const timber=new THREE.MeshStandardMaterial({color:'#ba8751',roughness:.82});
+       box(g,'mittsu-makotoya-lower-wall',w,4.7,.12,0,2.35,.075,skin);
+       box(g,'mittsu-makotoya-entry-frame',1.81,2.54,.21,.57,1.35,.20,frame);
+       box(g,'mittsu-makotoya-door',1.31,2.15,.12,.57,1.28,.34,glass);
+       for(const x of [-.14,1.28])box(g,'mittsu-makotoya-door-stile',.10,2.22,.22,x,1.30,.38,timber);
+       box(g,'mittsu-makotoya-door-handle',.055,.40,.11,.88,1.24,.46,steel);
+       box(g,'mittsu-makotoya-main-plaque',3.31,1.13,.24,.61,3.75,.26,timber);
+       box(g,'mittsu-makotoya-main-plaque-inset',2.96,.85,.033,.61,3.75,.397,warm);
+       label(g,'mittsu-makotoya-wordmark','まこと屋',[.61,3.75,.42],{width:2.74,height:.66,size:.55,color:'#241b18',landmarkSign:true});
+       box(g,'mittsu-makotoya-menu-case',.84,1.71,.18,1.92,1.08,.25,timber);
+       box(g,'mittsu-makotoya-menu-paper',.68,1.51,.04,1.92,1.08,.36,paper);
+       box(g,'mittsu-makotoya-lantern',1.13,1.37,.29,-.80,1.01,.31,paper);
+       label(g,'mittsu-makotoya-lantern-lettering','ラーメン',[-.8,1.01,.474],{vertical:true,width:.41,height:1.15,size:.27,color:'#922525',landmarkSign:true});
+       const hood=new THREE.Mesh(detailGeometry(makotoyaTileHood),frame);
+       hood.name='mittsu-makotoya-lantern-hood';hood.position.set(-.8,1.98,.32);hood.scale.set(1.44,.34,.53);g.add(hood);
+       for(const x of [-1.38,-1.09,-.8,-.51,-.22])box(g,'mittsu-makotoya-hood-tile',.024,.035,.53,x,2.01,.32,timber).rotation.x=.50;
+       const red=lit('#b92623',.18,.82);
+       box(g,'mittsu-makotoya-blade-case',.19,1.76,.67,-1.35,3.71,.48,red);
+       for(const side of [-1,1]){
+        const end=new THREE.Group();end.position.set(-1.35+side*.10,3.71,.48);end.rotation.y=side*Math.PI/2;g.add(end);
+        box(end,'mittsu-makotoya-blade-paper',.52,1.53,.03,0,0,0,paper);
+        label(end,'mittsu-makotoya-blade-'+side,'ラーメン',[0,0,.02],{vertical:true,width:.42,height:1.37,size:.30,color:'#9b201b',landmarkSign:true});
+       }
+       box(g,'mittsu-makotoya-upper-sill',w-.16,.13,.18,0,4.75,.12,frame);
+       for(const x of [-1.47,1.44]){
+        box(g,'mittsu-makotoya-upper-frame',1.21,1.24,.13,x,5.81,.099,frame);
+        box(g,'mittsu-makotoya-upper-glass',1.02,1.01,.027,x,5.81,.176,glass);
+        box(g,'mittsu-makotoya-upper-mullion',.041,1.03,.046,x,5.81,.197,frame);
+       }
+      }
+      fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,observedWall:record.observedWall,currentAppearanceVerified:false});
      }else if(record.id==='nissou-souemoncho'){
      const wall=b.surfaces.find(s=>s.sourceId===record.replacedSurfaceIds[0]);
      if(!wall){root.remove(g);continue;}
