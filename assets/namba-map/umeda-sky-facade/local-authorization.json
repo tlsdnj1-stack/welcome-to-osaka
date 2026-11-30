@@ -1,0 +1,26 @@
+{
+  "kind": "user-reported-local-application",
+  "scope": "local-game-application",
+  "userStatement": "적용시켜줘",
+  "evidenceType": "user-reported",
+  "independentlyVerified": false,
+  "buildingId": "bldg_9dcffdb5-9431-4650-951e-7f7c715e28a9",
+  "surfaceId": "poly_UMKT018_p309_12",
+  "photoSha256": "9b45151b6cd81e9d7fb1d7508f8b33417e71ed9e66a3bde9c1068f5a8161c526",
+  "textureSha256": "01292cba4a1dff9f38c60c3691534248e409cb727e35ee846d490514e449df92",
+  "buffersSha256": "407807bbe4f6cd53e65e82902803eb67fb07843978fa3e997da7cab12f85fe2d",
+  "publicRedistributionApproved": true,
+  "registrationApproved": false,
+  "priorRightsStatement": "검증해줘 권리는 받았어",
+  "publicRedistribution": {
+    "kind": "user-attribution-redistribution-authorization",
+    "scope": "public-attribution-based",
+    "userStatement": "출처표기만 하면 상업 재배포 합법이니까 하자 시작해줘",
+    "rulingDate": "2026-11-13",
+    "attribution": "Umeda Sky Building 2026-07 2.jpg by Mr.ちゅらさん, Wikimedia Commons, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg",
+    "shareAlike": "Derivative east-observed.png and photo-informed buffers remain under CC BY-SA 3.0 with the same attribution.",
+    "independentlyVerified": false,
+    "architectureAndThirdPartyRightsIndependentlyVerified": false,
+    "registrationApproved": false
+  }
+}

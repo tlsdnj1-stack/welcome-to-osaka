@@ -1,0 +1,157 @@
+{
+  "districtId": "umeda",
+  "origin": {
+    "lat": 34.669067,
+    "lon": 135.5013
+  },
+  "sourceBounds": [
+    -1126.1299,
+    -4152.817,
+    338.7545,
+    -3209.827
+  ],
+  "latLonBounds": [
+    34.698,
+    135.489,
+    34.7065,
+    135.505
+  ],
+  "placedBounds": [
+    -1126.1299,
+    -2252.817,
+    338.7545,
+    -1309.8270000000002
+  ],
+  "station": {
+    "id": "osaka-station",
+    "ko": "오사카역",
+    "ja": "大阪駅",
+    "lat": 34.7025087,
+    "lon": 135.4961773,
+    "osmType": "relation",
+    "osmId": 17915329,
+    "source": "https://www.openstreetmap.org/relation/17915329",
+    "officialSource": "https://eki.jr-odekake.net/top?id=0610130",
+    "coordinateMeaning": "OSM station-building representative point, not a ground arrival",
+    "sourcePosition": [
+      -469.0102,
+      -3710.0222
+    ],
+    "placedPosition": [
+      -469.0102,
+      -1810.0221999999999
+    ]
+  },
+  "destinations": [
+    {
+      "id": "sakurabashi-gate",
+      "ko": "오사카역 사쿠라바시 출구 앞",
+      "ja": "大阪駅 桜橋口前",
+      "anchor": {
+        "id": "sakurabashi-gate",
+        "ko": "오사카역 사쿠라바시 출구 앞",
+        "ja": "大阪駅 桜橋口前",
+        "lat": 34.7014024,
+        "lon": 135.4948312,
+        "osmType": "node",
+        "osmId": 3375274239,
+        "source": "https://www.openstreetmap.org/node/3375274239"
+      },
+      "sourcePosition": [
+        -589.2519,
+        -3581.8945
+      ],
+      "placedPosition": [
+        -589.2519,
+        -1681.8944999999999
+      ],
+      "roadGmlId": "tran_2585f594-61e6-4d82-8bc2-fc3ec2228614",
+      "roadSurfaceId": "tran_2585f594-61e6-4d82-8bc2-fc3ec2228614:lod1MultiSurface:polygon:0",
+      "roadSourceFile": "districts/sources/plateau-2025/udx/tran/52350349_tran_6697_op.gml",
+      "distanceFromAnchorMeters": 6.1733,
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "status": "offline geometric candidate; access restrictions and in-game traversal not verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "districts/sources/plateau-2025/udx/bldg/52350339_bldg_6697_op.gml",
+      "sha256": "05cd64077d90a26b992c6b4b3df576ebe887735eb673244d49e268ce10fbcd0a",
+      "bytes": 30202098
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/bldg/52350349_bldg_6697_op.gml",
+      "sha256": "1d4238ea5923cf0cc34dde79cfe4d64ec8d96e3d2593bec2fab28a5fb34f7175",
+      "bytes": 27580155
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/bldg/52350430_bldg_6697_op.gml",
+      "sha256": "4b612f8573ecca492f3ccc07ac5825c0eaac0fbf1a459acd9c7b157eec367c59",
+      "bytes": 36297986
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/bldg/52350440_bldg_6697_op.gml",
+      "sha256": "4fe5451b9c32f7cfb48a21fcbd9d217fc902298eaffc0ef43cdd918a8270bc66",
+      "bytes": 44776976
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/tran/52350339_tran_6697_op.gml",
+      "sha256": "fb340ff2656ec6a163efc86103c8eb28673281cd6f673ea6941713a8f749a04f",
+      "bytes": 1557869
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/tran/52350349_tran_6697_op.gml",
+      "sha256": "72e2257971a339f4f978c6305b2c5b4d9f073a9afe4ef52477ae3d745f1b4971",
+      "bytes": 1422915
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/tran/52350430_tran_6697_op.gml",
+      "sha256": "d6c28f72a24bbee9da734a8c75d01d7abbf755427a67a9fa02d19a3d60643c79",
+      "bytes": 2067953
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/tran/52350440_tran_6697_op.gml",
+      "sha256": "fe5c633858b839617a8a715410d0edb6bc8d1d80ed24ef6dddc8c7064ef0fee7",
+      "bytes": 2713601
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/dem/523503_dem_6697_05_op.gml",
+      "sha256": "5e259b06dcfb0c1a3f91f263e523966108edaf1e97665f749b2f019aed5caf99",
+      "bytes": 446003837
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/dem/523503_dem_6697_55_op.gml",
+      "sha256": "d5aff9882af4ffeab16b64d0abdd8774f1cb95702b0675641328345d0547892b",
+      "bytes": 466724932
+    },
+    {
+      "path": "districts/sources/plateau-2025/udx/dem/523504_dem_6697_00_op.gml",
+      "sha256": "f4959a5675dd99151e1e8266ad37d83f503082a06f86804f66a1e099227ae281",
+      "bytes": 503844882
+    }
+  ],
+  "gmlIdCounts": {
+    "buildings": 1583,
+    "roads": 905,
+    "roadSurfaces": 905
+  },
+  "lodCounts": {
+    "1": 1139,
+    "2": 444
+  },
+  "footprintSourceCounts": {
+    "lod0FootPrint": 1562,
+    "lod0RoofEdge": 21
+  },
+  "terrainTriangles": 89623,
+  "terrainCoverageFraction": 1.0,
+  "nambaDuplicateBuildingIds": [],
+  "subsetGmlNotice": "selected original cityObjectMember geometry; original file envelope retained; do not treat envelope as tile bounds",
+  "gaps": [
+    "between-district geography intentionally omitted, not filled with copied geometry",
+    "river-water rendering/cutout and bridge/ramp traversal not implemented",
+    "building facade imagery and landmark models are separate follow-up work",
+    "station and dyke arrivals are offline candidates, not certified pedestrian routes"
+  ]
+}

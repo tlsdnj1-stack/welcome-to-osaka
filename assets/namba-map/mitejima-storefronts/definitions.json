@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "region": "misenjima",
+  "origin": {
+    "lat": 34.669067,
+    "lon": 135.5013
+  },
+  "stores": [
+    {
+      "id": "maruhachi-mitejima",
+      "name": "スーパーマルハチ みてじま店",
+      "address": "大阪府大阪市西淀川区御幣島2-16-25",
+      "officialUrl": "https://www.supermaruhachi.co.jp/shop/mitejima/",
+      "officialPin": {
+        "lat": 34.7149766,
+        "lon": 135.455478,
+        "source": "official branch page Google place !3d/!4d, not viewport center"
+      },
+      "gmlId": "bldg_fdf0db3a-aa47-447a-9e34-151fd8742913",
+      "sourceId": "bldg_fdf0db3a-aa47-447a-9e34-151fd8742913:lod1Solid:polygon:3",
+      "sourceRings": [
+        [
+          [
+            -4216.0424,
+            -4.7709,
+            -5074.1757
+          ],
+          [
+            -4191.9877,
+            -4.7709,
+            -5074.0949
+          ],
+          [
+            -4191.9877,
+            0.5971,
+            -5074.0949
+          ],
+          [
+            -4216.0424,
+            0.5971,
+            -5074.1757
+          ],
+          [
+            -4216.0424,
+            -4.7709,
+            -5074.1757
+          ]
+        ]
+      ],
+      "sourceFile": {
+        "path": "assets/namba-map/districts/sources/plateau-2025/udx/bldg/52350356_bldg_6697_op.gml",
+        "bytes": 43159686,
+        "sha256": "4efebb443b812dab95fd6031d01cafeef7db3403f0580f51ffef96b74d773e97"
+      },
+      "baseY": -4.7709,
+      "height": 5.368,
+      "texture": "assets/namba-map/mitejima-storefronts/maruhachi-south-fascia-2011-v1.jpg",
+      "textureSize": [
+        1024,
+        170
+      ],
+      "sourcePhoto": {
+        "path": "assets/references/mitejima-storefront-survey/commons-44755122.jpg",
+        "bytes": 955521,
+        "sha256": "2bb49de3551e49da8c4ba5aff22248826db044232150cef7caafad5b7cac9025"
+      },
+      "sourcePhotoSha1": "ebcfb01b3850ff3a64656944eb7ecedc66ec440d",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Super_Maruhachi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "author": "Mr.ちゅらさん",
+      "captureDate": "2011-08-24 12:31:50",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceQuadPixels": [
+        [
+          280,
+          645
+        ],
+        [
+          750,
+          578
+        ],
+        [
+          750,
+          697
+        ],
+        [
+          280,
+          749
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.109375,
+          0.3359375
+        ],
+        [
+          0.29296875,
+          0.30104166666666665
+        ],
+        [
+          0.29296875,
+          0.36302083333333335
+        ],
+        [
+          0.109375,
+          0.39010416666666664
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "placementEstimated": true,
+      "mount": {
+        "from": 0.28,
+        "to": 0.68,
+        "bottom": 3.67,
+        "top": 5.27,
+        "depth": 0.025
+      },
+      "photoCoverage": "south upper fascia only",
+      "relief": {
+        "from": 0.28,
+        "to": 0.68,
+        "canopyBottom": 3.13,
+        "canopyTop": 3.35,
+        "projection": 0.38,
+        "columnWidth": 0.11,
+        "columnDepth": 0.13,
+        "columnFractions": [
+          0,
+          0.3333333333333333,
+          0.6666666666666666,
+          1
+        ],
+        "status": "photo-referenced inferred spacing/depth, four supports only under this panel; not measured architecture"
+      },
+      "fullEnvelopeVerified": false,
+      "currentAppearanceVerified": false,
+      "groundFloorPhotoVerified": false,
+      "runtimeScreenReviewed": false,
+      "unverified": [
+        "east entrance and glazing",
+        "north/west facades",
+        "roof details",
+        "south facade outside this panel",
+        "current fascia lettering and hours",
+        "measured sign mounting and canopy dimensions"
+      ],
+      "changes": "Perspective crop of the south fascia; no generated/inpainted pixels. Derivative photo remains CC BY-SA 4.0. Separate canopy/posts are estimated 3D relief.",
+      "textureDigest": {
+        "path": "assets/namba-map/mitejima-storefronts/maruhachi-south-fascia-2011-v1.jpg",
+        "bytes": 59082,
+        "sha256": "af53fb4afa218a76e53414d33086ef2732e42e02f20a0d5d8723cc5886df2f10"
+      }
+    }
+  ],
+  "scope": "One historical partial storefront, not a whole facade or current-shop completion."
+}

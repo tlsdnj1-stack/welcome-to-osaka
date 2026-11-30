@@ -1,0 +1,142 @@
+{
+ "version": 1,
+ "id": "namba-donki-wheel-frontage-v1",
+ "region": "namba",
+ "buildingId": "bldg_62a12ed7-ad07-4a43-8a33-c8720026bbaa",
+ "osmWayId": 161880871,
+ "identityBasis": "OSM way 161880871 name=ドン・キホーテ shop=variety_store + PLATEAU osmFootprintIoU=0.9579 + centroid match 0.5m",
+ "photo": {
+  "path": "ebisu-tower-2023-wall.png",
+  "sha256": "ae2f760570e14ca4593ccb2b82ec7977da4e08f66a26e4a8229ce0d770611f04",
+  "size": [
+   2835,
+   3881
+  ],
+  "bytes": 2136313,
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg",
+  "sourceFile": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ebisu_Tower_%282023%2C_Osaka%29.jpg",
+  "author": "Dudva",
+  "captureDate": "2023-12-04",
+  "license": "CC0-1.0",
+  "licenseNote": "Commons title says Ebisu Tower but the photographed wall is the MEGA Don Quijote Dotonbori wheel facade (mascot holds a ドンキホーテ bag; Wonder Ferris gondolas). Identity via OSM name exact match.",
+  "metadataEvidence": "assets/references/district-skin-sources/namba/ebisu-tower-2023-imageinfo.json",
+  "metadataSha256": "cdf00e79a12a03b736707464ecf88feb49b3c6bb38d9cf024df7b259037ed683",
+  "originalSha256": "4c1cdbdc2a63ea81b03eb2869d4b930a13fe68dc29da1f2cecd6d17c686bc8b9",
+  "derivation": "tools/build_donki_wall_alpha.py v3: 경계/고립 하늘 블루+상부 42% 구름 성분 alpha0, 3px 안전마진, RGBA PNG 변환",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg",
+  "originalFile": "File:Ebisu Tower (2023, Osaka).jpg"
+ },
+ "wall": {
+  "normal": "south(+z, Dotonbori river side)",
+  "x0": 114.421,
+  "x1": 147.0267,
+  "bottom": -3.5629,
+  "top": 41.0091,
+  "zFront": -14.585,
+  "sourceSurfaces": [
+   {
+    "sourceId": "poly-6907a4a4-e969-4296-bd70-cfc754dad301",
+    "rings": [
+     [
+      [
+       147.0267,
+       -3.5629,
+       -14.5932
+      ],
+      [
+       147.0267,
+       21.4931,
+       -14.5932
+      ],
+      [
+       114.421,
+       21.4931,
+       -14.7921
+      ],
+      [
+       114.421,
+       -3.5629,
+       -14.7921
+      ],
+      [
+       147.0267,
+       -3.5629,
+       -14.5932
+      ]
+     ]
+    ]
+   },
+   {
+    "sourceId": "poly-e08f8328-231a-4baf-b570-682efe5a18b3",
+    "rings": [
+     [
+      [
+       114.421,
+       24.7491,
+       -14.7921
+      ],
+      [
+       147.0267,
+       24.7491,
+       -14.5932
+      ],
+      [
+       147.0267,
+       41.0091,
+       -14.5932
+      ],
+      [
+       114.421,
+       41.0091,
+       -14.7921
+      ],
+      [
+       114.421,
+       24.7491,
+       -14.7921
+      ]
+     ]
+    ]
+   },
+   {
+    "sourceId": "poly-eb051878-f05f-41eb-a375-5ef3cf968612",
+    "rings": [
+     [
+      [
+       114.421,
+       21.4931,
+       -14.7921
+      ],
+      [
+       147.0267,
+       21.4931,
+       -14.5932
+      ],
+      [
+       147.0267,
+       24.7491,
+       -14.5932
+      ],
+      [
+       114.421,
+       24.7491,
+       -14.7921
+      ],
+      [
+       114.421,
+       21.4931,
+       -14.7921
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "placement": {
+  "panelIsWallRectangle": true,
+  "occlusion": "street canopy + wheel structure overlap the wall in the photo; the wheel rises above the parapet yet is compressed into the wall rectangle (stylized, not true relief)",
+  "cameraAssumption": "viewer side = Dotonbori river / Ebisubashi side, matching the wall normal",
+  "currentAppearanceVerified": false,
+  "fullEnvelopeVerified": false
+ }
+}

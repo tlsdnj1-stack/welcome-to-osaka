@@ -1,0 +1,216 @@
+{
+  "id": "misenjima",
+  "name": "미테지마·御幣島역·요도가와 제방",
+  "path": "districts/misenjima/map-data.json",
+  "bbox": [
+    -4605.2303,
+    -5206.747,
+    -2499.459,
+    -3764.527
+  ],
+  "geographicBounds": [
+    34.703,
+    135.451,
+    34.716,
+    135.474
+  ],
+  "offset": [
+    1350,
+    3000
+  ],
+  "coordinateFrame": "all tile geometry uses common project origin; offset is display compression only",
+  "station": {
+    "id": "mitejima-station",
+    "ko": "미테지마역",
+    "ja": "御幣島駅",
+    "lat": 34.7127807,
+    "lon": 135.4557073,
+    "osmType": "node",
+    "osmId": 8064892577,
+    "source": "https://www.openstreetmap.org/node/8064892577",
+    "officialSource": "https://eki.jr-odekake.net/barrierfree?id=0612306",
+    "underground": true,
+    "gateLevel": "B1F",
+    "stepFreeEntrance": "2号出口",
+    "coordinateMeaning": "underground station reference point; no invented surface station building",
+    "sourcePosition": [
+      -4174.2522,
+      -4849.5979
+    ],
+    "placedPosition": [
+      -2824.2522,
+      -1849.5978999999998
+    ]
+  },
+  "destinations": [
+    {
+      "id": "mitejima-exit-2",
+      "ko": "미테지마역 2번 출구 앞",
+      "ja": "御幣島駅 2号出口前",
+      "anchor": {
+        "id": "mitejima-exit-2",
+        "ko": "미테지마역 2번 출구 앞",
+        "ja": "御幣島駅 2号出口前",
+        "lat": 34.7120369,
+        "lon": 135.4555715,
+        "osmType": "node",
+        "osmId": 1996735353,
+        "source": "https://www.openstreetmap.org/node/1996735353"
+      },
+      "sourcePosition": [
+        -4186.2728,
+        -4767.0829
+      ],
+      "placedPosition": [
+        -2836.2727999999997,
+        -1767.0829000000003
+      ],
+      "roadGmlId": "tran_51a7f49b-48c0-43fe-8131-c82e2f266fb5",
+      "roadSurfaceId": "tran_51a7f49b-48c0-43fe-8131-c82e2f266fb5:lod1MultiSurface:polygon:0",
+      "roadSourceFile": "districts/sources/plateau-2025/udx/tran/52350356_tran_6697_op.gml",
+      "distanceFromAnchorMeters": 0.4126,
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "status": "offline geometric candidate; access restrictions and in-game traversal not verified",
+      "lookAt": [
+        -4189.685386449932,
+        0,
+        -4767.080706000308
+      ]
+    },
+    {
+      "id": "yodogawa-dyke",
+      "ko": "요도가와 제방 보행로",
+      "ja": "淀川堤防の歩道",
+      "lat": 34.7094331,
+      "lon": 135.4717064,
+      "osmType": "node",
+      "osmId": 4597809347,
+      "source": "https://www.openstreetmap.org/node/4597809347",
+      "waySource": "https://www.openstreetmap.org/way/463348561",
+      "officialSource": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000393876.html",
+      "wayTags": {
+        "embankment": "yes",
+        "highway": "footway",
+        "motor_vehicle": "no",
+        "surface": "paved"
+      },
+      "sourcePosition": [
+        -2709.4502,
+        -4478.2151
+      ],
+      "placedPosition": [
+        -1359.4502000000002,
+        -1478.2151000000003
+      ],
+      "arrivalCandidate": {
+        "id": "yodogawa-dyke",
+        "ko": "요도가와 제방 보행로",
+        "ja": "淀川堤防の歩道",
+        "anchor": {
+          "id": "yodogawa-dyke",
+          "ko": "요도가와 제방 보행로",
+          "ja": "淀川堤防の歩道",
+          "lat": 34.7094331,
+          "lon": 135.4717064,
+          "osmType": "node",
+          "osmId": 4597809347,
+          "source": "https://www.openstreetmap.org/node/4597809347",
+          "waySource": "https://www.openstreetmap.org/way/463348561",
+          "officialSource": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000393876.html",
+          "wayTags": {
+            "embankment": "yes",
+            "highway": "footway",
+            "motor_vehicle": "no",
+            "surface": "paved"
+          }
+        },
+        "sourcePosition": [
+          -2709.4502,
+          -4478.2151
+        ],
+        "placedPosition": [
+          -1359.4502000000002,
+          -1478.2151000000003
+        ],
+        "roadGmlId": "tran_d3fcb0b2-a391-445a-8e14-a217a6594825",
+        "roadSurfaceId": "tran_d3fcb0b2-a391-445a-8e14-a217a6594825:lod1MultiSurface:polygon:0",
+        "roadSourceFile": "districts/sources/plateau-2025/udx/tran/52350357_tran_6697_op.gml",
+        "distanceFromAnchorMeters": 0.0,
+        "onOfficialRoad": true,
+        "outsideSourceBuildings": true,
+        "status": "offline geometric candidate; access restrictions and in-game traversal not verified"
+      }
+    },
+    {
+      "id": "maruhachi-mitejima",
+      "ko": "마루하치 미테지마점 앞",
+      "ja": "マルハチみてじま店前",
+      "sourcePosition": [
+        -4187.581217447917,
+        -5066.635091145833
+      ],
+      "lookAt": [
+        -4204.496227974799,
+        -0.3009000000000004,
+        -5074.111916141035
+      ],
+      "source": "https://www.supermaruhachi.co.jp/shop/mitejima/",
+      "arrivalEvidence": "docs/diagnostics/mitejima-storefronts/parent-browser/report.json",
+      "status": "original rendered road triangle; actual browser canStand and walking arrival verified; photo is historical partial frontage"
+    },
+    {
+      "id": "utajimabashi-post-office",
+      "ko": "우타지마바시 우체국 앞",
+      "ja": "西淀川歌島橋郵便局前",
+      "sourcePosition": [
+        -4286.702473958333,
+        -4984.982584635417
+      ],
+      "lookAt": [
+        -4294.289949075121,
+        -2.5301,
+        -4987.959892349986
+      ],
+      "source": "https://map.japanpost.jp/p/search/dtl/300141294000/",
+      "arrivalEvidence": "docs/diagnostics/mitejima-post-office/parent-browser/report.json",
+      "status": "original road triangle; browser canStand and walking verified; southeast chamfer from 2024 photo, current appearance unverified"
+    },
+    {
+      "id": "resona-utajimabashi",
+      "ko": "리소나은행 우타지마바시지점 보기",
+      "ja": "りそな銀行 歌島橋支店を見る",
+      "anchor": {
+        "id": "resona-utajimabashi",
+        "lat": 34.711065,
+        "lon": 135.455305,
+        "source": "https://www.resonabank.co.jp/kojin/tenpo_atm/store/index.html?sid=id_00429"
+      },
+      "sourcePosition": [
+        -4209.066080729167,
+        -4629.29541015625
+      ],
+      "placedPosition": [
+        -2859.066080729167,
+        -1629.29541015625
+      ],
+      "roadGmlId": "tran_60dc9671-d14d-4238-b28d-b2a9053a078e",
+      "roadSurfaceId": "tran_60dc9671-d14d-4238-b28d-b2a9053a078e:lod1MultiSurface:polygon:0",
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "lookAt": [
+        -4216.889173048581,
+        2.9224000000000006,
+        -4649.392444752332
+      ],
+      "status": "원본 도로·게임 보행·정면 시야 검증 위치. 실제 접근권·2026 현행·전체 외관은 미확인."
+    }
+  ],
+  "sourceMeshes": [
+    "52350346",
+    "52350347",
+    "52350356",
+    "52350357"
+  ],
+  "coveragePath": "districts/misenjima/coverage.json"
+}

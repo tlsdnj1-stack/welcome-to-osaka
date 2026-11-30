@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "region": "misenjima",
+  "name": "りそな銀行 歌島橋支店",
+  "address": "大阪府大阪市西淀川区御幣島2-1-2",
+  "coTenant": "関西みらい銀行 出来島支店",
+  "officialUrl": "https://www.resonabank.co.jp/kojin/tenpo_atm/store/index.html?sid=id_00429",
+  "addressPoint": {
+    "lat": 34.711065,
+    "lon": 135.455305,
+    "source": "official branch JSON-LD geo, not map viewport center"
+  },
+  "gmlId": "bldg_6e418614-5cbf-4fb6-85f2-92cb5140da99",
+  "sourceId": "bldg_6e418614-5cbf-4fb6-85f2-92cb5140da99:lod1Solid:polygon:1",
+  "sourceRings": [
+    [
+      [
+        -4221.3988,
+        -4.7526,
+        -4648.0389
+      ],
+      [
+        -4198.4586,
+        -4.7526,
+        -4655.164
+      ],
+      [
+        -4198.4586,
+        5.4871,
+        -4655.164
+      ],
+      [
+        -4221.3988,
+        5.4871,
+        -4648.0389
+      ],
+      [
+        -4221.3988,
+        -4.7526,
+        -4648.0389
+      ]
+    ]
+  ],
+  "sourceFootprints": [
+    [
+      [
+        [
+          -4221.3988,
+          -4648.0389
+        ],
+        [
+          -4198.4586,
+          -4655.164
+        ],
+        [
+          -4197.9589,
+          -4655.1668
+        ],
+        [
+          -4196.9594,
+          -4655.1722
+        ],
+        [
+          -4196.2125,
+          -4655.6763
+        ],
+        [
+          -4195.9653,
+          -4656.1777
+        ],
+        [
+          -4186.9849,
+          -4658.9767
+        ],
+        [
+          -4191.5496,
+          -4673.2037
+        ],
+        [
+          -4194.5426,
+          -4672.1874
+        ],
+        [
+          -4196.0594,
+          -4675.4296
+        ],
+        [
+          -4222.2498,
+          -4666.7867
+        ],
+        [
+          -4221.2301,
+          -4663.0417
+        ],
+        [
+          -4225.4684,
+          -4661.2685
+        ],
+        [
+          -4221.3988,
+          -4648.0389
+        ]
+      ]
+    ]
+  ],
+  "origin": {
+    "lat": 34.669067,
+    "lon": 135.5013
+  },
+  "baseY": -4.7526,
+  "height": 10.2397,
+  "sourceFile": {
+    "path": "assets/namba-map/districts/sources/plateau-2025/udx/bldg/52350356_bldg_6697_op.gml",
+    "bytes": 43159686,
+    "sha256": "4efebb443b812dab95fd6031d01cafeef7db3403f0580f51ffef96b74d773e97"
+  },
+  "sourcePhoto": {
+    "path": "assets/references/mitejima-resona-survey/original.jpg",
+    "bytes": 908186,
+    "sha256": "8cdb9ddd78740d5ea7545c0cb521c413eefad5627eb60c8c45adca1837d83b31"
+  },
+  "sourcePhotoSha1": "63c0c88e02cef0d5d261a5f48c8a7f54ad7a91c3",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Suikotei",
+  "captureDate": "30 December 2024 15:22:20",
+  "uploadDate": "2025-02-26 12:51:53",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "originalWallVerified": true,
+  "originalPhotoVerified": true,
+  "id": "resona-utajimabashi-western-upper-fascia",
+  "visibleSign": "りそな銀行",
+  "wallFacing": "south-southeast",
+  "originalHeightVerified": true,
+  "placementEstimated": true,
+  "fullSignVerified": false,
+  "fullEnvelopeVerified": false,
+  "currentAppearanceVerified": false,
+  "runtimeScreenReviewed": false,
+  "photoCoverage": "western upper fascia: photographed exposed Resona logo and lettering, excluding traffic silhouette with safety margin",
+  "foregroundPolicy": "binary alpha cutout; no pole/vehicle/tree pixels, no inpainting, cloning, synthetic lettering or hidden-letter reconstruction",
+  "lightingPolicy": "unlit sRGB photographed daylight; no brightness/color alteration, no live/night illumination claim",
+  "unverified": [
+    "exact surveyed parapet/fascia elevations and photo-to-wall fractions",
+    "logo and lower lettering hidden by traffic equipment",
+    "right-hand Kansai Mirai co-tenant sign excluded, not relabelled as Resona",
+    "roof/tower and full building envelope",
+    "appearance after 2024-12-30",
+    "shared-scene GPU/day-night acceptance"
+  ],
+  "changes": "Perspective correction, resize, conservative traffic alpha cutout and transparent RGB removal only; no hidden text restored.",
+  "photos": [
+    {
+      "key": "western-upper-fascia",
+      "path": "assets/namba-map/mitejima-resona-fascia/western-upper-fascia-2024-v1.png",
+      "size": [
+        1024,
+        331
+      ],
+      "sourceQuadPixels": [
+        [
+          391,
+          737
+        ],
+        [
+          935,
+          761
+        ],
+        [
+          931,
+          938
+        ],
+        [
+          383,
+          914
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "sourceQuadNormalized": [
+        [
+          0.1661708457288568,
+          0.41709111488398415
+        ],
+        [
+          0.3973650658733532,
+          0.43067345783814376
+        ],
+        [
+          0.3956651083722907,
+          0.5308432371250708
+        ],
+        [
+          0.16277093072673182,
+          0.5172608941709111
+        ]
+      ],
+      "excludedSourcePolygonPixels": [
+        [
+          365,
+          774
+        ],
+        [
+          460,
+          785
+        ],
+        [
+          474,
+          810
+        ],
+        [
+          948,
+          864
+        ],
+        [
+          950,
+          1000
+        ],
+        [
+          365,
+          1000
+        ]
+      ],
+      "maskSafetyPixels": 6,
+      "cornersEstimated": true,
+      "from": 0.006,
+      "to": 0.386,
+      "bottom": 6.2,
+      "top": 9.15,
+      "offset": 0.045,
+      "placementEstimated": true,
+      "fullSignVerified": false,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona-fascia/western-upper-fascia-2024-v1.png",
+        "bytes": 149673,
+        "sha256": "9f7228d532f4e11ff7e1c3009387b156d02b156b60cbc778cb3884597c9115ab"
+      },
+      "opaquePixels": 131072,
+      "transparentPixels": 207872
+    }
+  ]
+}

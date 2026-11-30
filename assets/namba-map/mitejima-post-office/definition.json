@@ -1,0 +1,1238 @@
+{
+  "version": 1,
+  "region": "misenjima",
+  "id": "nishiyodogawa-utajimabashi-post-office",
+  "name": "西淀川歌島橋郵便局",
+  "address": "大阪府大阪市西淀川区御幣島2-13-1",
+  "officialUrl": "https://map.japanpost.jp/p/search/dtl/300141294000/",
+  "addressEvidence": "Japan Post official PDF row 33; GSI exact address point; GML exact gml:name + block 13 + 2 storeys",
+  "addressPoint": {
+    "lat": 34.71402,
+    "lon": 135.454376,
+    "source": "GSI address search, not official shop pin or camera point"
+  },
+  "gmlId": "bldg_443d9580-be81-4b10-ab77-840c461a1a74",
+  "sourceId": "bldg_443d9580-be81-4b10-ab77-840c461a1a74:lod1Solid:polygon:2",
+  "sourceRings": [
+    [
+      [
+        -4295.6725,
+        -4.9801,
+        -4986.6869
+      ],
+      [
+        -4292.7669,
+        -4.9801,
+        -4989.464
+      ],
+      [
+        -4292.7669,
+        1.5771,
+        -4989.464
+      ],
+      [
+        -4295.6725,
+        1.5771,
+        -4986.6869
+      ],
+      [
+        -4295.6725,
+        -4.9801,
+        -4986.6869
+      ]
+    ]
+  ],
+  "origin": {
+    "lat": 34.669067,
+    "lon": 135.5013
+  },
+  "baseY": -4.9801,
+  "height": 6.5572,
+  "sourceFile": {
+    "path": "assets/namba-map/districts/sources/plateau-2025/udx/bldg/52350356_bldg_6697_op.gml",
+    "bytes": 43159686,
+    "sha256": "4efebb443b812dab95fd6031d01cafeef7db3403f0580f51ffef96b74d773e97"
+  },
+  "sourcePhoto": {
+    "path": "assets/references/mitejima-post-office-survey/original.jpg",
+    "bytes": 1089298,
+    "sha256": "89843c87604ea111f0271bd9df503ff65306afafb417736c7d30c43e6f7b078f"
+  },
+  "sourcePhotoSha1": "2da9c1a7c4a362d154986011345d8efcfbc311ef",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Nishiyodogawa_Utajimabashi_Post_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Suikotei",
+  "captureDate": "30 December 2024 15:33:55",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "photos": [
+    {
+      "key": "upper",
+      "path": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "size": [
+        1024,
+        843
+      ],
+      "sourceQuadPixels": [
+        [
+          1019,
+          154
+        ],
+        [
+          1869,
+          228
+        ],
+        [
+          1864,
+          954
+        ],
+        [
+          1001,
+          921
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.4117171717171717,
+          0.08288482238966631
+        ],
+        [
+          0.7551515151515151,
+          0.12271259418729817
+        ],
+        [
+          0.7531313131313131,
+          0.5134553283100107
+        ],
+        [
+          0.40444444444444444,
+          0.49569429494079653
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+        "bytes": 327606,
+        "sha256": "f96c6be0675def4fe7295060d0d36cd24cbfcaee19ec1df0deef92db1386055a"
+      }
+    },
+    {
+      "key": "name",
+      "path": "assets/namba-map/mitejima-post-office/name-2024-v1.jpg",
+      "size": [
+        1024,
+        124
+      ],
+      "sourceQuadPixels": [
+        [
+          1007,
+          927
+        ],
+        [
+          1845,
+          963
+        ],
+        [
+          1793,
+          1058
+        ],
+        [
+          1052,
+          1037
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.4068686868686869,
+          0.49892357373519913
+        ],
+        [
+          0.7454545454545455,
+          0.5182992465016146
+        ],
+        [
+          0.7244444444444444,
+          0.5694294940796556
+        ],
+        [
+          0.42505050505050507,
+          0.5581270182992465
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/name-2024-v1.jpg",
+        "bytes": 32218,
+        "sha256": "3b26f6c37f34be15bddf2ada4e452383716f0753472fc90282c7b6fa021d3ecb"
+      }
+    },
+    {
+      "key": "transom",
+      "path": "assets/namba-map/mitejima-post-office/transom-2024-v1.jpg",
+      "size": [
+        896,
+        186
+      ],
+      "sourceQuadPixels": [
+        [
+          1089,
+          1046
+        ],
+        [
+          1673,
+          1070
+        ],
+        [
+          1671,
+          1167
+        ],
+        [
+          1087,
+          1148
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.44,
+          0.5629709364908504
+        ],
+        [
+          0.675959595959596,
+          0.5758880516684607
+        ],
+        [
+          0.6751515151515152,
+          0.6280947255113025
+        ],
+        [
+          0.4391919191919192,
+          0.6178686759956943
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/transom-2024-v1.jpg",
+        "bytes": 35616,
+        "sha256": "019655d750f0b426565b96dd514bead986e88db4e8f1fecb29e6dc6ec6578fce"
+      }
+    },
+    {
+      "key": "door",
+      "path": "assets/namba-map/mitejima-post-office/door-2024-v1.jpg",
+      "size": [
+        640,
+        717
+      ],
+      "sourceQuadPixels": [
+        [
+          1188,
+          1195
+        ],
+        [
+          1571,
+          1209
+        ],
+        [
+          1568,
+          1630
+        ],
+        [
+          1185,
+          1629
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.48,
+          0.6431646932185145
+        ],
+        [
+          0.6347474747474747,
+          0.6506996770721205
+        ],
+        [
+          0.6335353535353535,
+          0.8772874058127018
+        ],
+        [
+          0.47878787878787876,
+          0.8767491926803014
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/door-2024-v1.jpg",
+        "bytes": 124336,
+        "sha256": "8774f5208c6a4348cffe53343ed658dfd23d32b83b35cac87507f5d651c59ce4"
+      }
+    },
+    {
+      "key": "left-glass",
+      "path": "assets/namba-map/mitejima-post-office/left-glass-2024-v1.jpg",
+      "size": [
+        192,
+        826
+      ],
+      "sourceQuadPixels": [
+        [
+          1082,
+          1180
+        ],
+        [
+          1174,
+          1188
+        ],
+        [
+          1173,
+          1625
+        ],
+        [
+          1080,
+          1620
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.43717171717171716,
+          0.635091496232508
+        ],
+        [
+          0.47434343434343434,
+          0.6393972012917115
+        ],
+        [
+          0.47393939393939394,
+          0.8745963401506996
+        ],
+        [
+          0.43636363636363634,
+          0.8719052744886975
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/left-glass-2024-v1.jpg",
+        "bytes": 42506,
+        "sha256": "fdea5db40cf67ab2a1e03cfd4d3c1e1f7f69de913f7c09c2845017a6968c7833"
+      }
+    },
+    {
+      "key": "right-glass-top",
+      "path": "assets/namba-map/mitejima-post-office/right-glass-top-2024-v1.jpg",
+      "size": [
+        192,
+        386
+      ],
+      "sourceQuadPixels": [
+        [
+          1577,
+          1199
+        ],
+        [
+          1670,
+          1204
+        ],
+        [
+          1668,
+          1365
+        ],
+        [
+          1576,
+          1360
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.6371717171717172,
+          0.6453175457481163
+        ],
+        [
+          0.6747474747474748,
+          0.6480086114101185
+        ],
+        [
+          0.673939393939394,
+          0.7346609257265877
+        ],
+        [
+          0.6367676767676768,
+          0.7319698600645855
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/right-glass-top-2024-v1.jpg",
+        "bytes": 19819,
+        "sha256": "b25f18039fc7279e5a5dbd886eabd26a76659aa8f9da018b8942a3534ea5a12a"
+      }
+    },
+    {
+      "key": "left-pier",
+      "path": "assets/namba-map/mitejima-post-office/left-pier-2024-v1.jpg",
+      "size": [
+        160,
+        1097
+      ],
+      "sourceQuadPixels": [
+        [
+          1001,
+          1037
+        ],
+        [
+          1075,
+          1045
+        ],
+        [
+          1071,
+          1618
+        ],
+        [
+          993,
+          1610
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.40444444444444444,
+          0.5581270182992465
+        ],
+        [
+          0.43434343434343436,
+          0.56243272335845
+        ],
+        [
+          0.43272727272727274,
+          0.8708288482238966
+        ],
+        [
+          0.4012121212121212,
+          0.8665231431646933
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-post-office/left-pier-2024-v1.jpg",
+        "bytes": 24490,
+        "sha256": "f43591fcc2d006694c56bcc82b594a9e4b0d5b37290be67088e3a1754ba2a485"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "upper-tile-0",
+      "role": "tile-skin",
+      "from": 0,
+      "to": 0.123,
+      "bottom": 5.83558,
+      "top": 6.5572,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        0.123,
+        0.225
+      ]
+    },
+    {
+      "id": "upper-tile-1",
+      "role": "tile-skin",
+      "from": 0,
+      "to": 0.123,
+      "bottom": 5.787472,
+      "top": 5.83558,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0.225,
+        0.123,
+        0.24
+      ]
+    },
+    {
+      "id": "upper-tile-2",
+      "role": "tile-skin",
+      "from": 0,
+      "to": 0.123,
+      "bottom": 4.1967008,
+      "top": 5.787472,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0.24,
+        0.123,
+        0.736
+      ]
+    },
+    {
+      "id": "upper-tile-3",
+      "role": "tile-skin",
+      "from": 0,
+      "to": 0.123,
+      "bottom": 4.1389712,
+      "top": 4.1967008,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0.736,
+        0.123,
+        0.754
+      ]
+    },
+    {
+      "id": "upper-tile-4",
+      "role": "tile-skin",
+      "from": 0,
+      "to": 0.123,
+      "bottom": 3.35,
+      "top": 4.1389712,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0.754,
+        0.123,
+        1
+      ]
+    },
+    {
+      "id": "upper-tile-5",
+      "role": "tile-skin",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 5.83558,
+      "top": 6.5572,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.123,
+        0,
+        0.385,
+        0.225
+      ]
+    },
+    {
+      "id": "upper-tile-6",
+      "role": "tile-skin",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 4.1389712,
+      "top": 4.1967008,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.123,
+        0.736,
+        0.385,
+        0.754
+      ]
+    },
+    {
+      "id": "upper-tile-7",
+      "role": "tile-skin",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 3.35,
+      "top": 4.1389712,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.123,
+        0.754,
+        0.385,
+        1
+      ]
+    },
+    {
+      "id": "upper-tile-8",
+      "role": "tile-skin",
+      "from": 0.385,
+      "to": 0.628,
+      "bottom": 5.83558,
+      "top": 6.5572,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.385,
+        0,
+        0.628,
+        0.225
+      ]
+    },
+    {
+      "id": "upper-tile-9",
+      "role": "tile-skin",
+      "from": 0.385,
+      "to": 0.628,
+      "bottom": 5.787472,
+      "top": 5.83558,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.385,
+        0.225,
+        0.628,
+        0.24
+      ]
+    },
+    {
+      "id": "upper-tile-10",
+      "role": "tile-skin",
+      "from": 0.385,
+      "to": 0.628,
+      "bottom": 4.1967008,
+      "top": 5.787472,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.385,
+        0.24,
+        0.628,
+        0.736
+      ]
+    },
+    {
+      "id": "upper-tile-11",
+      "role": "tile-skin",
+      "from": 0.385,
+      "to": 0.628,
+      "bottom": 4.1389712,
+      "top": 4.1967008,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.385,
+        0.736,
+        0.628,
+        0.754
+      ]
+    },
+    {
+      "id": "upper-tile-12",
+      "role": "tile-skin",
+      "from": 0.385,
+      "to": 0.628,
+      "bottom": 3.35,
+      "top": 4.1389712,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.385,
+        0.754,
+        0.628,
+        1
+      ]
+    },
+    {
+      "id": "upper-tile-13",
+      "role": "tile-skin",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 5.83558,
+      "top": 6.5572,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.628,
+        0,
+        0.884,
+        0.225
+      ]
+    },
+    {
+      "id": "upper-tile-14",
+      "role": "tile-skin",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 5.787472,
+      "top": 5.83558,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.628,
+        0.225,
+        0.884,
+        0.24
+      ]
+    },
+    {
+      "id": "upper-tile-15",
+      "role": "tile-skin",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 3.35,
+      "top": 4.1389712,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.628,
+        0.754,
+        0.884,
+        1
+      ]
+    },
+    {
+      "id": "upper-tile-16",
+      "role": "tile-skin",
+      "from": 0.884,
+      "to": 1,
+      "bottom": 5.83558,
+      "top": 6.5572,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.884,
+        0,
+        1,
+        0.225
+      ]
+    },
+    {
+      "id": "upper-tile-17",
+      "role": "tile-skin",
+      "from": 0.884,
+      "to": 1,
+      "bottom": 5.787472,
+      "top": 5.83558,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.884,
+        0.225,
+        1,
+        0.24
+      ]
+    },
+    {
+      "id": "upper-tile-18",
+      "role": "tile-skin",
+      "from": 0.884,
+      "to": 1,
+      "bottom": 4.1967008,
+      "top": 5.787472,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.884,
+        0.24,
+        1,
+        0.736
+      ]
+    },
+    {
+      "id": "upper-tile-19",
+      "role": "tile-skin",
+      "from": 0.884,
+      "to": 1,
+      "bottom": 4.1389712,
+      "top": 4.1967008,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.884,
+        0.736,
+        1,
+        0.754
+      ]
+    },
+    {
+      "id": "upper-tile-20",
+      "role": "tile-skin",
+      "from": 0.884,
+      "to": 1,
+      "bottom": 3.35,
+      "top": 4.1389712,
+      "back": 0.15,
+      "front": 0.15,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.884,
+        0.754,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "upper-window-0",
+      "role": "window-photo",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 4.1967008,
+      "top": 5.83558,
+      "back": 0.04,
+      "front": 0.04,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.123,
+        0.225,
+        0.385,
+        0.736
+      ]
+    },
+    {
+      "id": "window-0-left",
+      "role": "window-frame",
+      "from": 0.123,
+      "to": 0.12996638216236092,
+      "bottom": 4.1967008,
+      "top": 5.83558,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-right",
+      "role": "window-frame",
+      "from": 0.37803361783763906,
+      "to": 0.385,
+      "bottom": 4.1967008,
+      "top": 5.83558,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-head",
+      "role": "window-frame",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 5.807580000000001,
+      "top": 5.83558,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-sill",
+      "role": "window-frame",
+      "from": 0.123,
+      "to": 0.385,
+      "bottom": 4.1967008,
+      "top": 4.2367008,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "upper-window-1",
+      "role": "window-photo",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 4.1389712,
+      "top": 5.787472,
+      "back": 0.04,
+      "front": 0.04,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "uvRect": [
+        0.628,
+        0.24,
+        0.884,
+        0.754
+      ]
+    },
+    {
+      "id": "window-1-left",
+      "role": "window-frame",
+      "from": 0.628,
+      "to": 0.6349663821623609,
+      "bottom": 4.1389712,
+      "top": 5.787472,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-right",
+      "role": "window-frame",
+      "from": 0.8770336178376391,
+      "to": 0.884,
+      "bottom": 4.1389712,
+      "top": 5.787472,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-head",
+      "role": "window-frame",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 5.759472000000001,
+      "top": 5.787472,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-sill",
+      "role": "window-frame",
+      "from": 0.628,
+      "to": 0.884,
+      "bottom": 4.1389712,
+      "top": 4.1789712,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#d9dcda",
+      "inferredDimensions": true
+    },
+    {
+      "id": "entrance-lintel-solid",
+      "role": "lintel",
+      "from": 0.02,
+      "to": 0.98,
+      "bottom": 2.9,
+      "top": 3.35,
+      "back": 0.025,
+      "front": 0.31,
+      "color": "#b8babc",
+      "inferredDimensions": true
+    },
+    {
+      "id": "entrance-name-lintel",
+      "role": "name-photo",
+      "from": 0.02,
+      "to": 0.98,
+      "bottom": 2.9,
+      "top": 3.35,
+      "back": 0.312,
+      "front": 0.312,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/name-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-transom",
+      "role": "transom-photo",
+      "from": 0.12,
+      "to": 0.83,
+      "bottom": 2.2,
+      "top": 2.79,
+      "back": 0.07,
+      "front": 0.07,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/transom-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-door",
+      "role": "door-photo",
+      "from": 0.235,
+      "to": 0.7,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.035,
+      "front": 0.035,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/door-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-left-glass",
+      "role": "fixed-glass-photo",
+      "from": 0.12,
+      "to": 0.235,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.035,
+      "front": 0.035,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/left-glass-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-right-glass-top",
+      "role": "fixed-glass-photo",
+      "from": 0.7,
+      "to": 0.83,
+      "bottom": 1.25,
+      "top": 2.2,
+      "back": 0.035,
+      "front": 0.035,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/right-glass-top-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "left-pier",
+      "role": "pier",
+      "from": 0,
+      "to": 0.12,
+      "bottom": 0.15,
+      "top": 2.9,
+      "back": 0.02,
+      "front": 0.29,
+      "color": "#b8babc",
+      "inferredDimensions": true
+    },
+    {
+      "id": "left-pier-plinth",
+      "role": "plinth",
+      "from": 0,
+      "to": 0.12,
+      "bottom": 0,
+      "top": 0.15,
+      "back": 0.02,
+      "front": 0.32,
+      "color": "#686961",
+      "inferredDimensions": true
+    },
+    {
+      "id": "right-pier",
+      "role": "pier",
+      "from": 0.83,
+      "to": 1,
+      "bottom": 0.15,
+      "top": 2.9,
+      "back": 0.02,
+      "front": 0.29,
+      "color": "#b8babc",
+      "inferredDimensions": true
+    },
+    {
+      "id": "right-pier-plinth",
+      "role": "plinth",
+      "from": 0.83,
+      "to": 1,
+      "bottom": 0,
+      "top": 0.15,
+      "back": 0.02,
+      "front": 0.32,
+      "color": "#686961",
+      "inferredDimensions": true
+    },
+    {
+      "id": "left-pier-photo",
+      "role": "pier-photo",
+      "from": 0,
+      "to": 0.12,
+      "bottom": 0.15,
+      "top": 2.9,
+      "back": 0.292,
+      "front": 0.292,
+      "color": "#aeb1b2",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-post-office/left-pier-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "threshold",
+      "role": "threshold",
+      "from": 0.12,
+      "to": 0.83,
+      "bottom": 0,
+      "top": 0.085,
+      "back": 0.005,
+      "front": 0.35,
+      "color": "#878780",
+      "inferredDimensions": true
+    },
+    {
+      "id": "door-jamb-0",
+      "role": "door-frame",
+      "from": 0.12,
+      "to": 0.124,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    },
+    {
+      "id": "door-jamb-1",
+      "role": "door-frame",
+      "from": 0.23099999999999998,
+      "to": 0.239,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    },
+    {
+      "id": "door-jamb-2",
+      "role": "door-frame",
+      "from": 0.696,
+      "to": 0.704,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    },
+    {
+      "id": "door-jamb-3",
+      "role": "door-frame",
+      "from": 0.826,
+      "to": 0.83,
+      "bottom": 0.1,
+      "top": 2.2,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    },
+    {
+      "id": "door-head",
+      "role": "door-frame",
+      "from": 0.12,
+      "to": 0.83,
+      "bottom": 2.17,
+      "top": 2.24,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    },
+    {
+      "id": "transom-head",
+      "role": "door-frame",
+      "from": 0.12,
+      "to": 0.83,
+      "bottom": 2.79,
+      "top": 2.9,
+      "back": 0.03,
+      "front": 0.11,
+      "color": "#c8c9c4",
+      "inferredDimensions": true
+    }
+  ],
+  "photoCoverage": "southeast chamfer: upper tile strips/two windows, entrance lettering/transom/main door/left sidelight/upper right sidelight/left pier",
+  "originalPhotoVerified": true,
+  "entrancePhotoVerified": true,
+  "placementEstimated": true,
+  "fullEnvelopeVerified": false,
+  "currentAppearanceVerified": false,
+  "runtimeScreenReviewed": false,
+  "unverified": [
+    "south/east facade outside the chamfer",
+    "north/west/roof details",
+    "right lower sidelight hidden by mailbox",
+    "right pier photographic surface",
+    "mailbox/clinic blade sign/bicycles not reproduced",
+    "measured depth and proportions",
+    "appearance after 2024-12-30",
+    "gameplay camera/collision/day-night"
+  ],
+  "changes": "Perspective rectification and individual photo sections. No inpainting, generated text or people/bicycles/mailbox pasted onto the facade. Estimated separate relief, not photogrammetry."
+}

@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "provider": "openai-codex",
+  "assets": [
+    {
+      "path": "assets/namba-art/glico100/barley-drink.jpg",
+      "sha256": "2ee4b2526d9b52413a38fbd4ff288d0c248391714c18484c94c8e276c2115bd5",
+      "sourcePath": "assets/namba-art/glico100/barley-drink-original.png",
+      "sourceSha256": "59ec8486e9eefdea0d28b6df21dc89b0938a2e814dd3ecd6d61ff0c29b4dcc41",
+      "generationPath": "assets/namba-art/glico100/barley-drink-generation.json",
+      "imagegen_request_id": "9ee1f1d1-3405-4b9d-b75f-647dda373480",
+      "cropPixels": [
+        0,
+        146,
+        1024,
+        1389
+      ],
+      "pixels": [
+        1024,
+        1243
+      ],
+      "panelMeters": [
+        14.05,
+        17.05
+      ],
+      "colorSpace": "sRGB",
+      "textInImage": false,
+      "license": "AI-generated-project-art",
+      "currentAppearanceVerified": false
+    },
+    {
+      "path": "assets/namba-art/glico100/spa-products.jpg",
+      "sha256": "92dec5c019ce234db299925d5e5fc8638b3c4299eaffd47eca01ab8580b717c4",
+      "sourcePath": "assets/namba-art/glico100/spa-products-original.png",
+      "sourceSha256": "20166d1c9ad9dec980a9fcf10574c765ec7f9550e924305d3d468d5e4fb6621b",
+      "generationPath": "assets/namba-art/glico100/spa-products-generation.json",
+      "imagegen_request_id": "b7f7b5e7-b939-4278-ac64-92716f3bee3e",
+      "cropPixels": [
+        0,
+        109,
+        1024,
+        1426
+      ],
+      "pixels": [
+        1024,
+        1317
+      ],
+      "panelMeters": [
+        13.3,
+        17.1
+      ],
+      "colorSpace": "sRGB",
+      "textInImage": false,
+      "license": "AI-generated-project-art",
+      "currentAppearanceVerified": false
+    }
+  ],
+  "scope": "광고 케이스 안의 생성/추정 제품 그래픽이며 실제 포장·인물·현행 광고의 재현 자료가 아니다.",
+  "sourcePhotographsUploaded": false,
+  "terms": "https://openai.com/policies/terms-of-use/",
+  "rightsNotice": "OpenAI 약관의 산출물 조항을 참고했다. 독점성·저작권 성립·제3자 권리를 보증하거나 CC0로 선언하지 않는다."
+}

@@ -1,0 +1,2812 @@
+{
+  "databaseLicense": "ODbL-1.0",
+  "entrypoint": "namba-public.html",
+  "files": [
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 8817,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/authorized-appearance/ebisu-hm-east-sign-2020.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "27e2d9e46f754f32f30d30488aa0e3d413b335dfd612c2878d238068e832dcc8",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisubashi_Building.jpg"
+    },
+    {
+      "bytes": 480640,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-art/glico100/asahi-corner-study.png",
+      "sha256": "8ccdfcb6ca69b1586f056a11d8be12a876c8d2fb229cdbef27b557027708fd6d",
+      "source": "town-shop: 2019년 코너 구성 사진을 참고한 자체 그림; 원본 사진 픽셀 미사용"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 11351,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/authorized-appearance/ebisu-annex-glazing-2026.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "b605a9401c9c6f65087662f717ee3628b76b8773431f87015ba40ec8777d1970",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg"
+    },
+    {
+      "bytes": 3482,
+      "license": "Project code",
+      "path": "namba-ebisu-billboard-annex.mjs",
+      "sha256": "7df76df9d012a51eea176862b7c0ed8cec6506fd4880aeedd1a8c7e82d3b2934",
+      "source": "https://www.openstreetmap.org/way/222963565"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 86784,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/authorized-appearance/nissou-shikoku-river-2026.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "b798f7f8c90bd8fed962df39c4271dc8ee9c825c0cc9cb6ac003984b577adf9e",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg"
+    },
+    {
+      "bytes": 184293,
+      "license": "NASA-Media-Usage-Guidelines",
+      "path": "assets/namba-map/moon/lro-full-moon.jpg",
+      "sha256": "8a2463f575b6717baeb3b0f850b5069f7667e5e4a122b65549d66fc926b0aa8d",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 5265,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "DONKI-PHOTO-CREDITS.md",
+      "permissionBasis": "",
+      "sha256": "9431581b3e662b50489a3e363abbf45564b2fc9ee8a40a2ab8411e737ebd472c",
+      "source": "town-shop:photo attribution; photo-specific licenses apply"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 39382,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "PUBLIC-NOTICES.md",
+      "permissionBasis": "",
+      "sha256": "23736f2748a685668512ffa634ba6e295e1a5c2c9d3b24c135b172a779e0d273",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 3941,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "README-public.md",
+      "permissionBasis": "",
+      "sha256": "4ae4f833b4c241a9ee6561260a5cd472c5aa327250ab84a26cf36893b46973f9",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 2098,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-art/glico100/art-manifest.json",
+      "sha256": "5f4e64621d325ba87475f11dc74677086dc5118e50d6325f865899d8a55d8c3e",
+      "source": "기존 Hermes openai-codex 텍스트 이미지 생성·프로젝트 변환; 외부 사진 입력 없음; OpenAI Terms of Use https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "bytes": 616085,
+      "license": "AI-generated-project-art",
+      "path": "assets/namba-art/glico100/barley-drink.jpg",
+      "sha256": "2ee4b2526d9b52413a38fbd4ff288d0c248391714c18484c94c8e276c2115bd5",
+      "source": "기존 Hermes openai-codex 텍스트 이미지 생성·프로젝트 변환; 외부 사진 입력 없음; OpenAI Terms of Use https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "bytes": 405845,
+      "license": "AI-generated-project-art",
+      "path": "assets/namba-art/glico100/spa-products.jpg",
+      "sha256": "92dec5c019ce234db299925d5e5fc8638b3c4299eaffd47eca01ab8580b717c4",
+      "source": "기존 Hermes openai-codex 텍스트 이미지 생성·프로젝트 변환; 외부 사진 입력 없음; OpenAI Terms of Use https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 107224,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/akakabe-118-5-mask.png",
+      "permissionBasis": "user-reported",
+      "sha256": "dc72d847e882eef6939566488b44c88c0bd00ccb89121c2b62916a62f4888e14",
+      "source": "https://meocloud-image.can-ly.com/images/cms/edited/companies/842/stores/72747/20241016171244dotonboricyuo.webp"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 137725,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/akakabe-118-5.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "6efe39da6a81d5f2ebb71a1d7cb54c2b70062c8168bd9cdff367951b05f8d0ea",
+      "source": "https://meocloud-image.can-ly.com/images/cms/edited/companies/842/stores/72747/20241016171244dotonboricyuo.webp"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 209363,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/authorized-appearance/chibo-upper-stone-2023.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "17f8120a9666c781419366befc1767ff56a2c0608e639480c74dc07422f24185",
+      "source": "https://commons.wikimedia.org/wiki/File:Chibo_Okonomiyaki_Restaurant_Dotonbori_Building.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 199459,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/chintai-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "4f2c8e8e9ae1f86f510fab3ff82da82ff47bc7f7a72133c88bf1226dd15f142b",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 193762,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/chintai-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "9850cf3b074b29c3e35106e10ddd87a6513739590721deb9e4d20c88b4acd1b0",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 37950,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "assets/namba-map/authorized-appearance/definitions.mjs",
+      "permissionBasis": "",
+      "sha256": "51f4f8a63afeee061ab11a1567e39b1195dc0d87f205d9d6de8a5288f4f776eb",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 210856,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/authorized-appearance/donki-banner.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "d1513d295fe393a8a1559ab2c2a386acf6f7668b43e5c7275fdbcb6dc262e9bc",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 3419363,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/authorized-appearance/donki-ebisu-relief.png",
+      "permissionBasis": "open-license",
+      "sha256": "6706541a98f604ea4891eeed7ec0a0cb826e169245c27a6c9ea9410e39495473",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 410549,
+      "license": "CC-BY-2.0",
+      "path": "assets/namba-map/authorized-appearance/donki-entrance.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "c6a30e45e6db44615d274435cf2a980bcd742d2c7cedfecbea39d4de7c625e51",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 330109,
+      "license": "CC-BY-2.0",
+      "path": "assets/namba-map/authorized-appearance/donki-front-louvers.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "f7f4e316d7cab13f24e3485151784c0f5ee37ea7fdea7b19f49297856cabff0d",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 201500,
+      "license": "CC-BY-2.0",
+      "path": "assets/namba-map/authorized-appearance/donki-main-sign.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "2947ba576956f5dd66fb2964d8e95c98d1a6a533fe4f2e0009535112875e6f5e",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 821295,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/authorized-appearance/donki-street-emblem.png",
+      "permissionBasis": "open-license",
+      "sha256": "5fdfb7bf06ac0f0bfd58e45158d6b6b9e407c3c5c0d487e11db46bc655723e24",
+      "source": "https://commons.wikimedia.org/wiki/File:Don_Quijote_D%C5%8Dtombori_shop.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 966707,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "3fabe0ac5f58bebe5ab4148a39dc559c22705d2f01e661a34127953eb2a64a95",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 1918999,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "962572011848d9b87d06dc15ebee16ab084e050fd442fd252da50db1de325b46",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 199459,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-chintai-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "4f2c8e8e9ae1f86f510fab3ff82da82ff47bc7f7a72133c88bf1226dd15f142b",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 193762,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-chintai-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "9850cf3b074b29c3e35106e10ddd87a6513739590721deb9e4d20c88b4acd1b0",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 259414,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-eastLower.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "f444c33bf88bdf1c43cc1b99c0ab1c8fd2172c0e345d6b4215880eb9b6185acf",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 530948,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-estem-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "dda062580df2e366496469c9e021f5868d2c24873cc3aae9ca2123d8bf69a8c2",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 986198,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-estem-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "4661a230c0f89aa44e026e1930472f33109b2a0b1050145a84778da5dd13422f",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 376913,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-kaigen-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "822304c6c711ff1fc7c08b2af30f44711a3f246f38b0becdde86502285b01eec",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 341209,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-kaigen-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "12954f7d02a7612fce60892ff551aaa49898229e8e699f24357ac0415cb6934a",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 5181,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-roofDisplay.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "fbca6f0eec609c7ddcc31c38799a0773605f11ff4a41119fd4bda97c243bf526",
+      "source": "https://www.glico.com/jp/health/contents/glicosign/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 6025,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-roofGlass.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "bd5ab8472849a4a3a607bfae93eb6efd5b77aab982082d17e61d7fbca89ad393",
+      "source": "https://www.glico.com/jp/health/contents/glicosign/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 432029,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-anniversary-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "20f6df521cd78ea4e6a475c7f280474a8dbfbd3090d5917ca57bcf787460aa1a",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 425154,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-anniversary-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "a84f2c1537b3d0297fdc680040c04c7348cdfed6b40a44ec8035298f77d3f79e",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 638424,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-blue-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "b59da2b6ec6fbd28533ecfe0939aa333414e92bf29c58301267e7e0750dadd8b",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 587083,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-blue-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "ff7308a6ad6018b7071ea69cefc9cf3af42c8107b3a543ce76d41719b7200110",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 104626,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-strip-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "05b174073464d2cd0226d5ad51a6d700ecb7cef77d22caa49c61f3b9b6e8d4df",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 101534,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-strip-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "8f39ee7808e226fc725618aba37893920cc9ae0610c74986b6ffd921730c571b",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 407728,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-westLower.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "467912c63a088d25f95576930caf2a27f61313be1a793b352bd9b4182d32576f",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 124506,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-zetteria-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "43583ffa4d0e2e764a1e89c8ee2cd5b09d3fd0bee1325960bc79d699ee24a280",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 88799,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/glico-three-zetteria-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "e1aa7b8d32c4596aec6902984b03e9e7ef0079c650cebdd2802b4c686f1f5752",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 14858,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/ichiran-annex-entry.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "1413bae567c62559da6ea0eeecabc6418857167cfe1d5ab0d48bd62801ce00ee",
+      "source": "https://sennichimae.com/wp-content/uploads/shop25.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 27248,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/ichiran-annex-upper.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "f3d44db3d968ffa16e710be4c837bcd072f21caf5a8c2898949bb2aa3f43c4e8",
+      "source": "https://sennichimae.com/wp-content/uploads/shop25.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 52218,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "assets/namba-map/authorized-appearance/manifest.json",
+      "permissionBasis": "",
+      "sha256": "4864378e392b85dbf16bc7261b7772e1d10be38ef221bba9293885c624a9b900",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 4896,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/mizuno-transom.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "7ae397b5e3177faaa62b68ffc4d5ed9cc5f337490c778124c434030167d50caa",
+      "source": "https://sennichimae.com/wp-content/uploads/shop27.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 10501,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/mizuno-upper-disk.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "cadf25303c64116d47aded80b1903cfe70819f7e16b53f3d6c25837d397be3b3",
+      "source": "https://sennichimae.com/wp-content/uploads/shop27.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 14455,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/takomasa-fascia.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "61e0569ecf5e6eb9a0bf81b91811624f10e98ad038fe0173f9f7d40aadee58f0",
+      "source": "https://sennichimae.com/wp-content/uploads/shop26.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 73818,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/tsuruha-1150-0-mask.png",
+      "permissionBasis": "user-reported",
+      "sha256": "8b9e69858b9ddc19b5262746e996360477e0973be4db6c2d37f957bbd88f95ed",
+      "source": "https://a.mktgcdn.com/p/8Bsdi5Apze6vuHqKnkjffrUaV-lBMUBgO_6_Uj8orp8/1280x1707.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 69848,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/tsuruha-1150-0.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "328a9dd7977db3723d445b2b1b339ef0d7819e25e1462a7b53c947b604bfc4c8",
+      "source": "https://a.mktgcdn.com/p/8Bsdi5Apze6vuHqKnkjffrUaV-lBMUBgO_6_Uj8orp8/1280x1707.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 17285,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/tsuruha-5020-1-mask.png",
+      "permissionBasis": "user-reported",
+      "sha256": "06d8e64a8fe878505d06bcaecbfd6b1cd8ba422b46487d45d95b3b5958598e00",
+      "source": "https://a.mktgcdn.com/p/KvH4XrDFy97EXibqzdxZ4dIIotw3Fzzjg3NP23WP6TQ/640x480.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 27259,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/tsuruha-5020-1.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "da9a6c8a6df5d9ef210a4b8f0f27deccff72c796b7433fbfdbb6ca25dc56e312",
+      "source": "https://a.mktgcdn.com/p/KvH4XrDFy97EXibqzdxZ4dIIotw3Fzzjg3NP23WP6TQ/640x480.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 124506,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/zetteria-day.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "43583ffa4d0e2e764a1e89c8ee2cd5b09d3fd0bee1325960bc79d699ee24a280",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 88799,
+      "license": "User-reported-permission",
+      "path": "assets/namba-map/authorized-appearance/zetteria-night.jpg",
+      "permissionBasis": "user-reported",
+      "sha256": "e1aa7b8d32c4596aec6902984b03e9e7ef0079c650cebdd2802b4c686f1f5752",
+      "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
+    },
+    {
+      "bytes": 87661,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/blender-street-details.mjs",
+      "sha256": "91613e5a6add3f87f4baeff5c07c51073607c76bcb66241e25d0f736b27c9b47",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 824272,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/characters/ebisubashi-traveler.glb",
+      "sha256": "b1063171c59d842f71421ab1248656b3daad17155c937ccebac27b17016312af",
+      "source": "town-shop:project-created Blender model based on a GPT Image concept"
+    },
+    {
+      "bytes": 455356,
+      "license": "CC BY/CC BY-SA/CC0 ledger",
+      "path": "assets/namba-map/district-facades/manifest.json",
+      "sha256": "a1f3455c3570c08e78524f237971b88a33e9bf662042d9821be4820332539c4d",
+      "source": "Wikimedia Commons 사진별 장부(원본 URL·SHA 연결)"
+    },
+    {
+      "bytes": 13528,
+      "license": "CC BY/CC BY-SA mixed derived ledger",
+      "path": "assets/namba-map/district-facades/sheets/sheets.json",
+      "sha256": "3fee754bd24712fb360be79ef581296049dc30b68b1040ada77546b104d6e108",
+      "source": "실사 크롭 파생 시트 장부"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/districts/misenjima/coverage.json",
+      "bytes": 7424,
+      "license": "PLATEAU 2025 (CC BY 4.0); OpenStreetMap geographic records (ODbL 1.0)",
+      "path": "assets/namba-map/districts/misenjima/coverage.json",
+      "permissionBasis": "Open-data geometry and source-linked geographic records; no raster images embedded",
+      "sha256": "77b6161f462099cf56201cd344319afc8bd6c2ef0f5275d888fde9ae85c0de7f",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025 ; OpenStreetMap source URLs in tiles.json"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/districts/misenjima/coverage.json",
+      "bytes": 63137856,
+      "license": "PLATEAU 2025 (CC BY 4.0); OpenStreetMap geographic records (ODbL 1.0)",
+      "path": "assets/namba-map/districts/misenjima/map-data.json",
+      "permissionBasis": "Open-data geometry and source-linked geographic records; no raster images embedded",
+      "sha256": "3a5bd51ed7da18fe48c5cac2c70b0e4a625b62b12b3813bee7de64e0bf05a678",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025 ; OpenStreetMap source URLs in tiles.json"
+    },
+    {
+      "bytes": 7013,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/districts/misenjima/registry-entry.json",
+      "sha256": "42f1d39804df68560a8c8f36c2e964d407f4f040a21a47ba83ae27c12d22b19d",
+      "source": "PLATEAU/OSM source-linked district arrival registry; raw geographic coordinates"
+    },
+    {
+      "bytes": 8323,
+      "license": "Project-created registry; OpenStreetMap geographic records (ODbL 1.0)",
+      "path": "assets/namba-map/districts/tiles.json",
+      "sha256": "5e99a3e5960e1bfb8efbafc1af8a8d8ec7f5ef41ce3952cb145f940f30dc5c0b",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/districts/umeda/coverage.json",
+      "bytes": 5087,
+      "license": "PLATEAU 2025 (CC BY 4.0); OpenStreetMap geographic records (ODbL 1.0)",
+      "path": "assets/namba-map/districts/umeda/coverage.json",
+      "permissionBasis": "Open-data geometry and source-linked geographic records; no raster images embedded",
+      "sha256": "a2b2cad167c689e51882da4d2f7858c665655ae7d70d65a958f014572dc2de74",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025 ; OpenStreetMap source URLs in tiles.json"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/districts/umeda/coverage.json",
+      "bytes": 25630993,
+      "license": "PLATEAU 2025 (CC BY 4.0); OpenStreetMap geographic records (ODbL 1.0)",
+      "path": "assets/namba-map/districts/umeda/map-data.json",
+      "permissionBasis": "Open-data geometry and source-linked geographic records; no raster images embedded",
+      "sha256": "93726ad93fcb515cfa2338aad87483fa29133ecc13d6d4721e52031670df97be",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025 ; OpenStreetMap source URLs in tiles.json"
+    },
+    {
+      "bytes": 3701,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/districts/umeda/registry-entry.json",
+      "sha256": "aba471349f19ba4f74df1455c5578e79b652907d715f918957bca0d271b57c7f",
+      "source": "PLATEAU/OSM source-linked district arrival registry; raw geographic coordinates"
+    },
+    {
+      "bytes": 172027,
+      "license": "CC BY/CC BY-SA mixed ledger",
+      "path": "assets/namba-map/facade-atlas/facade-cells.json",
+      "sha256": "cef89261c88d634624fefcbc347e2b2118954d66d3682d0d24c2ef07ab839f7f",
+      "source": "Wikimedia Commons 개별 라이선스 셀 장부 (facade-cells.json)"
+    },
+    {
+      "bytes": 345200,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_00.jpg",
+      "sha256": "831c815952759ec9ef59fbd7b5b143b7899f8c0bc0860af43008f83f20c70128",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 334518,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_01.jpg",
+      "sha256": "75378b731a533fd1743e036cc7bf350d38723983bb1591ea5d12735a8a65d9a2",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 332143,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_02.jpg",
+      "sha256": "c46d1d81cc70d86b35ef8c466ae798c5c5931f709cafbf5cf37f45b068a7e89b",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 339578,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_03.jpg",
+      "sha256": "d11ff4cbdd1f3f29cfcff25ed6543d2be5b77ea229b70cfc327b460b976857bd",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 354821,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_04.jpg",
+      "sha256": "6e8210aa1af2f90cf0e640c877dc640653315a87e82ae6e036088662ebcfe3a5",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 336440,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_05.jpg",
+      "sha256": "c03aac50f57b6c231a5b7b878cbaeb0e125c42920bfec5b36ed628aa09502ade",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 353697,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_06.jpg",
+      "sha256": "c15a05a7aed10b4ace8ce5f50f1db0eaab6c1ee68e551b58db9d1a3b26ffcad2",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 340478,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_07.jpg",
+      "sha256": "e2eba6bf7239ebf91ac457308ed9b10dc5c074fe9bb278072f48cff4f9618d31",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 364983,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_08.jpg",
+      "sha256": "d3908aacb2303495e0fd1b69406ed54e088f2cf44d694ce7c6c66bb64d9c2789",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 346191,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_09.jpg",
+      "sha256": "9ae01cb6fc654e28f17c7873a2ac8d155d82ea7a0add9f8fb6588c79d9c592d5",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 350501,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_10.jpg",
+      "sha256": "16959b05df6fa71596dea1a09c7aff625e53657fcb42084b513d1f6dd5594c1b",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 350940,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_11.jpg",
+      "sha256": "36e458fced56c601ce720fd1f016056b9047b5c9cde0aab60fcaa9dcce69d10e",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 351350,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_12.jpg",
+      "sha256": "c12fe8f72c64c265fa08d89eb2f070bdf56587afd4b95937f3e26ca6167cb68d",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 325850,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_13.jpg",
+      "sha256": "e3368b04d7d2b5a84a214fa77c70691a05aeba5f080a1f9a3b6dee0f6fa2ea9e",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 340613,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_14.jpg",
+      "sha256": "759f7f23003c0e3a6cdfd4fd0770e1a8d1aab426d9e5efe5701757f001682055",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 320948,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_15.jpg",
+      "sha256": "d8257fbaa42e20638e823a9c74e56871b8031cf34c9f1471a3d85b23aab4bd83",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 344169,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_16.jpg",
+      "sha256": "54d3199c18c52ec5118db64c2a48a7e0d2cdcd0c443036004795cae2ce5680f5",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 344287,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_17.jpg",
+      "sha256": "0d147fd2e84f770dc80df8f6090c495f889942c23f5ac49177d2f1fa53fecc77",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 351783,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_18.jpg",
+      "sha256": "12bcf845d9b37f9164debae6c5204d83972d00ae3ffb5fbd31022762d8dcf87b",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 358418,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_19.jpg",
+      "sha256": "66ad36c0982c5f97cf5be3d82b15335c27c13633805bc6b36a66f04022f2c32c",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 353392,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_20.jpg",
+      "sha256": "c6a2e4ed9735961b781f4ec628c55e61b88e1474b6ccf3c1eb3f72a9aa420438",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 344052,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_21.jpg",
+      "sha256": "afff9e41022356190df50b1176e5718ccdef5767d609fe994df77eadc1277528",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 333036,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_22.jpg",
+      "sha256": "3ef067ffdd98661f50ed76f83de538bfae01ce2ba7c4ebfee0ad41721d49380a",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "bytes": 288086,
+      "license": "CC BY/CC BY-SA mixed (see facade-cells.json)",
+      "path": "assets/namba-map/facade-atlas/facade_sheet_23.jpg",
+      "sha256": "8db40634f7bc3148feff66e5fe5338cbad94c7af6b8e7a0b81d5b3355f17d44c",
+      "source": "Wikimedia Commons per-cell attribution ledger"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 4348351,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/glico-100m/exteriors.json",
+      "permissionBasis": "",
+      "sha256": "f584cfeab62df8b6853263e551b800b5172327f1420a37ec3d753ec79e8df237",
+      "source": "PLATEAU Osaka 2025 / OpenStreetMap; approved inferred facade design"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 28206,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/glico-three/definitions.mjs",
+      "permissionBasis": "",
+      "sha256": "f6171124287ea443c6f31ee2570ff748a50cc4b0c9a8b312b7c893b841aa9168",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 28179,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/glico-three/manifest.json",
+      "permissionBasis": "",
+      "sha256": "3b885444903051f1cb20c05594c355f82ff3bee1587769808ddb28c650314588",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 3718310,
+      "license": "project-runtime-ledger",
+      "path": "assets/namba-map/global-facade-runtime.json",
+      "sha256": "e906250161be6b51751cad46347f6a52eab131dfa019e37cbdb80f9c797315f6",
+      "source": "docs/ledger/global-facade-ledger.json에서 파생된 실행 사본"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 16658917,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/map-data.json",
+      "permissionBasis": "",
+      "sha256": "57793c1a400522b6bf9f182ce1302418059b85c916bd1db97757b93a57c53e4c",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 635143,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/aerial_asphalt_01-color.jpg",
+      "permissionBasis": "",
+      "sha256": "28bfd71288b364f825e0feb750e487410422d80bf3c31d32da01cae3bf085b58",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 560227,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/aerial_asphalt_01-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "7a58cb4460f75b66359b8e19bc92585554a79c2b0009e2b9e21eccac0a58d3f6",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 312445,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/aerial_asphalt_01-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "19ca745417e36a1cd1114411801933b3144a351d1409d0d9caa1046b9a20c0ec",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 625160,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_tile_facade-color.jpg",
+      "permissionBasis": "",
+      "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 936569,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_tile_facade-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "a11ac18036dac0a5a548552a3d859ddec778d4f1eb82e051b5169379125fd987",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 336419,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_tile_facade-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "4b59a6267c5301b61ad9c4498a9a09eaced6d448f1e503164f8b9cbf2408a62e",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 264756,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_wall_003-color.jpg",
+      "permissionBasis": "",
+      "sha256": "7d1d4b9f5ed1aa3e6385ef3232e26e123a3dac5f364e44f9f34784e39bf8d6bb",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 228062,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_wall_003-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "9ab358a9d51aa2a361103cf6587ee0b598fa57ad8f38b40cccc8015b867938ac",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 258206,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/concrete_wall_003-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "dca206a636ecca1ced60fb66bc0ec15d71b3c611179fec6ee5dad96786efcc25",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 696814,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/oak_wood_planks-color.jpg",
+      "permissionBasis": "",
+      "sha256": "f715ed3e4346e94f971ef8dd61221ff6cc774886c20f65381e01e1dc0bb0a634",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 392213,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/oak_wood_planks-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "b4272cb2818f8f33f2620a2dc093c962f34920e9d485a4e132eb6d69de1ba950",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 845590,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/oak_wood_planks-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "10ced559145df3c537bf1ccef6dc767ef6c47e134c21a9650bab261fa95ecacf",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 436555,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/pavement_01-color.jpg",
+      "permissionBasis": "",
+      "sha256": "5555990f88822fe44eb44a67f5abda2c9425c143aad72962a826fcad53954318",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 507750,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/pavement_01-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "5c6210015db8aad8b9e417228f4ccba6d1c7bb7322058c1a9699609101dabc38",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 380501,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/pavement_01-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "d3bc7c33ceb05076c4e253ff99438976ff5eb59ca4205d98cd96466acf9e8bcd",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_01/pavement_01_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 617080,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/plastered_wall-color.jpg",
+      "permissionBasis": "",
+      "sha256": "73312ebb6eabc8e0a55addd8a82a8924bcd1e717b9488a887cc77f14b6ea554e",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1072153,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/plastered_wall-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "504e1f7baf4b68714c64b6670e7954bebe99efe31c49f7ce5a2089e4b76023b5",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 387134,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/plastered_wall-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "844aaa32fda1130262ad8a50084aec7bd5ebce272c8af5e6ba076734beedcd66",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_rough_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 528739,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/rectangular_facade_tiles-color.jpg",
+      "permissionBasis": "",
+      "sha256": "583eafdfc03da4a74509ba545c5ea808c8bdc6e883763a804fcbe859c120afb9",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_facade_tiles/rectangular_facade_tiles_diff_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 819898,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/rectangular_facade_tiles-normal.jpg",
+      "permissionBasis": "",
+      "sha256": "8a7d8db468fe5bd37a2fc14ff6012855b14bec03dd413e034a376902a723b44c",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_facade_tiles/rectangular_facade_tiles_nor_gl_1k.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 248134,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/materials/rectangular_facade_tiles-roughness.jpg",
+      "permissionBasis": "",
+      "sha256": "9ae8bcd63f78799abc5c2f182bb6c6804031bf8d47e0f2a9c9c2c3d2d4cec5cc",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rectangular_facade_tiles/rectangular_facade_tiles_rough_1k.jpg"
+    },
+    {
+      "bytes": 22361,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/CC-BY-SA-4.0-legalcode.md",
+      "sha256": "5b97b67fba0b343e7e93628b9c4f181b06effcb376712d4862987d9c7181db3c",
+      "source": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    {
+      "bytes": 5709,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/CREDITS.md",
+      "sha256": "b10c03340e1f57a190e573be855d6c0780f73352f31e155bd5ef9fed1b564f7a",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 60133,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/definitions.json",
+      "sha256": "7e4163a9e6755f13304dfa014044f29c4a53c2481461298c32f12d58de0ed9ff",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 8933,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/east-canopy-edge-2011.png",
+      "sha256": "8c5c1af16fb1556a0960ae80dacc37e49c12c58188838b31079fdbf1dad0713f",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 44424,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/east-glazing-2011.png",
+      "sha256": "ed2d28226f4ec863fdc28ce2269e505cf3be92e90880c3968de37d2dd1c4d91d",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 9610,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/geometry.json",
+      "sha256": "cd6b03dbfc5e15e757a7669c4e4f94d6ac1a4391944f6be12e32b464ae11f424",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 9548,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/index.mjs",
+      "sha256": "683e30b7f3156937b854eb7165e703262b11dcea05966528b99988970bdebaa9",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 1871,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/loader.mjs",
+      "sha256": "73676290c1c4e940291e5993934cc9d3336cc496f1c0c9fb230b918996c367ee",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 13286,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-maruhachi-frontage/south-frosted-window-2011.png",
+      "sha256": "5a7fd0b818e38e173435bf3c262f99e658093f8a060b7935c663e31e1afef31b",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 8363,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/CREDITS.md",
+      "sha256": "f7429e5ddb12e454caef126f022e433848e69dd0f41c8ad30ffb7d5f20b5be1c",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 115469,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/atm-sign-2024-v1.png",
+      "sha256": "d0cae07b46910fd994a6be3c6c23e6ae692616db800b59c4dda69251f8ab0d89",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 92347,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/definition.json",
+      "sha256": "b49a939ba06b0413f2bb4ccc4ed2a4d0de1149616e14079a480003166b606d2c",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 969750,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/east-wall-2024-v1.png",
+      "sha256": "5866f9b4bf4d23c6b6596fa43110945fac267da34a56fa7adf259eb4f1f7abd3",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 5649,
+      "license": "Project-authored code",
+      "path": "assets/namba-map/mitejima-post-office-sides/index.mjs",
+      "sha256": "9fe446bdd40432e71ea748f5c30dcb58791a2ed6e6ccc235312429a188716462",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 175319,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/jp-blade-2024-v1.png",
+      "sha256": "ffceb4394343f6a7ce970513fbed24a231ef313c7bd7d5be5500663e72418671",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 1456225,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/south-wall-2024-v1.png",
+      "sha256": "4e2f4566145823fadd3adb0931183000c2dfb44ea2193dfec54306071c80d6d9",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 142568,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office-sides/tax-blade-2024-v1.png",
+      "sha256": "9d47be89abd7e7556aa7e62419b65bad332070b8471c887814183d637da31d6a",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 13316,
+      "license": "Photo-specific CC BY 4.0 attribution notice",
+      "path": "assets/namba-map/mitejima-post-office/CREDITS.md",
+      "sha256": "38c8a5f0fb8105556bd1586c4708c9ee79800234bf71497e207167af65b6b401",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 27465,
+      "license": "Project-created; source geometry and photograph CC BY 4.0",
+      "path": "assets/namba-map/mitejima-post-office/definition.json",
+      "sha256": "2d08f2621b89daa1046d3cee1d1d85b4e350f91d00c4b33c073634aa300fd8c7",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 124336,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/door-2024-v1.jpg",
+      "sha256": "8774f5208c6a4348cffe53343ed658dfd23d32b83b35cac87507f5d651c59ce4",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 5276,
+      "license": "Project-created; source geometry and photograph CC BY 4.0",
+      "path": "assets/namba-map/mitejima-post-office/index.mjs",
+      "sha256": "f9cbf3596a13a119fa2ef5f934acef5720e050cbd25c2f83e42e914dc8b65e04",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 42506,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/left-glass-2024-v1.jpg",
+      "sha256": "fdea5db40cf67ab2a1e03cfd4d3c1e1f7f69de913f7c09c2845017a6968c7833",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 24490,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/left-pier-2024-v1.jpg",
+      "sha256": "f43591fcc2d006694c56bcc82b594a9e4b0d5b37290be67088e3a1754ba2a485",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 32218,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/name-2024-v1.jpg",
+      "sha256": "3b26f6c37f34be15bddf2ada4e452383716f0753472fc90282c7b6fa021d3ecb",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 19819,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/right-glass-top-2024-v1.jpg",
+      "sha256": "b25f18039fc7279e5a5dbd886eabd26a76659aa8f9da018b8942a3534ea5a12a",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 35616,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/transom-2024-v1.jpg",
+      "sha256": "019655d750f0b426565b96dd514bead986e88db4e8f1fecb29e6dc6ec6578fce",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 327606,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-post-office/upper-2024-v1.jpg",
+      "sha256": "f96c6be0675def4fe7295060d0d36cd24cbfcaee19ec1df0deef92db1386055a",
+      "source": "https://commons.wikimedia.org/wiki/File:Nishiyodogawa_Utajimabashi_Post_office.jpg"
+    },
+    {
+      "bytes": 7282,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona-fascia/CREDITS.md",
+      "sha256": "79896fcb3c503673eb1e86675850febc3f49b985a3ea993b47ffcd5b85db797f",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 6086,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona-fascia/definition.json",
+      "sha256": "3781cda949f0264369b054ce3738fcdc56897d1bf1ad768cd6dab3c7a92c441f",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 3742,
+      "license": "Project-authored code",
+      "path": "assets/namba-map/mitejima-resona-fascia/index.mjs",
+      "sha256": "10ac30bffcf2c718878dfabb032e33249047065405f8c81235138a3a38bd0991",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 149673,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona-fascia/western-upper-fascia-2024-v1.png",
+      "sha256": "9f7228d532f4e11ff7e1c3009387b156d02b156b60cbc778cb3884597c9115ab",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 7346,
+      "license": "Project-created; photograph and geometry CC BY 4.0",
+      "path": "assets/namba-map/mitejima-resona/CREDITS.md",
+      "sha256": "bdad57283539c1190ba42171ba841eb470cb3a736f56fcfc584449376fc6c1cd",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 18650,
+      "license": "Project-created; photograph and geometry CC BY 4.0",
+      "path": "assets/namba-map/mitejima-resona/definition.json",
+      "sha256": "d31f30d22a62b92e650d8b9c9ff6c8934f65f28b91bf4ba1af70f996bcb70649",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 1705,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/entrance-lintel-2024-v1.jpg",
+      "sha256": "5bb195b1f9d1ab913ee800e7cd6032d68035e6b9512bb24cfd2b87a3e8301f07",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 4245,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/entrance-recess-2024-v1.jpg",
+      "sha256": "f710c7176771ffe296f098c9cd11cab478528888419f14f7957aa99243f3a717",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 1678,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/entrance-upper-glass-2024-v1.jpg",
+      "sha256": "8003f83e699dc58be27c5003b4b239a4389da8b6aa872f6583085a2c19f24f4b",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 6074,
+      "license": "Project-created; photograph and geometry CC BY 4.0",
+      "path": "assets/namba-map/mitejima-resona/index.mjs",
+      "sha256": "aa9843898f416c145997920f7a102b90904b5244c7286f2ee1237a01d768e2b5",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 7040,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/upper-window-0-2024-v1.jpg",
+      "sha256": "df1b5886012ed2167690ecf65f3cae28e2144ca4e97babedc114256b1de2d847",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 7660,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/upper-window-1-2024-v1.jpg",
+      "sha256": "f1155590017ff957f165d49297f3bf8ee15c445d4871e7ee4cc588eb0cf0decf",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 9755,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/mitejima-resona/western-spandrel-2024-v1.jpg",
+      "sha256": "d0756e51907cad88372e737e4141aaabfd2a4f37560d1cc2009464822aa7efbb",
+      "source": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg"
+    },
+    {
+      "bytes": 2154,
+      "license": "Project-authored documentation; ODbL-1.0 placement and CC BY-SA 4.0 photo observation attribution",
+      "path": "assets/namba-map/mitejima-station-exit1/README.md",
+      "sha256": "23abfe6f7f25784c7c98d82802b558770e5919f9bd705158e73a02bba097f5d4",
+      "source": "https://commons.wikimedia.org/wiki/File:JR_West_Mitejima_Station_Exit_1.jpg"
+    },
+    {
+      "bytes": 6297,
+      "license": "Project-authored geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station-exit1/placement.mjs",
+      "sha256": "9e98b89fe2a0019af4b2c026309f52f946120589cbd9c84216d49255e0b704bd",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078463/full"
+    },
+    {
+      "bytes": 1874,
+      "license": "Project-authored estimated geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station-stair-lining/NOTICE.md",
+      "sha256": "c733efea1c9d3d4754367ce4d8d70675b373ac5795eb071b02a774bab23dd885",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 50382,
+      "license": "Project-authored estimated geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station-stair-lining/definition.mjs",
+      "sha256": "a71048b3afa1d7cf1586173eeb64149a3a85a2fdce0ddcbade358718ba872f77",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 5860,
+      "license": "Project-authored estimated geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station-stair-lining/index.mjs",
+      "sha256": "624c16f0933760570a2e282c8195576858ba948675e063138bc4dea979cfd844",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 5129,
+      "license": "Project-authored geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station/README.md",
+      "sha256": "45dff0c455a77267a1b4e83c369f79ad2654939453328d51dac00003e462a0d1",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 5473,
+      "license": "Project-authored geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station/placement.mjs",
+      "sha256": "a14185ad512647f0e600c6c88a43566d54708a65a495056eace43d61a3286871",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 13481,
+      "license": "Project-authored geometry; ODbL-1.0 placement metadata",
+      "path": "assets/namba-map/mitejima-station/station.mjs",
+      "sha256": "940dbf2b56762b8a36a17de1f6cea5e8dae1e4966965ef3b9a72ff217f5e004c",
+      "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
+    },
+    {
+      "bytes": 1740,
+      "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
+      "path": "assets/namba-map/mitejima-store-signage/README.md",
+      "sha256": "d6affd0e3e08f7bcaf3d39cc829164a782c5a595e3151e6f3f4d5624850a4987",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 97596,
+      "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
+      "path": "assets/namba-map/mitejima-store-signage/definition.mjs",
+      "sha256": "81ae86823de68210f6d06dcba17915c32692727422df73a7f4bf5aacffe9944a",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 2947,
+      "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
+      "path": "assets/namba-map/mitejima-store-signage/index.mjs",
+      "sha256": "312f3cc3507fcff78d59f9979a6397c70d71c385f008a953cb2f10e973411eb9",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 3355,
+      "license": "Photo-specific licenses apply; attribution notice",
+      "path": "assets/namba-map/mitejima-storefronts/CREDITS.md",
+      "sha256": "9b9be5bcf80b62171d0737af65f3517d3e36be5672cbbd14b48138ff9e93f693",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg; Mr.ちゅらさん; 2011-08-24; derivative crop; CC BY-SA 4.0; geometry PLATEAU Osaka 2025 CC BY 4.0"
+    },
+    {
+      "bytes": 4608,
+      "license": "CC-BY-4.0 geometry metadata; photo attribution CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-storefronts/definitions.json",
+      "sha256": "c4920b24eb7a96facd31a2e9fdf9acc17a8aee15ffb44d5931fe271866579166",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg; Mr.ちゅらさん; 2011-08-24; derivative crop; CC BY-SA 4.0; geometry PLATEAU Osaka 2025 CC BY 4.0"
+    },
+    {
+      "bytes": 3898,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/mitejima-storefronts/index.mjs",
+      "sha256": "17f63cdc56ccb46aa7c6d5c0aa2de34aa86e6d255c6969ffe1ac45414b97b176",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg; Mr.ちゅらさん; 2011-08-24; derivative crop; CC BY-SA 4.0; geometry PLATEAU Osaka 2025 CC BY 4.0"
+    },
+    {
+      "bytes": 59082,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/mitejima-storefronts/maruhachi-south-fascia-2011-v1.jpg",
+      "sha256": "af53fb4afa218a76e53414d33086ef2732e42e02f20a0d5d8723cc5886df2f10",
+      "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 2522,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/namba-donki-wheel-frontage/CREDITS.md",
+      "sha256": "f1afbf65f8037bb5345ffccdce4c7390364faceb45e3e3ec6979d83cf14eb16a",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "bytes": 12872871,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/namba-donki-wheel-frontage/ebisu-tower-2023-wall.png",
+      "sha256": "ae2f760570e14ca4593ccb2b82ec7977da4e08f66a26e4a8229ce0d770611f04",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "bytes": 3446,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/namba-donki-wheel-frontage/frontage.json",
+      "sha256": "5734ce20811d1e31f9c2355882fdac1abfcf12b35617f778587abfb389f175a3",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "bytes": 3931,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/namba-donki-wheel-frontage/index.mjs",
+      "sha256": "203d6994a6d718386b774f0240bb013e93af634a867a2454f88df0c56b24f823",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
+    },
+    {
+      "bytes": 989,
+      "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
+      "path": "assets/namba-map/namba-store-signage/README.md",
+      "sha256": "401f71f3d04214fc88d09be36cb0dd73e8aaf88382cf8d3b2b72dc06896735be",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 172293,
+      "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
+      "path": "assets/namba-map/namba-store-signage/definition.mjs",
+      "sha256": "79642dc706d94ff16cc31e622867b029a0a704d036795bc73f0edd91d3e120ad",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 10763,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/CREDITS.md",
+      "sha256": "ef0a9cb2c68ec86c398f2ebc0d9161637efee926c43cc36b64aa114e74c2d122",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; redistribution credits composed from verified per-file records"
+    },
+    {
+      "bytes": 5776,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/LICENSE-PLATEAU.md",
+      "sha256": "09513f2f43ae7310a8b0d3c117cf3a4aeac429e6326cef9e369c09bab07f060c",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; verbatim official archive README.md"
+    },
+    {
+      "bytes": 615285,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/bindings.json",
+      "sha256": "26efa4fe95bf4713167b50314136ef0516310f961050ba59e53e58f4d0e9b028",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact Polygon/ring/corner UV derivative; original geometry unchanged"
+    },
+    {
+      "bytes": 1004445,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt001.jpg",
+      "sha256": "b41038ed4c207aab0aecfdfc3258246dc2b64f3573facb6abcbe88c24076ff2a",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 73820,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt002.jpg",
+      "sha256": "18df846179e10b716c5b5e719c427d518792912a52e2310c5497e4403f12d459",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 48502,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt003.jpg",
+      "sha256": "c28ea0847ca44293918abd968d33511d48e3685fbc48202ef61b41f227c30ca0",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 81545,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt004.jpg",
+      "sha256": "16d4acf06ef43b83403ac6197189ee7a6524cd73c6a0e4f33bc27cac8db205bf",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 70260,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt005.jpg",
+      "sha256": "3ad900062eaf67e51879c720557c5ee77317826895f06489179f0983e476271a",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 38259,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt007.jpg",
+      "sha256": "c94502b454ad496f6d069921ddd6008d88fba3c5a8e0e2c34ae9b18b3e96a1f7",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 627487,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt008.jpg",
+      "sha256": "f9b845003d1f8450f1dd9c741e11d11f82ee5c2957d77db3bc490966fbce52ba",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 820004,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt009.jpg",
+      "sha256": "dfb733b79d3cf080a2dee173f9082595c6f1c14467566522e84a8e44ac4bf627",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 1107662,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt010.jpg",
+      "sha256": "a50b61c25ea567c7fbc4649281bd6e4ff5f9cce21471dab534534aae03040be1",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 18908,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt011.jpg",
+      "sha256": "3bb02e9d5838f18df41754ff37e984370636920ee458c23e82af3ed0c9b7ce23",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 510845,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt013.jpg",
+      "sha256": "0bbd21f22ec779b1ec230ba216cafe3b3925c42ff8d54ef1b125b6310bcc95bd",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 156254,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt014.jpg",
+      "sha256": "9c1f3623800f089a3d07d66b932578d793a903326dc755e10d6677b6d09d0496",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 142713,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt015.jpg",
+      "sha256": "4a1560272eca1ba7dc23de4d3c5b446b14a1ffc6dbfbb468bba964b6b1e5b26d",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 229074,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt016.jpg",
+      "sha256": "291fd921519ad2c032c69e61a8c35ed128bbcef88f94471babe1c220382f3bff",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 1079997,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt017.jpg",
+      "sha256": "cc3e8b195a07fb57efe6f46b19fddbc3e1cbb44f15b0be09a18fd67f48d24436",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 1278622,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt019.jpg",
+      "sha256": "5e66edd386f85bb124bd1ce24e7d87dc277aee73c92a4247eb6221ee7ac868d8",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 220596,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt020.jpg",
+      "sha256": "0cd28dd4b78f1e11f7de897b0cb29036907857884d8ea94fb521b2a523645384",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 16602,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance-expansion/umkt021.jpg",
+      "sha256": "0f3f77e4e4381e2c289922043917006e27de7c5e652cb5fdd8f70c7b05a5985c",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; JPEG unmodified; original CityGML Polygon/ring UV projected onto preserved production geometry"
+    },
+    {
+      "bytes": 8255,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance/README.md",
+      "sha256": "9bd905854f3344863c632000a7edfff4e8d1e661c4a33f8eeb48e216c5c05f34",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "bytes": 452268,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance/bindings.json",
+      "sha256": "1e88c96c588cd52fa67881b725f66c79feb0f9d79b0ef8e93e96d80f0b086b58",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "bytes": 141991,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance/umkt006.jpg",
+      "sha256": "f59a591b45f356cd000867419ecceafc7ab2e74bc73ec15e8096932f60ee4516",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "bytes": 21599,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance/umkt012.jpg",
+      "sha256": "2697ae1da3d4e380ce17216c14ad67c79541e2db9c642c05163e304f6dd318f2",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "bytes": 1311263,
+      "license": "CC-BY-4.0",
+      "path": "assets/namba-map/official-appearance/umkt018.jpg",
+      "sha256": "38090fc27305e8a8188793e4d6afa55086a5aef1e2e9bc23ba03488d06522171",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2656,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/public-release/DATA-LICENSE.md",
+      "permissionBasis": "",
+      "sha256": "319f97e4473fd033edb87464e5b044a4436fef9ddfd8cb9f2e2ee1eac94c2242",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 305,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/public-release/arcades.json",
+      "permissionBasis": "",
+      "sha256": "446f8c0a67789c32425d223cf8ccbd02f7fed4240d1f2d31b2b12bcb492b4a17",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2709,
+      "license": "ODbL-1.0",
+      "path": "assets/namba-map/riverwalk-surfaces.json",
+      "permissionBasis": "",
+      "sha256": "b2cdc9c63eefb77a5851be0566d1cc7d708953fe8e5d7f521ca6a59594637c51",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 221322,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/0_0/atlas.png",
+      "sha256": "f87addcb0df97471e2bbb83dd6f2fb96f034bbe0a6175db36b492503521d176d",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 23506,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/0_0/uv.json",
+      "sha256": "1281fabb269da1ca2a30cf8e8fd509f1689ad807692cecd1b6a9974847dbc674",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 135354,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/0_1/atlas.png",
+      "sha256": "9b265f76203c6225f6f27cd4090d27649b10cede47bb865edf2c80dd894f8c16",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 16325,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/0_1/uv.json",
+      "sha256": "dbc848cbeaa13ff64f5c46be283329a8ea95665ca003106e59ba2b12ead1f906",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 13059,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/0_2/atlas.png",
+      "sha256": "d291635a458f40d71abc2eec0b07976bf7d719a5a34617eda4df6e5a806ce7c3",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 1180,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/0_2/uv.json",
+      "sha256": "a16c37544b7395eac836d280dbed50b6e678b56b41d781deaa9f73eba6a59fcf",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 407855,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/1_0/atlas.png",
+      "sha256": "2f1ec391e9a7954fffbad4bda42eeff80823ac9e2ab16b6bee4df4fad5021024",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 46291,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/1_0/uv.json",
+      "sha256": "73e09131533cceb123fd88e20a28b0d20b1b83a755bb0d39e406cbf33bec2de4",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 333983,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/1_1/atlas.png",
+      "sha256": "05abeea994254d7c0e1d7cbc98562cf48aee34e3de1026ab1d93c8879f1f7d37",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 52289,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/1_1/uv.json",
+      "sha256": "34bdd68716a936b053e4b0ae5fa3052ea336e33f6b49c6afa82d11802f20f20e",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 482485,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/2_0/atlas.png",
+      "sha256": "5b5419ae0558a48d0c05c6f5c426193268d567775016ebde664fcba697b8d455",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 64764,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/2_0/uv.json",
+      "sha256": "a27bde25c4ad3b691d7722ba2f26f8c8faa30bbd47d239c639ca69ef554b0b09",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 548398,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/2_1/atlas.png",
+      "sha256": "992ee708b1e511e5c81b97d1aee964b1b17b738fd8233ed341b4b5e76c0fdd77",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 84287,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/2_1/uv.json",
+      "sha256": "e293d1fcad03e1f4d9f62f554b2982d41734ea231144590afc89e6439f2f203c",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 449237,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/3_0/atlas.png",
+      "sha256": "106ee7303d366d14b621ca8148b06261eff9905e95ed1caf665abb18c5e7cde3",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 63972,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/3_0/uv.json",
+      "sha256": "3d1182d7f2834a59d83c153a0bf9247685f40db092f9b5a0f5d8307ed86de86d",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 444076,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/3_1/atlas.png",
+      "sha256": "10ce0b367396f3ff5adb60815844833b9961a7837690492a21e400ed0482c255",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 71062,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/3_1/uv.json",
+      "sha256": "ef7ffced5ae47057f3a9087406bd6b4baaf185ef590281940ed5c406ff77e05b",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 69260,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/4_0/atlas.png",
+      "sha256": "4f81848c63b953f44583b195775d1ad9b906f549cd7339558d7c220789bef624",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 7831,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/4_0/uv.json",
+      "sha256": "c4cf98f643adaa01cfb47359a8e9413d09afac7b383fd0048a495b44f33d63ed",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 83952,
+      "license": "GSI seamless photo derivative (credit: Geospatial Information Authority of Japan website)",
+      "path": "assets/namba-map/roof-textures/4_1/atlas.png",
+      "sha256": "a16b1d842d0acf15077aee8a1b9db7ae615e008c1328a744c1b72f8ef5395138",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 12126,
+      "license": "Roof UV mapping derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/4_1/uv.json",
+      "sha256": "1e3f2decd4f6f296cbd936d483d34967da39547163ea7324095346bf5a6cb05e",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 1505,
+      "license": "Roof block index derived from PLATEAU bldg GML; imagery credit: Geospatial Information Authority of Japan",
+      "path": "assets/namba-map/roof-textures/blocks.json",
+      "sha256": "dc263a39373014ab9d9eaa0b888172be7e0d6885a7963d243d417ec205cf4bad",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 6813,
+      "license": "Project-authored runtime; roof imagery is GSI seamless photo (credit: Geospatial Information Authority of Japan)",
+      "path": "assets/namba-map/roof-textures/index.mjs",
+      "sha256": "50780afd14504cea8de86ffebd9584cfeb7f92fe43a41985102a63bce1bb9628",
+      "source": "https://www.gsi.go.jp/"
+    },
+    {
+      "bytes": 3676,
+      "license": "Project-authored documentation; PLATEAU/OSM attribution",
+      "path": "assets/namba-map/street-furniture/README.md",
+      "sha256": "2374f55089566bf790a1b2a97dfd2b33f91a2060d75aecd7e02a0d4c4c3d5341",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 25899,
+      "license": "Project-authored runtime; PLATEAU-derived estimated street furniture",
+      "path": "assets/namba-map/street-furniture/index.mjs",
+      "sha256": "e8196f64f4bde41881b1805af493f4c8775dd04ec731e28ba35275e1b55b23df",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 7297410,
+      "license": "Project-authored placement data; PLATEAU roadAreas geometry",
+      "path": "assets/namba-map/street-furniture/misenjima.mjs",
+      "sha256": "301e818163d9eafdf3c75fe9b322e9935daf7dbb4e62b75484b1e906a345fb1b",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 951761,
+      "license": "Project-authored placement data; PLATEAU roadAreas geometry",
+      "path": "assets/namba-map/street-furniture/namba.mjs",
+      "sha256": "041a45cfbbb61be92d1ae66c92926244e240e143d2bc2d119fa45c44c39f12b7",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 2548667,
+      "license": "Project-authored placement data; PLATEAU roadAreas geometry",
+      "path": "assets/namba-map/street-furniture/umeda.mjs",
+      "sha256": "8ab808106235db396ba0832e31744ee5e4ad4148d10a4508b0eabfaabf8e5529",
+      "source": "https://plateau.mlit.go.jp/"
+    },
+    {
+      "bytes": 424929,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/umeda-hankyu-exterior/17bangai.png",
+      "sha256": "ea2fe1c7087fbae11873953354b13852ec33133bb61a671bf61687f53d9f9d5c",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 2923,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/CREDITS.md",
+      "sha256": "c13adf37827c452f096b966505a604e321dcf0f23fc74885e8076da3a0bd2c03",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 1528,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/DATA-LICENSE.md",
+      "sha256": "12ca07957519fe8847b7496ab5fd370c6cc2ad5cd4c4b0f8b46d96faa3be8c97",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 3771,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/README.md",
+      "sha256": "d167f7dad78c49a22b0514978b1b79312b7f2d64d0ed8ff5fb9158dde4965962",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 4980,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/binding.mjs",
+      "sha256": "ed886a5cb5ab3d4d6a202d312f5b3febe0f37ea1235da2b67c0680f12aaa4fb6",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 10099,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/exterior.json",
+      "sha256": "c3c943b1e024f365903d1027d9981b71ed6b0b42d15ba19eb3cc1d7f972ca1ff",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 5960,
+      "license": "Project-authored code/geometry; ODbL-1.0 placement data; CC0-1.0 photo derivatives",
+      "path": "assets/namba-map/umeda-hankyu-exterior/factory.mjs",
+      "sha256": "287c1a4bd63ba5d22dc9bb1b41ed58ff56c553f5df65fd5ed66163616e9c30e9",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 467966,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/umeda-hankyu-exterior/sanbangai.png",
+      "sha256": "727326d3fb97be97f1109ba62486700870957f680001709888b3511cc508e705",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 648981,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/umeda-hankyu-exterior/station-name.png",
+      "sha256": "f62c931cf3694b51959eb52096dc6a38aa3bc0ca39779ed79c02425772d1edd1",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 1933,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/CREDITS.md",
+      "sha256": "c363b7bb3958a336875ccd6de2793b09bec39efdb648be097c3e6ecde925902a",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 1442,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/DATA-LICENSE.md",
+      "sha256": "03f90567be96c29305d29c963c538877d80bcb6688afe54360b9f633ebc3a72c",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 4997,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/README.md",
+      "sha256": "9242741c4a71bd7154e61e54b85dc7b27312f547fcd5d3f7f19e92701b8cb6d9",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 11962,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/binding.mjs",
+      "sha256": "56052d1fee3ad62b9c6ad5a8a7331f8035f3dee4ce0a54b8938a4c2f54ac238a",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 5335,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/factory.mjs",
+      "sha256": "26ac6dd98408d0754ce35b7c8c97b98edb2bca730d140f0128613f0e30cb3d04",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 19987,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/frontage.json",
+      "sha256": "f97a3968a340e76f0fe1a5af35a9f67893e210813f1e1068fd426bdc006fa866",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg; photo-referenced partial ground frontage; exact source-face; estimated dimensions; see module CREDITS.md and DATA-LICENSE.md"
+    },
+    {
+      "bytes": 2307,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/observed-ground-frontage-mask.png",
+      "sha256": "404c4cd16420dda982536686f4db30d0f852e6dcb222fd32cc277da9ff85339c",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "bytes": 282014,
+      "license": "CC0-1.0",
+      "path": "assets/namba-map/umeda-hankyu-ground-frontage/observed-ground-frontage.png",
+      "sha256": "e6ba57ece80b712d018f067d244f0e304ab6eb10e0a599224b97c5f67d8bf35a",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 4036,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/CREDITS.md",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "ccc1e874969902238b542aed81ffec8128983a3f77003a3b229b5db84bfd9e78",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 57323,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/binding.mjs",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "b8c981950463d656712465dd533aec8075ad55074c8c0fc8864cc0c85da882f8",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 701266,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/buffers.json",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "407807bbe4f6cd53e65e82902803eb67fb07843978fa3e997da7cab12f85fe2d",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 2024373,
+      "license": "CC BY-SA 3.0",
+      "path": "assets/namba-map/umeda-sky-facade/east-observed.png",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "01292cba4a1dff9f38c60c3691534248e409cb727e35ee846d490514e449df92",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 32210,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/facade.json",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "9dbdc554b71fc94402ddc24dda2eca67d3b4abc9f58238bd70c90ac6d0dead0c",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 8208,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/facade.mjs",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "8d0c4f7e3cb6a22473afa73681efc3f2f232ee39835f583b7524adfa3e05e81d",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "bytes": 1407,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-facade/local-authorization.json",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "6aeac6b07d8ec617debbd3da68f3e520d798f9886d46b117291747135191d619",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_2026-07_2.jpg"
+    },
+    {
+      "bytes": 22361,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/umeda-sky-tower-faces/CC-BY-SA-4.0-legalcode.md",
+      "sha256": "5b97b67fba0b343e7e93628b9c4f181b06effcb376712d4862987d9c7181db3c",
+      "source": "https://creativecommons.org/licenses/by-sa/4.0/legalcode"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 2818,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-tower-faces/CREDITS.md",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "7dae74ea091e06fcf3648f1669e309efa22001a85f2ca0f5d94b6c5b79ea2373",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg · https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 22614,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "1cb8380a888e46b53393e20a771ca0f63bfc4e7f5f2d74592163a1defa714ce7",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg · https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 6081,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-tower-faces/index.mjs",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "d72fd7405f0732b2aee2111e0ce09e0662d42ebc53ffa86df219bc4485a9713d",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg · https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 2187,
+      "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
+      "path": "assets/namba-map/umeda-sky-tower-faces/loader.mjs",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "4d68e24806d33be71908f5fb929eaa8a194157df5170c9b2e8334a1dfb32e0c5",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg · https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 2058446,
+      "license": "CC BY-SA 4.0",
+      "path": "assets/namba-map/umeda-sky-tower-faces/north-observed.png",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "6e9578bc4c908c3cfa1012c48bb872971ede37b9ce2b0a212c5abddcc5a8abd5",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/umeda-sky-tower-faces/definitions.json",
+      "bytes": 2366689,
+      "license": "CC BY 4.0",
+      "path": "assets/namba-map/umeda-sky-tower-faces/south-observed.png",
+      "permissionBasis": "user-attribution-redistribution-ruling-20261113",
+      "sha256": "c1baae70c77c9a90ce30f2100f1711d0334ce5c7b5ab1a2086f3c830d6526293",
+      "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "bytes": 1061,
+      "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
+      "path": "assets/namba-map/umeda-store-signage/README.md",
+      "sha256": "8227abca69488b3f17e9ea50dd6f7c41972ca5eacab14ad2f12bf449c3b44b3e",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 270805,
+      "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
+      "path": "assets/namba-map/umeda-store-signage/definition.mjs",
+      "sha256": "82af6e42f42b44b0c04f1105cca46e2fc4901b05913d583adbb8ec0322156a1b",
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1081,
+      "license": "MIT",
+      "path": "assets/vendor/three/LICENSE",
+      "permissionBasis": "",
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1272972,
+      "license": "MIT",
+      "path": "assets/vendor/three/build/three.module.js",
+      "permissionBasis": "",
+      "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 29868,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/controls/OrbitControls.js",
+      "permissionBasis": "",
+      "sha256": "5a44a9e86a2a0fb11933eed69bc2cd33c76a496854c1aed6ed776efa87d7b064",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 6819,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/objects/Sky.js",
+      "permissionBasis": "",
+      "sha256": "eacd17d5debec3b909d1208304d70024a59c38c58b6533fcd4711f8a6a0b63bc",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 11216,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/objects/Water.js",
+      "permissionBasis": "",
+      "sha256": "57eccb0c10e5d6c86a4e92a99f53a006c7c66a7fdc3102a0e141dfca3c614594",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 4651,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/EffectComposer.js",
+      "permissionBasis": "",
+      "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2231,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/MaskPass.js",
+      "permissionBasis": "",
+      "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2398,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/OutputPass.js",
+      "permissionBasis": "",
+      "sha256": "13817fc7a87f662d29d2c5e00f44d3a4588c9afac4a372de0cacb0e44e368ffd",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1706,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/Pass.js",
+      "permissionBasis": "",
+      "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1915,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/RenderPass.js",
+      "permissionBasis": "",
+      "sha256": "1c90c085312871c4bcdccfcf519499c6276dd503363fcf7cb7f703add45cf4a2",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1576,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/ShaderPass.js",
+      "permissionBasis": "",
+      "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 12406,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js",
+      "permissionBasis": "",
+      "sha256": "8f09315c0cec117a0ca2494d3e3586035b3c4323d6dcb037537cc51b04c3cdba",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 571,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/shaders/CopyShader.js",
+      "permissionBasis": "",
+      "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1192,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js",
+      "permissionBasis": "",
+      "sha256": "3d841cc594a0c1767d1b0185720b32761a0133c5f1b70b56658e28f2fb9b7900",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1393,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/shaders/OutputShader.js",
+      "permissionBasis": "",
+      "sha256": "53a52e430c27bc36ceaab8ae90a2b4af7b02672d7ee4b29d6ba3c28e09c92c2a",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 31906,
+      "license": "MIT",
+      "path": "assets/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "permissionBasis": "",
+      "sha256": "9be041e96308775d00e2695cc607645b9a9b64fd7c0e759dd8f7c00a8d92becb",
+      "source": "https://github.com/mrdoob/three.js/tree/r160"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1185,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-arcade-openings.mjs",
+      "permissionBasis": "",
+      "sha256": "06bf5280cd3a535eb073b01a510c9a71026110155cd6184168cef0d7d0068a09",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 9929,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-authored-character.mjs",
+      "permissionBasis": "",
+      "sha256": "07ea866773a21958cbea0a020990d9c1d9182eadb9cfdfacaf440f274cc1b052",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1237,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-authored-crowd.mjs",
+      "permissionBasis": "",
+      "sha256": "dd60f813dff7418143abe927ac72c9c2ac33b6075d4b0e3f7e79cd03d4eb0f2f",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1194,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-avatar-batching.mjs",
+      "permissionBasis": "",
+      "sha256": "00661a144f9c599f181c07a0d7c1e2ebcdbe10bd1da764897f9efbbc399e2ec5",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 3940,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-avatar-crowd.mjs",
+      "permissionBasis": "",
+      "sha256": "43377d7f6c9c6a2d74ef75a02b91e648be1a7be6eb168bc1dd0b87d7f655ef7b",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 3675,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-bridge-access.mjs",
+      "permissionBasis": "",
+      "sha256": "7e285373492fec6edb9a8b27569e9aad45f321268ccaf2544c1edc691745ffb8",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 6309,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-character-gait.mjs",
+      "permissionBasis": "",
+      "sha256": "1c26bc3f0214a78e10144f86870b0d5285c935b18bae62c9b1bb27b135af3fc4",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 19627,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-city-skin.mjs",
+      "permissionBasis": "",
+      "sha256": "85737279c41e38b1db7ebf107a8ddf05544de322ce16ab03b05a016ab6ac9408",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 19176,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-codex-avatar.mjs",
+      "permissionBasis": "",
+      "sha256": "3732c64db1c98fa3e4f8db322c456e59585cc8c0a4bf92d99e54da7361a958ac",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2944,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-compact-locomotion.mjs",
+      "permissionBasis": "",
+      "sha256": "a2d3acf3efb1062407d50db05da17253a600a65d8899d64b2e20c9660a8e6502",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 3559,
+      "license": "project-original",
+      "path": "namba-district-facades.mjs",
+      "sha256": "bf90599ddf8492da926a114624d475a6ad3163d914ac251c0a08a41ebbe942f1",
+      "source": "프로젝트 자체 제작 실행 모듈"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 3605,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-district-places.mjs",
+      "permissionBasis": "",
+      "sha256": "b22ea9a04450d5010fa860640536d34c1681b5ec99fc7312557b2021142fd5e9",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 17397,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-diver.mjs",
+      "permissionBasis": "",
+      "sha256": "8d2702a3da1bd8b3d57b35e227081a04f1f63516164209ded0339cce17066bbb",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 729,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-dom-signs.mjs",
+      "permissionBasis": "",
+      "sha256": "1661b0c4de218dd58f27363fbfdc83e011b2fb205f55bd06dee39467981ff973",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2495,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-donki-details.mjs",
+      "permissionBasis": "",
+      "sha256": "9afb607112a277c27316ed1604688e86393961254f7f579569d4eba4fe9b0875",
+      "source": "town-shop:photo-traced CC0 silhouette; estimated dimensions"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 5509,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-donki-street-side.mjs",
+      "permissionBasis": "",
+      "sha256": "9d8a8a207a8b7945e9b75c747d3e51ad473d6b28b6687626ed3808516cd17d53",
+      "source": "town-shop:photo-referenced non-river facade; estimated orientation and dimensions"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 15118,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-donki.mjs",
+      "permissionBasis": "",
+      "sha256": "d3242888d61699b96819036a707bcccd4f70ed3b459aef42bb9d76f5e170e72c",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 11615,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-dotonbori-hotel.mjs",
+      "sha256": "0d3ad2d01ff5ad15540c6c7bcd6c35c2df9d720f6057d55e35df0624d94dfc90",
+      "source": "Photo-referenced geometry; https://commons.wikimedia.org/wiki/File:DOTONBORI_HOTEL.jpg (2018-12-20); no photo texture included"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 5014,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-ebisubashi-frontages.mjs",
+      "permissionBasis": "",
+      "sha256": "194cc0f5b61f3ece41fc9b56bcb579a65ada0f2750641f23b5ca1ce856a48296",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 7720,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-expanded-signage.mjs",
+      "permissionBasis": "",
+      "sha256": "134afd2536200342c10835058057cc51469f74d0c549a10f42c61320fdd197f2",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 7392,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-exploration-camera.mjs",
+      "permissionBasis": "",
+      "sha256": "6a24efa33fe773370a226d7870b1a9acb42fc795a27269836c30ab8b44d8e69f",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2905,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-exploration-mode.mjs",
+      "permissionBasis": "",
+      "sha256": "b088b6858ce3dd9998bb05cf4ce12517548d533c3aa4c26d6c6a01744b877ed8",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 8106,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-exploration-ui.mjs",
+      "permissionBasis": "",
+      "sha256": "f7d64a64e8b7cb4597b78f6b16f9c8ce81e99640a0ebbd82d4d61c414862f472",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 7160,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-exploration.css",
+      "permissionBasis": "",
+      "sha256": "be392a19927ff935126f48211ad285a1afdf42a07434fb183de1b1bf177a84fd",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 12332,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-explorer.mjs",
+      "permissionBasis": "",
+      "sha256": "d48060404004f02b04b29b92dad4c7975d8535f8417315ba3fc327468a824770",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1877,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-facade-collisions.mjs",
+      "permissionBasis": "",
+      "sha256": "f0e3b6065c0dccea8402afada1457fdebcd6d5bdf74ebbe11b080747b2878331",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 349797,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-glico-100m-specific.mjs",
+      "permissionBasis": "",
+      "sha256": "cb935afb3b42053e4d21c716221ee7e0d6676c89495f50ba34f909a8e9922d16",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 29663,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-glico-100m.mjs",
+      "permissionBasis": "",
+      "sha256": "ac5d47a34765305afd5a92a1fb832db086cf58506df3aa24244a7785d9630658",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 6635,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-glico-kitaebisu.mjs",
+      "permissionBasis": "",
+      "sha256": "55436a2446680bd9f13d5c4f31537cb8f5dc057515cfe242f0d0ae92f8131d68",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 7863,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-glico-narumiya-candidate.mjs",
+      "permissionBasis": "",
+      "sha256": "324cc8474148eb441e95fd6ee112247f33b945b18f673b74ffc4611233417b70",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 6801,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-glico-three.mjs",
+      "permissionBasis": "",
+      "sha256": "0be90331d9249dcefed575814b79bcfbb526e6059bb0603ebced46c06d634605",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 17957,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-global-facade.mjs",
+      "permissionBasis": "",
+      "sha256": "e2533f5484b88f6f7a16d10e343a8b2d547aa62e750df57ac5f2510960a78a02",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 9729,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-ground-floor-shops.mjs",
+      "permissionBasis": "",
+      "sha256": "0a64b6c757eb2d024ef6f2d7b36e8e77946f4723a1d0c178d30aff730764284f",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 12528,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-instance-raycast.mjs",
+      "permissionBasis": "",
+      "sha256": "935806515b9ac9c01c9e57c135ab5e3ba9b0335298678e41d958c2a45467353e",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 26415,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-japanese-streets.mjs",
+      "permissionBasis": "",
+      "sha256": "07a24a12e3cb465beb5f0d07752d75968e7d6b9f729296916fdb25ce22652576",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 11196,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-kinryu-dragon.mjs",
+      "permissionBasis": "",
+      "sha256": "a054c39634b9d62e858f97081d62ddffb87ed0ab33d18a9530525caa5bdf1fcd",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1365,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-label-candidates.mjs",
+      "permissionBasis": "",
+      "sha256": "f54c8bd3ee1c66ecde53d419fbda6b9042b89fe7712cf47317f16647524b402d",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2127,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-live-update.mjs",
+      "permissionBasis": "",
+      "sha256": "f5bc397c6ccb8a42ad38264c3fcca12c3f0db08e1a17b6656e9c23196ca64a07",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 4169,
+      "license": "Project-owned",
+      "path": "namba-map-audio.mjs",
+      "sha256": "4ecfef6c5f8ad2dfa65c3884c1fa6f3591c746323c8fc072e15e94efa8504893",
+      "source": "town-shop project source"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 4258,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-map-geometry.mjs",
+      "permissionBasis": "",
+      "sha256": "e139dea63ed2c8f3dd60dd365b6e67213426b3266cffa2bc49dc9d5d943dfadc",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 6188,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-map-surfaces.mjs",
+      "permissionBasis": "",
+      "sha256": "241c072240fe3ff0279c2fe690b37de93d0fdbf4d5ed2284bb854509dd115a12",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 9499,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-map-tiles.mjs",
+      "permissionBasis": "",
+      "sha256": "bc179f5a097a5d7aca3430e22759aa8773c2668bc78c8a44a44f1733ce8998fa",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 10347,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-neutral-avatar.mjs",
+      "permissionBasis": "",
+      "sha256": "798e1cb1b227c8981e26c26baf3efb75f8f76b0ce49b5f46ea5344bf32fc10e4",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 8044,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-night-sky.mjs",
+      "permissionBasis": "",
+      "sha256": "8a8364a7114f648c1a7b2730770a6ca312aa208eb02d8cef5f93ee397765ad41",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 6449,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-official-appearance.mjs",
+      "sha256": "8e923f98a98014f3d808f12fbe5459e41614a3115f6b0194f99ee8485304555c",
+      "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 8442,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-photo-facades.mjs",
+      "permissionBasis": "",
+      "sha256": "0c1ab35cede7c925d8cbe80b19b2e875fc750e25db6b3832fe296e08e4a6354f",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 1401,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-public-frontages.mjs",
+      "permissionBasis": "",
+      "sha256": "04971f46ffab5267111ab2e1c4318209265c19c49d207fee35528d47ff531735",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 10878,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-public.html",
+      "permissionBasis": "",
+      "sha256": "5ad38497d148b583beafe215805f52150a5aa8a5ffbed44c3ff92d906164ba5c",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 61336,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-public.js",
+      "permissionBasis": "",
+      "sha256": "22a2d34a4317b671775a255c0bff5ed3bb6ba45b64321d53e5935cbe2b15a05a",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 14001,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-recognizable-places.mjs",
+      "permissionBasis": "",
+      "sha256": "a4aabe8cfdc82a6e451945323b3e56796c552456976e4844dc40ebc75ee84c6d",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 1652,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-regions.mjs",
+      "sha256": "d9516b1212aa87164dbb09a6b66035981160d52695f1438cd4424ef775ad36a2",
+      "source": "Project-created independent region selection; raw map coordinates preserved"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 32034,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-river-cruise.mjs",
+      "permissionBasis": "",
+      "sha256": "82ccc9d40dbe9d92971f5ae46c199ed3dd84e95910ba3867e550a4428e8b22df",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 6944,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-sennichi-source-fronts.mjs",
+      "sha256": "bd11925983d6e70b8677ff94494032c77b98bc0c42417500e57aa8e0958ed977",
+      "source": "Photo-referenced partial lower facade geometry only; https://sennichimae.com/streetmap/shop07/ ; https://sennichimae.com/streetmap/shop23/ ; no source photo textures or lettering included"
+    },
+    {
+      "bytes": 5304,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-shop-names.mjs",
+      "sha256": "d805f119b9cb7b6a7bd5291335794ca9aa5d2e41f0ce135f058309d44624299c",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 3849,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-sign-display.mjs",
+      "permissionBasis": "",
+      "sha256": "9a6137f96949fa7bca12b9a3b417363cef3301f34525198c76bd8957fd73ec21",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 9309,
+      "license": "Project-authored code",
+      "path": "namba-station-ground-cutout.mjs",
+      "sha256": "0dbde67a673776e5bdd24775da8433f5ca66e2b5a1c843a90e1ceb0e2ee9de74",
+      "source": "Project-authored derived geometry helper; original data unchanged"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 8302,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-storefronts.mjs",
+      "permissionBasis": "",
+      "sha256": "3b36950b209e1076ba4f86a69fc3c74708d83ac83bf2bcf6968ff58ccbe1704f",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 14881,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-street-landmarks.mjs",
+      "permissionBasis": "",
+      "sha256": "5273bdce7f4d7384d7fbec5e9f73a75a340940be27b04ea65146bdbea695211d",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 11058,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-street-life.mjs",
+      "permissionBasis": "",
+      "sha256": "5cc665febb9c9878199dbc9bdfde2ebf3d4519cc239541d1e56ea43ba14c8e10",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 12139,
+      "license": "Project-created; source photo and brand rights remain separate",
+      "path": "namba-taro-sign.mjs",
+      "permissionBasis": "",
+      "sha256": "960992beeca334a1cadcb1c294ab03f5dda460e056f80b76cad685c5bf48e567",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 5368,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-umeda-sky-appearance.mjs",
+      "sha256": "68c051be12c6c3c14a3179f3d23dd1f319f3badfc579467f22e842d21adb1dd5",
+      "source": "PLATEAU rings preserved; photo-referenced selected-face materials only; no photo texture; https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2919,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-walkable-ground.mjs",
+      "permissionBasis": "",
+      "sha256": "fcc10c810105b70628369786ff8fb3357546faf95ad9e376befaa170ad9e3f54",
+      "source": "town-shop:project-created"
+    },
+    {
+      "authorizationLedger": "",
+      "bytes": 2187,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "namba-wall-skins.mjs",
+      "permissionBasis": "",
+      "sha256": "898e19b04e810b89e03045818411a5073f7de3c853670b4575f6973029586f5d",
+      "source": "town-shop:project-created"
+    },
+    {
+      "bytes": 69689,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "osaka-district.mjs",
+      "sha256": "5eb7d39e2a7767c30dab53b3c88740a8ddc39f4c35f4a4ce1614e508ed7c441d",
+      "source": "Project-created independent region renderer; PLATEAU geometry preserved"
+    },
+    {
+      "bytes": 8703,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "osaka-umeda-reference.mjs",
+      "sha256": "89d792fd60b1ff11fd2fe624c2a95be136bfd6c807398eb07d1fa2185194954c",
+      "source": "Photo-referenced materials and Blender details localized to PLATEAU geometry"
+    },
+    {
+      "bytes": 283677,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-reference-details.mjs",
+      "sha256": "d2694d954f7d21bd883b1943b5b7fa3fbe19205c3c0a5874ac1f44ebe19c7624",
+      "source": "Project-created Blender meshes; no photograph embedded"
+    }
+  ],
+  "formatVersion": 1,
+  "licenseSources": [
+    "https://www.mlit.go.jp/plateau/site-policy/",
+    "https://www.openstreetmap.org/copyright",
+    "https://opendatacommons.org/licenses/odbl/1-0/",
+    "https://polyhaven.com/license",
+    "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
+  ],
+  "liveBuilding": "bldg_20a34d49-7e67-48bc-a3f4-12e5d8d8c5e1,bldg_4ff4bbe2-0870-49d6-b26e-4c40e55642d5",
+  "liveRevision": "a3114e9497e08aafb98e2e98fb98f3e13833d8e76d71883fa56d1b39954a8eca",
+  "notices": "PUBLIC-NOTICES.md",
+  "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "umeda",
+  "name": "우메다·오사카역",
+  "path": "districts/umeda/map-data.json",
+  "bbox": [
+    -1126.1299,
+    -4152.817,
+    338.7545,
+    -3209.827
+  ],
+  "geographicBounds": [
+    34.698,
+    135.489,
+    34.7065,
+    135.505
+  ],
+  "offset": [
+    0,
+    1900
+  ],
+  "coordinateFrame": "all tile geometry uses common project origin; offset is display compression only",
+  "station": {
+    "id": "osaka-station",
+    "ko": "오사카역",
+    "ja": "大阪駅",
+    "lat": 34.7025087,
+    "lon": 135.4961773,
+    "osmType": "relation",
+    "osmId": 17915329,
+    "source": "https://www.openstreetmap.org/relation/17915329",
+    "officialSource": "https://eki.jr-odekake.net/top?id=0610130",
+    "coordinateMeaning": "OSM station-building representative point, not a ground arrival",
+    "sourcePosition": [
+      -469.0102,
+      -3710.0222
+    ],
+    "placedPosition": [
+      -469.0102,
+      -1810.0221999999999
+    ]
+  },
+  "destinations": [
+    {
+      "id": "sakurabashi-gate",
+      "ko": "오사카역 사쿠라바시 출구 앞",
+      "ja": "大阪駅 桜橋口前",
+      "anchor": {
+        "id": "sakurabashi-gate",
+        "ko": "오사카역 사쿠라바시 출구 앞",
+        "ja": "大阪駅 桜橋口前",
+        "lat": 34.7014024,
+        "lon": 135.4948312,
+        "osmType": "node",
+        "osmId": 3375274239,
+        "source": "https://www.openstreetmap.org/node/3375274239"
+      },
+      "sourcePosition": [
+        -589.2519,
+        -3581.8945
+      ],
+      "placedPosition": [
+        -589.2519,
+        -1681.8944999999999
+      ],
+      "roadGmlId": "tran_2585f594-61e6-4d82-8bc2-fc3ec2228614",
+      "roadSurfaceId": "tran_2585f594-61e6-4d82-8bc2-fc3ec2228614:lod1MultiSurface:polygon:0",
+      "roadSourceFile": "districts/sources/plateau-2025/udx/tran/52350349_tran_6697_op.gml",
+      "distanceFromAnchorMeters": 6.1733,
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "status": "offline geometric candidate; access restrictions and in-game traversal not verified"
+    },
+    {
+      "id": "hankyu-east-exterior",
+      "ko": "한큐 오사카우메다역 동측 외벽 앞",
+      "ja": "阪急大阪梅田駅 東側外壁前",
+      "sourcePosition": [
+        -155.29750061035156,
+        -3919.5225423177085
+      ],
+      "placedPosition": [
+        -155.29750061035156,
+        -2019.5225423177085
+      ],
+      "lookAt": [
+        -195.3285836425792,
+        5.997500000074506,
+        -3917.3226974360573
+      ],
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "roadGmlId": "tran_e270d32c-729a-41a2-93a8-e9574ce4c4f6",
+      "roadSurfaceId": "tran_e270d32c-729a-41a2-93a8-e9574ce4c4f6:lod1MultiSurface:polygon:0",
+      "exactOpeningVerified": false
+    },
+    {
+      "id": "umeda-sky-east-facade",
+      "ko": "우메다 스카이빌딩 동측 외벽 앞",
+      "ja": "梅田スカイビル 東側外壁前",
+      "sourcePosition": [
+        -782.8866373697916,
+        -3953.1857096354165
+      ],
+      "placedPosition": [
+        -782.8866373697916,
+        -2053.1857096354165
+      ],
+      "lookAt": [
+        -967.16335,
+        75,
+        -4015.932
+      ],
+      "roadGmlId": "tran_8c82b940-6777-443e-b036-0968c6d1ecdc",
+      "roadSurfaceId": "tran_8c82b940-6777-443e-b036-0968c6d1ecdc:lod1MultiSurface:polygon:0",
+      "onOfficialRoad": true,
+      "outsideSourceBuildings": true,
+      "sourceSurfaceId": "poly_UMKT018_p309_12",
+      "fullEnvelopeVerified": false,
+      "currentAppearanceVerified": false
+    }
+  ],
+  "sourceMeshes": [
+    "52350339",
+    "52350349",
+    "52350430",
+    "52350440"
+  ],
+  "coveragePath": "districts/umeda/coverage.json"
+}

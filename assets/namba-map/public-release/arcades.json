@@ -1,0 +1,15 @@
+{
+  "arcadeStructures": [
+    {
+      "gmlId": "bldg_05ec86aa-79f1-4aaa-8e93-0bf011542f99"
+    },
+    {
+      "gmlId": "bldg_f7b27726-11e9-4848-92a2-7879b0483bbc"
+    },
+    {
+      "gmlId": "bldg_5097be0b-49a0-4c99-b8d2-dbe22c4bb167"
+    }
+  ],
+  "walkOpeningHeight": 5.7,
+  "placementEstimated": true
+}

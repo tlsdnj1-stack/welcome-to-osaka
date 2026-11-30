@@ -1,0 +1,1285 @@
+{
+  "permissionBasis": "user-reported",
+  "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+  "notice": "사용자가 기존 사진 사용 허락을 받았다고 보고했어. 권리자 서명 증거·재배포 범위·상표권은 에이전트가 독립 검증하지 않았어. 설치 치수와 촬영일·현재 입점 여부는 원자료의 미확인 상태를 유지해.",
+  "assets": [
+    {
+      "path": "assets/namba-map/authorized-appearance/ebisu-annex-glazing-2026.jpg",
+      "sha256": "b605a9401c9c6f65087662f717ee3628b76b8773431f87015ba40ec8777d1970",
+      "sourcePath": "assets/references/district-skin-sources/namba/nissou-shikoku-river-2026-commons.jpg",
+      "sourceSha256": "64c64d951831e5340a5f1fd0876d25dbf8bd06f6736de071b9adadbf98bbaacd",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_%2855080970355%29.jpg/1920px-%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_%2855080970355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "licenseEvidencePath": "assets/references/district-skin-sources/namba/nissou-commons-imageinfo.json",
+      "licenseEvidenceSha256": "1aea20100befe4fa1015186f7137d1f358e0cf7af7b945f108525189c1ad6736",
+      "permissionBasis": "open-license",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Tatsuo Yamashita from Tokyo, Japan",
+      "captureDate": "2026-02-01",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "modificationNotice": "옆 낮은 광고판 구조물의 하부 유리창만 분리하고 원근을 보정했어."
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/nissou-shikoku-river-2026.jpg",
+      "sha256": "b798f7f8c90bd8fed962df39c4271dc8ee9c825c0cc9cb6ac003984b577adf9e",
+      "sourcePath": "assets/references/district-skin-sources/namba/nissou-shikoku-river-2026-commons.jpg",
+      "sourceSha256": "64c64d951831e5340a5f1fd0876d25dbf8bd06f6736de071b9adadbf98bbaacd",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_%2855080970355%29.jpg/1920px-%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_%2855080970355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "licenseEvidencePath": "assets/references/district-skin-sources/namba/nissou-commons-imageinfo.json",
+      "licenseEvidenceSha256": "1aea20100befe4fa1015186f7137d1f358e0cf7af7b945f108525189c1ad6736",
+      "permissionBasis": "open-license",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Tatsuo Yamashita from Tokyo, Japan",
+      "captureDate": "2026-02-01",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "modificationNotice": "강변 남쪽의 창과 롱딘 간판 부분을 잘라 원근을 보정했어."
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/ebisu-hm-east-sign-2020.jpg",
+      "sha256": "27e2d9e46f754f32f30d30488aa0e3d413b335dfd612c2878d238068e832dcc8",
+      "sourcePath": "assets/references/district-skin-sources/namba/ebisu-hm-east-2020-commons.jpg",
+      "sourceSha256": "cbd9dd57aca05f94744ca53c942b7ea3c81d3a328216d88a99014a4cafa20009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebisubashi_Building.jpg",
+      "sourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ebisubashi_Building.jpg/960px-Ebisubashi_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "licenseEvidencePath": "assets/references/district-skin-sources/namba/ebisu-hm-commons-imageinfo.json",
+      "licenseEvidenceSha256": "7131bab4bd12db3cb85699db48ab6035e16c887d703a46a488381115a15578a8",
+      "permissionBasis": "open-license",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "captureDate": "2020-09-04",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "modificationNotice": "동쪽 오른편 H&M 간판만 잘라 원근을 보정했어."
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/chibo-upper-stone-2023.jpg",
+      "sha256": "17f8120a9666c781419366befc1767ff56a2c0608e639480c74dc07422f24185",
+      "sourcePath": "assets/references/district-skin-sources/namba/chibo-2023-original.jpg",
+      "sourceSha256": "069aea0808a10ec1f42d2fa71aa6c444ba64f187d9ce8bda9cc04e54584aeeaf",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chibo_Okonomiyaki_Restaurant_Dotonbori_Building.jpg",
+      "licenseEvidencePath": "assets/references/district-skin-sources/namba/chibo-2023-imageinfo.json",
+      "licenseEvidenceSha256": "e5229b3494eff6907070d5b6942039c83fe61198dc30bff7a9aecbb47c0c2dc1",
+      "permissionBasis": "open-license",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Mr.ちゅらさん",
+      "captureDate": "2023-04-22",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "modificationNotice": "남벽 석재·환기구와 세로 간판 앞면을 따로 잘라 원근을 보정했어."
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-day.jpg",
+      "sha256": "3fabe0ac5f58bebe5ab4148a39dc559c22705d2f01e661a34127953eb2a64a95",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/glico-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-night.jpg",
+      "sha256": "962572011848d9b87d06dc15ebee16ab084e050fd442fd252da50db1de325b46",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/glico-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/zetteria-day.jpg",
+      "sha256": "43583ffa4d0e2e764a1e89c8ee2cd5b09d3fd0bee1325960bc79d699ee24a280",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/zetteria-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/zetteria-night.jpg",
+      "sha256": "e1aa7b8d32c4596aec6902984b03e9e7ef0079c650cebdd2802b4c686f1f5752",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/zetteria-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/chintai-day.jpg",
+      "sha256": "4f2c8e8e9ae1f86f510fab3ff82da82ff47bc7f7a72133c88bf1226dd15f142b",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/chintai-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/chintai-night.jpg",
+      "sha256": "9850cf3b074b29c3e35106e10ddd87a6513739590721deb9e4d20c88b4acd1b0",
+      "copyOf": "assets/namba-map/ebisubashi-frontages/chintai-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/tsuruha-1150-0.jpg",
+      "sha256": "328a9dd7977db3723d445b2b1b339ef0d7819e25e1462a7b53c947b604bfc4c8",
+      "copyOf": "assets/namba-map/photo-facades/tsuruha-1150-0.jpg",
+      "sourcePath": "assets/references/ground-floor-drugstores/tsuruha-1150-1.jpg",
+      "sourceUrl": "https://a.mktgcdn.com/p/8Bsdi5Apze6vuHqKnkjffrUaV-lBMUBgO_6_Uj8orp8/1280x1707.jpg",
+      "sourceSha256": "9758e69cf35ee4554d93401bbd8a079d42525c52b83ee723276b52d5755b00d9",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/tsuruha-1150-0-mask.png",
+      "sha256": "8b9e69858b9ddc19b5262746e996360477e0973be4db6c2d37f957bbd88f95ed",
+      "copyOf": "assets/namba-map/photo-facades/tsuruha-1150-0-mask.png",
+      "sourcePath": "assets/references/ground-floor-drugstores/tsuruha-1150-1.jpg",
+      "sourceUrl": "https://a.mktgcdn.com/p/8Bsdi5Apze6vuHqKnkjffrUaV-lBMUBgO_6_Uj8orp8/1280x1707.jpg",
+      "sourceSha256": "9758e69cf35ee4554d93401bbd8a079d42525c52b83ee723276b52d5755b00d9",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/tsuruha-5020-1.jpg",
+      "sha256": "da9a6c8a6df5d9ef210a4b8f0f27deccff72c796b7433fbfdbb6ca25dc56e312",
+      "copyOf": "assets/namba-map/photo-facades/tsuruha-5020-1.jpg",
+      "sourcePath": "assets/references/ground-floor-drugstores/tsuruha-5020-1.jpg",
+      "sourceUrl": "https://a.mktgcdn.com/p/KvH4XrDFy97EXibqzdxZ4dIIotw3Fzzjg3NP23WP6TQ/640x480.jpg",
+      "sourceSha256": "2af1f85eb0c5cbdec45e26eacddc59e1d208a2dc37173ce383734fdb758fe934",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/tsuruha-5020-1-mask.png",
+      "sha256": "06d8e64a8fe878505d06bcaecbfd6b1cd8ba422b46487d45d95b3b5958598e00",
+      "copyOf": "assets/namba-map/photo-facades/tsuruha-5020-1-mask.png",
+      "sourcePath": "assets/references/ground-floor-drugstores/tsuruha-5020-1.jpg",
+      "sourceUrl": "https://a.mktgcdn.com/p/KvH4XrDFy97EXibqzdxZ4dIIotw3Fzzjg3NP23WP6TQ/640x480.jpg",
+      "sourceSha256": "2af1f85eb0c5cbdec45e26eacddc59e1d208a2dc37173ce383734fdb758fe934",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/akakabe-118-5.jpg",
+      "sha256": "6efe39da6a81d5f2ebb71a1d7cb54c2b70062c8168bd9cdff367951b05f8d0ea",
+      "copyOf": "assets/namba-map/photo-facades/akakabe-118-5.jpg",
+      "sourcePath": "assets/references/ground-floor-drugstores/akakabe-118-1.webp",
+      "sourceUrl": "https://meocloud-image.can-ly.com/images/cms/edited/companies/842/stores/72747/20241016171244dotonboricyuo.webp",
+      "sourceSha256": "3165bf4afaf4f8d6486e0913f3d7ef4bcfd8540c042d03633eeb7e672024d575",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/akakabe-118-5-mask.png",
+      "sha256": "dc72d847e882eef6939566488b44c88c0bd00ccb89121c2b62916a62f4888e14",
+      "copyOf": "assets/namba-map/photo-facades/akakabe-118-5-mask.png",
+      "sourcePath": "assets/references/ground-floor-drugstores/akakabe-118-1.webp",
+      "sourceUrl": "https://meocloud-image.can-ly.com/images/cms/edited/companies/842/stores/72747/20241016171244dotonboricyuo.webp",
+      "sourceSha256": "3165bf4afaf4f8d6486e0913f3d7ef4bcfd8540c042d03633eeb7e672024d575",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/ichiran-annex-upper.jpg",
+      "sha256": "f3d44db3d968ffa16e710be4c837bcd072f21caf5a8c2898949bb2aa3f43c4e8",
+      "copyOf": "assets/namba-map/expanded-signage/ichiran-annex-upper.jpg",
+      "sourcePath": "assets/references/osaka-photo-survey/extra-storefronts/images/2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5.jpg",
+      "sourceUrl": "https://sennichimae.com/wp-content/uploads/shop25.jpg",
+      "sourceSha256": "2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/ichiran-annex-entry.jpg",
+      "sha256": "1413bae567c62559da6ea0eeecabc6418857167cfe1d5ab0d48bd62801ce00ee",
+      "copyOf": "assets/namba-map/expanded-signage/ichiran-annex-entry.jpg",
+      "sourcePath": "assets/references/osaka-photo-survey/extra-storefronts/images/2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5.jpg",
+      "sourceUrl": "https://sennichimae.com/wp-content/uploads/shop25.jpg",
+      "sourceSha256": "2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/takomasa-fascia.jpg",
+      "sha256": "61e0569ecf5e6eb9a0bf81b91811624f10e98ad038fe0173f9f7d40aadee58f0",
+      "copyOf": "assets/namba-map/expanded-signage/takomasa-fascia.jpg",
+      "sourcePath": "assets/references/osaka-photo-survey/extra-storefronts/images/74d477a40c9f4dfdc71ab84027a6a3720eb90396855b02907801893813c3aa27.jpg",
+      "sourceUrl": "https://sennichimae.com/wp-content/uploads/shop26.jpg",
+      "sourceSha256": "74d477a40c9f4dfdc71ab84027a6a3720eb90396855b02907801893813c3aa27",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/mizuno-upper-disk.jpg",
+      "sha256": "cadf25303c64116d47aded80b1903cfe70819f7e16b53f3d6c25837d397be3b3",
+      "copyOf": "assets/namba-map/expanded-signage/mizuno-upper-disk.jpg",
+      "sourcePath": "assets/references/osaka-photo-survey/extra-storefronts/images/bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8.jpg",
+      "sourceUrl": "https://sennichimae.com/wp-content/uploads/shop27.jpg",
+      "sourceSha256": "bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/mizuno-transom.jpg",
+      "sha256": "7ae397b5e3177faaa62b68ffc4d5ed9cc5f337490c778124c434030167d50caa",
+      "copyOf": "assets/namba-map/expanded-signage/mizuno-transom.jpg",
+      "sourcePath": "assets/references/osaka-photo-survey/extra-storefronts/images/bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8.jpg",
+      "sourceUrl": "https://sennichimae.com/wp-content/uploads/shop27.jpg",
+      "sourceSha256": "bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-blue-day.jpg",
+      "sha256": "b59da2b6ec6fbd28533ecfe0939aa333414e92bf29c58301267e7e0750dadd8b",
+      "copyOf": "assets/namba-map/glico-three/snow-blue-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-blue-night.jpg",
+      "sha256": "ff7308a6ad6018b7071ea69cefc9cf3af42c8107b3a543ce76d41719b7200110",
+      "copyOf": "assets/namba-map/glico-three/snow-blue-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-anniversary-day.jpg",
+      "sha256": "20f6df521cd78ea4e6a475c7f280474a8dbfbd3090d5917ca57bcf787460aa1a",
+      "copyOf": "assets/namba-map/glico-three/snow-anniversary-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-anniversary-night.jpg",
+      "sha256": "a84f2c1537b3d0297fdc680040c04c7348cdfed6b40a44ec8035298f77d3f79e",
+      "copyOf": "assets/namba-map/glico-three/snow-anniversary-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-strip-day.jpg",
+      "sha256": "05b174073464d2cd0226d5ad51a6d700ecb7cef77d22caa49c61f3b9b6e8d4df",
+      "copyOf": "assets/namba-map/glico-three/snow-strip-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-snow-strip-night.jpg",
+      "sha256": "8f39ee7808e226fc725618aba37893920cc9ae0610c74986b6ffd921730c571b",
+      "copyOf": "assets/namba-map/glico-three/snow-strip-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-zetteria-day.jpg",
+      "sha256": "43583ffa4d0e2e764a1e89c8ee2cd5b09d3fd0bee1325960bc79d699ee24a280",
+      "copyOf": "assets/namba-map/glico-three/zetteria-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-zetteria-night.jpg",
+      "sha256": "e1aa7b8d32c4596aec6902984b03e9e7ef0079c650cebdd2802b4c686f1f5752",
+      "copyOf": "assets/namba-map/glico-three/zetteria-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-estem-day.jpg",
+      "sha256": "dda062580df2e366496469c9e021f5868d2c24873cc3aae9ca2123d8bf69a8c2",
+      "copyOf": "assets/namba-map/glico-three/estem-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-estem-night.jpg",
+      "sha256": "4661a230c0f89aa44e026e1930472f33109b2a0b1050145a84778da5dd13422f",
+      "copyOf": "assets/namba-map/glico-three/estem-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-kaigen-day.jpg",
+      "sha256": "822304c6c711ff1fc7c08b2af30f44711a3f246f38b0becdde86502285b01eec",
+      "copyOf": "assets/namba-map/glico-three/kaigen-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-kaigen-night.jpg",
+      "sha256": "12954f7d02a7612fce60892ff551aaa49898229e8e699f24357ac0415cb6934a",
+      "copyOf": "assets/namba-map/glico-three/kaigen-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-chintai-day.jpg",
+      "sha256": "4f2c8e8e9ae1f86f510fab3ff82da82ff47bc7f7a72133c88bf1226dd15f142b",
+      "copyOf": "assets/namba-map/glico-three/chintai-day.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-chintai-night.jpg",
+      "sha256": "9850cf3b074b29c3e35106e10ddd87a6513739590721deb9e4d20c88b4acd1b0",
+      "copyOf": "assets/namba-map/glico-three/chintai-night.jpg",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sourceSha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5",
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-roofDisplay.jpg",
+      "sha256": "fbca6f0eec609c7ddcc31c38799a0773605f11ff4a41119fd4bda97c243bf526",
+      "sourcePath": "assets/references/osaka-photo-survey/night-arcades/images/05-glico-official.jpg",
+      "sourceSha256": "25cb2ca0623735cc961c1650546fbb234bc046b3a3f603abe1ef7a0db849a317",
+      "sourceQuad": [
+        272,
+        71,
+        341,
+        170
+      ],
+      "sourceSize": [
+        800,
+        533
+      ],
+      "sourceUrl": "https://www.glico.com/jp/health/contents/glicosign/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null,
+      "copyOf": "assets/namba-map/glico-three/roofDisplay.jpg"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-roofGlass.jpg",
+      "sha256": "bd5ab8472849a4a3a607bfae93eb6efd5b77aab982082d17e61d7fbca89ad393",
+      "sourcePath": "assets/references/osaka-photo-survey/night-arcades/images/05-glico-official.jpg",
+      "sourceSha256": "25cb2ca0623735cc961c1650546fbb234bc046b3a3f603abe1ef7a0db849a317",
+      "sourceQuad": [
+        345,
+        74,
+        458,
+        170
+      ],
+      "sourceSize": [
+        800,
+        533
+      ],
+      "sourceUrl": "https://www.glico.com/jp/health/contents/glicosign/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null,
+      "copyOf": "assets/namba-map/glico-three/roofGlass.jpg"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-eastLower.jpg",
+      "sha256": "f444c33bf88bdf1c43cc1b99c0ab1c8fd2172c0e345d6b4215880eb9b6185acf",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceQuad": [
+        1180,
+        4780,
+        2640,
+        5334
+      ],
+      "sourceSize": [
+        8000,
+        5334
+      ],
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null,
+      "copyOf": "assets/namba-map/glico-three/eastLower.jpg"
+    },
+    {
+      "path": "assets/namba-map/authorized-appearance/glico-three-westLower.jpg",
+      "sha256": "467912c63a088d25f95576930caf2a27f61313be1a793b352bd9b4182d32576f",
+      "sourcePath": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sourceSha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf",
+      "sourceQuad": [
+        5400,
+        4584,
+        7360,
+        5304
+      ],
+      "sourceSize": [
+        8000,
+        5334
+      ],
+      "sourceUrl": "https://www.glico.com/jp/newscenter/pressrelease/47938/",
+      "permissionBasis": "user-reported",
+      "permissionStatement": "실사에 가까운걸 사용해줘 허락은 받음",
+      "independentRightsVerified": false,
+      "captureDate": null,
+      "copyOf": "assets/namba-map/glico-three/westLower.jpg"
+    },
+    {
+      "copyOf": "assets/namba-map/donki-skin/donki-ebisu-relief.png",
+      "path": "assets/namba-map/authorized-appearance/donki-ebisu-relief.png",
+      "sha256": "6706541a98f604ea4891eeed7ec0a0cb826e169245c27a6c9ea9410e39495473",
+      "sourcePath": "assets/references/donki-hifi-research/originals/commons-141727847.jpg",
+      "sourceSha256": "4c1cdbdc2a63ea81b03eb2869d4b930a13fe68dc29da1f2cecd6d17c686bc8b9",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ebisu_Tower_%282023%2C_Osaka%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSize": [
+        2835,
+        3881
+      ],
+      "sourceRegion": {
+        "crop": [
+          580,
+          1440,
+          2390,
+          2720
+        ],
+        "silhouette": [
+          [
+            646.0,
+            1974.0
+          ],
+          [
+            688.0,
+            1956.0
+          ],
+          [
+            720.0,
+            1940.0
+          ],
+          [
+            740.0,
+            1882.0
+          ],
+          [
+            768.0,
+            1874.0
+          ],
+          [
+            790.0,
+            1890.0
+          ],
+          [
+            790.0,
+            1942.0
+          ],
+          [
+            806.0,
+            1976.0
+          ],
+          [
+            846.0,
+            1906.0
+          ],
+          [
+            882.0,
+            1876.0
+          ],
+          [
+            860.0,
+            1838.0
+          ],
+          [
+            848.0,
+            1800.0
+          ],
+          [
+            854.0,
+            1756.0
+          ],
+          [
+            892.0,
+            1722.0
+          ],
+          [
+            948.0,
+            1686.0
+          ],
+          [
+            1002.0,
+            1670.0
+          ],
+          [
+            1056.0,
+            1640.0
+          ],
+          [
+            1132.0,
+            1626.0
+          ],
+          [
+            1194.0,
+            1634.0
+          ],
+          [
+            1224.0,
+            1624.0
+          ],
+          [
+            1282.0,
+            1608.0
+          ],
+          [
+            1320.0,
+            1554.0
+          ],
+          [
+            1344.0,
+            1518.0
+          ],
+          [
+            1390.0,
+            1494.0
+          ],
+          [
+            1506.0,
+            1496.0
+          ],
+          [
+            1548.0,
+            1526.0
+          ],
+          [
+            1592.0,
+            1580.0
+          ],
+          [
+            1630.0,
+            1604.0
+          ],
+          [
+            1688.0,
+            1624.0
+          ],
+          [
+            1732.0,
+            1642.0
+          ],
+          [
+            1762.0,
+            1676.0
+          ],
+          [
+            1786.0,
+            1718.0
+          ],
+          [
+            1820.0,
+            1726.0
+          ],
+          [
+            1824.0,
+            1688.0
+          ],
+          [
+            1800.0,
+            1660.0
+          ],
+          [
+            1794.0,
+            1624.0
+          ],
+          [
+            1778.0,
+            1608.0
+          ],
+          [
+            1788.0,
+            1580.0
+          ],
+          [
+            1808.0,
+            1584.0
+          ],
+          [
+            1822.0,
+            1612.0
+          ],
+          [
+            1850.0,
+            1604.0
+          ],
+          [
+            1880.0,
+            1622.0
+          ],
+          [
+            1920.0,
+            1600.0
+          ],
+          [
+            1936.0,
+            1618.0
+          ],
+          [
+            1908.0,
+            1648.0
+          ],
+          [
+            1938.0,
+            1646.0
+          ],
+          [
+            1960.0,
+            1672.0
+          ],
+          [
+            1968.0,
+            1706.0
+          ],
+          [
+            2000.0,
+            1724.0
+          ],
+          [
+            2004.0,
+            1772.0
+          ],
+          [
+            2028.0,
+            1800.0
+          ],
+          [
+            2036.0,
+            1838.0
+          ],
+          [
+            2082.0,
+            1854.0
+          ],
+          [
+            2092.0,
+            1888.0
+          ],
+          [
+            2072.0,
+            1920.0
+          ],
+          [
+            2102.0,
+            1954.0
+          ],
+          [
+            2116.0,
+            2016.0
+          ],
+          [
+            2136.0,
+            2086.0
+          ],
+          [
+            2148.0,
+            2184.0
+          ],
+          [
+            2176.0,
+            2270.0
+          ],
+          [
+            2202.0,
+            2320.0
+          ],
+          [
+            2222.0,
+            2366.0
+          ],
+          [
+            2252.0,
+            2434.0
+          ],
+          [
+            2260.0,
+            2524.0
+          ],
+          [
+            2250.0,
+            2556.0
+          ],
+          [
+            2206.0,
+            2588.0
+          ],
+          [
+            2146.0,
+            2604.0
+          ],
+          [
+            2090.0,
+            2614.0
+          ],
+          [
+            2006.0,
+            2638.0
+          ],
+          [
+            1914.0,
+            2654.0
+          ],
+          [
+            1818.0,
+            2670.0
+          ],
+          [
+            1708.0,
+            2664.0
+          ],
+          [
+            1652.0,
+            2654.0
+          ],
+          [
+            1564.0,
+            2666.0
+          ],
+          [
+            1516.0,
+            2650.0
+          ],
+          [
+            1472.0,
+            2652.0
+          ],
+          [
+            1398.0,
+            2668.0
+          ],
+          [
+            1324.0,
+            2674.0
+          ],
+          [
+            1250.0,
+            2670.0
+          ],
+          [
+            1192.0,
+            2652.0
+          ],
+          [
+            1156.0,
+            2622.0
+          ],
+          [
+            1136.0,
+            2586.0
+          ],
+          [
+            1076.0,
+            2570.0
+          ],
+          [
+            1016.0,
+            2566.0
+          ],
+          [
+            964.0,
+            2560.0
+          ],
+          [
+            908.0,
+            2538.0
+          ],
+          [
+            858.0,
+            2504.0
+          ],
+          [
+            820.0,
+            2448.0
+          ],
+          [
+            804.0,
+            2400.0
+          ],
+          [
+            784.0,
+            2344.0
+          ],
+          [
+            772.0,
+            2302.0
+          ],
+          [
+            754.0,
+            2334.0
+          ],
+          [
+            724.0,
+            2348.0
+          ],
+          [
+            696.0,
+            2330.0
+          ],
+          [
+            700.0,
+            2270.0
+          ],
+          [
+            710.0,
+            2216.0
+          ],
+          [
+            688.0,
+            2172.0
+          ],
+          [
+            654.0,
+            2144.0
+          ],
+          [
+            642.0,
+            2106.0
+          ]
+        ]
+      },
+      "permissionBasis": "open-license",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Dudva",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "captureDate": "2023-12-04",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "notice": "확인된 사진 구간의 크롭/원근 보정입니다. 사진 라이선스와 조각/상표 권리를 구분하며 깊이·설치치수·현재 상태는 미확인입니다."
+    },
+    {
+      "copyOf": "assets/namba-map/donki-skin/donki-banner.jpg",
+      "path": "assets/namba-map/authorized-appearance/donki-banner.jpg",
+      "sha256": "d1513d295fe393a8a1559ab2c2a386acf6f7668b43e5c7275fdbcb6dc262e9bc",
+      "sourcePath": "assets/references/donki-hifi-research/originals/commons-141727847.jpg",
+      "sourceSha256": "4c1cdbdc2a63ea81b03eb2869d4b930a13fe68dc29da1f2cecd6d17c686bc8b9",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ebisu_Tower_%282023%2C_Osaka%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceSize": [
+        2835,
+        3881
+      ],
+      "sourceRegion": {
+        "sourceQuad": [
+          [
+            448,
+            2884
+          ],
+          [
+            2400,
+            2884
+          ],
+          [
+            2468,
+            3188
+          ],
+          [
+            384,
+            3188
+          ]
+        ]
+      },
+      "permissionBasis": "open-license",
+      "license": "CC0-1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Dudva",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "captureDate": "2023-12-04",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "notice": "확인된 사진 구간의 크롭/원근 보정입니다. 사진 라이선스와 조각/상표 권리를 구분하며 깊이·설치치수·현재 상태는 미확인입니다."
+    },
+    {
+      "copyOf": "assets/namba-map/donki-skin/donki-main-sign.jpg",
+      "path": "assets/namba-map/authorized-appearance/donki-main-sign.jpg",
+      "sha256": "2947ba576956f5dd66fb2964d8e95c98d1a6a533fe4f2e0009535112875e6f5e",
+      "sourcePath": "assets/references/donki-hifi-research/originals/flickr-53854750325-original.jpg",
+      "sourceSha256": "2d909d7e2c6c44ea527fa73180491922b335dcdc2bb77621566ed218c3bd2365",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg",
+      "imageUrl": "https://live.staticflickr.com/65535/53854750325_593cda825e_o.jpg",
+      "sourceSize": [
+        5464,
+        8192
+      ],
+      "sourceRegion": {
+        "sourceQuad": [
+          [
+            1392,
+            4928
+          ],
+          [
+            4184,
+            4928
+          ],
+          [
+            4240,
+            5336
+          ],
+          [
+            1344,
+            5336
+          ]
+        ]
+      },
+      "permissionBasis": "open-license",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "David Lee from Redmond, WA, USA",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "captureDate": "2024-04-16 23:02",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "notice": "확인된 사진 구간의 크롭/원근 보정입니다. 사진 라이선스와 조각/상표 권리를 구분하며 깊이·설치치수·현재 상태는 미확인입니다."
+    },
+    {
+      "copyOf": "assets/namba-map/donki-skin/donki-front-louvers.jpg",
+      "path": "assets/namba-map/authorized-appearance/donki-front-louvers.jpg",
+      "sha256": "f7f4e316d7cab13f24e3485151784c0f5ee37ea7fdea7b19f49297856cabff0d",
+      "sourcePath": "assets/references/donki-hifi-research/originals/flickr-53854750325-original.jpg",
+      "sourceSha256": "2d909d7e2c6c44ea527fa73180491922b335dcdc2bb77621566ed218c3bd2365",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg",
+      "imageUrl": "https://live.staticflickr.com/65535/53854750325_593cda825e_o.jpg",
+      "sourceSize": [
+        5464,
+        8192
+      ],
+      "sourceRegion": {
+        "sourceQuad": [
+          [
+            1440,
+            4384
+          ],
+          [
+            4152,
+            4384
+          ],
+          [
+            4184,
+            4952
+          ],
+          [
+            1384,
+            4952
+          ]
+        ]
+      },
+      "permissionBasis": "open-license",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "David Lee from Redmond, WA, USA",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "captureDate": "2024-04-16 23:02",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "notice": "확인된 사진 구간의 크롭/원근 보정입니다. 사진 라이선스와 조각/상표 권리를 구분하며 깊이·설치치수·현재 상태는 미확인입니다."
+    },
+    {
+      "copyOf": "assets/namba-map/donki-skin/donki-entrance.jpg",
+      "path": "assets/namba-map/authorized-appearance/donki-entrance.jpg",
+      "sha256": "c6a30e45e6db44615d274435cf2a980bcd742d2c7cedfecbea39d4de7c625e51",
+      "sourcePath": "assets/references/donki-hifi-research/originals/flickr-53854750325-original.jpg",
+      "sourceSha256": "2d909d7e2c6c44ea527fa73180491922b335dcdc2bb77621566ed218c3bd2365",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_(53854750325).jpg",
+      "imageUrl": "https://live.staticflickr.com/65535/53854750325_593cda825e_o.jpg",
+      "sourceSize": [
+        5464,
+        8192
+      ],
+      "sourceRegion": {
+        "sourceQuad": [
+          [
+            1384,
+            5392
+          ],
+          [
+            4280,
+            5392
+          ],
+          [
+            4416,
+            5968
+          ],
+          [
+            1208,
+            5968
+          ]
+        ]
+      },
+      "permissionBasis": "open-license",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "David Lee from Redmond, WA, USA",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "captureDate": "2024-04-16 23:02",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "notice": "확인된 사진 구간의 크롭/원근 보정입니다. 사진 라이선스와 조각/상표 권리를 구분하며 깊이·설치치수·현재 상태는 미확인입니다."
+    },
+    {
+      "sha256": "5fdfb7bf06ac0f0bfd58e45158d6b6b9e407c3c5c0d487e11db46bc655723e24",
+      "sourcePath": "assets/references/donki-hifi-research/originals/commons-150292806-original.jpg",
+      "sourceSha256": "9800fcb3dfc2420785042a8bb7a64dc54b23b92458bc78821e9c7c10d3204855",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don_Quijote_D%C5%8Dtombori_shop.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenseEvidencePath": "assets/references/donki-hifi-research/metadata/commons-category-api.json",
+      "licenseEvidenceSha256": "d2cd53008ab93a51e6d7da16b05e1db9f36a37c479c35989b578cd237eec96b1",
+      "path": "assets/namba-map/authorized-appearance/donki-street-emblem.png",
+      "copyOf": "docs/diagnostics/donki/street-side/donki-street-emblem.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Don_Quijote_D%C5%8Dtombori_shop.jpg",
+      "sourceSize": [
+        1920,
+        2560
+      ],
+      "sourceRegion": {
+        "sourceQuad": [
+          [
+            202,
+            1110
+          ],
+          [
+            1473,
+            269
+          ],
+          [
+            1699,
+            1639
+          ],
+          [
+            107,
+            1819
+          ]
+        ],
+        "rectifiedCrop": [
+          555,
+          48,
+          1328,
+          949
+        ],
+        "outputSize": [
+          773,
+          901
+        ]
+      },
+      "permissionBasis": "open-license",
+      "creditPath": "DONKI-PHOTO-CREDITS.md",
+      "modificationNotice": "원본의 표장·기존 글자를 윤곽 분리·원근 보정·크롭했고 파생 사진도 CC BY-SA 4.0으로 공유해.",
+      "captureDate": "2024-07-09",
+      "current2026Verified": false,
+      "independentRightsVerified": false,
+      "placementEstimated": true,
+      "orientationVerified": false,
+      "notice": "사진 표장만의 파생본이야. 북측 배정/설치치수는 추정이며 상표·캐릭터 권리와 전체 측후면/옥상은 독립 확인하지 않았어."
+    }
+  ],
+  "preservedInputs": [
+    {
+      "path": "assets/namba-map/map-data.json",
+      "sha256": "57793c1a400522b6bf9f182ce1302418059b85c916bd1db97757b93a57c53e4c"
+    },
+    {
+      "path": "assets/namba-map/ground-floor-shops.json",
+      "sha256": "cf1df9981f0d7fa37ef311adce016084fc8c58c7856f6f0b81bc541c0bd9c38f"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/manifest.json",
+      "sha256": "7ae73c78d8b875fddd084871cd7cf998d07ea52e27b2ad3c9ac13671d5c05efd"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/manifest.json",
+      "sha256": "caa784e1d15d3832dc8aa04169af9d1f2420d2ac4a3581c8bd0fb9cb37b9a510"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/manifest.json",
+      "sha256": "55297f6843cd2cb44e6214dc4fed37c8e42463311502ebcd2b83cb1937ec898a"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/glico-day.jpg",
+      "sha256": "3fabe0ac5f58bebe5ab4148a39dc559c22705d2f01e661a34127953eb2a64a95"
+    },
+    {
+      "path": "assets/namba-map/night-reference-study/glico-2026-release-day.jpg",
+      "sha256": "2ba477462516191a26bce6bc4e15c0c6aba8587d868dd868bf11f215dacbfdcf"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/glico-night.jpg",
+      "sha256": "962572011848d9b87d06dc15ebee16ab084e050fd442fd252da50db1de325b46"
+    },
+    {
+      "path": "assets/namba-map/night-reference-study/glico-2026-release-night.jpg",
+      "sha256": "87babe99956e8cdf9e4a0566aaefc80278310fada978d36acce921badb57fcd5"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/zetteria-day.jpg",
+      "sha256": "43583ffa4d0e2e764a1e89c8ee2cd5b09d3fd0bee1325960bc79d699ee24a280"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/zetteria-night.jpg",
+      "sha256": "e1aa7b8d32c4596aec6902984b03e9e7ef0079c650cebdd2802b4c686f1f5752"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/chintai-day.jpg",
+      "sha256": "4f2c8e8e9ae1f86f510fab3ff82da82ff47bc7f7a72133c88bf1226dd15f142b"
+    },
+    {
+      "path": "assets/namba-map/ebisubashi-frontages/chintai-night.jpg",
+      "sha256": "9850cf3b074b29c3e35106e10ddd87a6513739590721deb9e4d20c88b4acd1b0"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/tsuruha-1150-0.jpg",
+      "sha256": "328a9dd7977db3723d445b2b1b339ef0d7819e25e1462a7b53c947b604bfc4c8"
+    },
+    {
+      "path": "assets/references/ground-floor-drugstores/tsuruha-1150-1.jpg",
+      "sha256": "9758e69cf35ee4554d93401bbd8a079d42525c52b83ee723276b52d5755b00d9"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/tsuruha-1150-0-mask.png",
+      "sha256": "8b9e69858b9ddc19b5262746e996360477e0973be4db6c2d37f957bbd88f95ed"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/tsuruha-5020-1.jpg",
+      "sha256": "da9a6c8a6df5d9ef210a4b8f0f27deccff72c796b7433fbfdbb6ca25dc56e312"
+    },
+    {
+      "path": "assets/references/ground-floor-drugstores/tsuruha-5020-1.jpg",
+      "sha256": "2af1f85eb0c5cbdec45e26eacddc59e1d208a2dc37173ce383734fdb758fe934"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/tsuruha-5020-1-mask.png",
+      "sha256": "06d8e64a8fe878505d06bcaecbfd6b1cd8ba422b46487d45d95b3b5958598e00"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/akakabe-118-5.jpg",
+      "sha256": "6efe39da6a81d5f2ebb71a1d7cb54c2b70062c8168bd9cdff367951b05f8d0ea"
+    },
+    {
+      "path": "assets/references/ground-floor-drugstores/akakabe-118-1.webp",
+      "sha256": "3165bf4afaf4f8d6486e0913f3d7ef4bcfd8540c042d03633eeb7e672024d575"
+    },
+    {
+      "path": "assets/namba-map/photo-facades/akakabe-118-5-mask.png",
+      "sha256": "dc72d847e882eef6939566488b44c88c0bd00ccb89121c2b62916a62f4888e14"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/ichiran-annex-upper.jpg",
+      "sha256": "f3d44db3d968ffa16e710be4c837bcd072f21caf5a8c2898949bb2aa3f43c4e8"
+    },
+    {
+      "path": "assets/references/osaka-photo-survey/extra-storefronts/images/2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5.jpg",
+      "sha256": "2b63521e696846729a9f24240f66f509e43d7bcb80d8cd29c1049397839df5b5"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/ichiran-annex-entry.jpg",
+      "sha256": "1413bae567c62559da6ea0eeecabc6418857167cfe1d5ab0d48bd62801ce00ee"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/takomasa-fascia.jpg",
+      "sha256": "61e0569ecf5e6eb9a0bf81b91811624f10e98ad038fe0173f9f7d40aadee58f0"
+    },
+    {
+      "path": "assets/references/osaka-photo-survey/extra-storefronts/images/74d477a40c9f4dfdc71ab84027a6a3720eb90396855b02907801893813c3aa27.jpg",
+      "sha256": "74d477a40c9f4dfdc71ab84027a6a3720eb90396855b02907801893813c3aa27"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/mizuno-upper-disk.jpg",
+      "sha256": "cadf25303c64116d47aded80b1903cfe70819f7e16b53f3d6c25837d397be3b3"
+    },
+    {
+      "path": "assets/references/osaka-photo-survey/extra-storefronts/images/bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8.jpg",
+      "sha256": "bd627c9169348493f4218743ea3e26a3850cc8472ac94973d7f958144e8f2ee8"
+    },
+    {
+      "path": "assets/namba-map/expanded-signage/mizuno-transom.jpg",
+      "sha256": "7ae397b5e3177faaa62b68ffc4d5ed9cc5f337490c778124c434030167d50caa"
+    }
+  ]
+}

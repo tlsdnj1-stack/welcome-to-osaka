@@ -1,0 +1,828 @@
+{
+  "version": 1,
+  "region": "misenjima",
+  "id": "resona-utajimabashi-western-entrance",
+  "name": "りそな銀行 歌島橋支店",
+  "address": "大阪府大阪市西淀川区御幣島2-1-2",
+  "coTenant": "関西みらい銀行 出来島支店",
+  "officialUrl": "https://www.resonabank.co.jp/kojin/tenpo_atm/store/index.html?sid=id_00429",
+  "addressPoint": {
+    "lat": 34.711065,
+    "lon": 135.455305,
+    "source": "official branch JSON-LD geo, not map viewport center"
+  },
+  "gmlId": "bldg_6e418614-5cbf-4fb6-85f2-92cb5140da99",
+  "sourceId": "bldg_6e418614-5cbf-4fb6-85f2-92cb5140da99:lod1Solid:polygon:1",
+  "sourceRings": [
+    [
+      [
+        -4221.3988,
+        -4.7526,
+        -4648.0389
+      ],
+      [
+        -4198.4586,
+        -4.7526,
+        -4655.164
+      ],
+      [
+        -4198.4586,
+        5.4871,
+        -4655.164
+      ],
+      [
+        -4221.3988,
+        5.4871,
+        -4648.0389
+      ],
+      [
+        -4221.3988,
+        -4.7526,
+        -4648.0389
+      ]
+    ]
+  ],
+  "sourceFootprints": [
+    [
+      [
+        [
+          -4221.3988,
+          -4648.0389
+        ],
+        [
+          -4198.4586,
+          -4655.164
+        ],
+        [
+          -4197.9589,
+          -4655.1668
+        ],
+        [
+          -4196.9594,
+          -4655.1722
+        ],
+        [
+          -4196.2125,
+          -4655.6763
+        ],
+        [
+          -4195.9653,
+          -4656.1777
+        ],
+        [
+          -4186.9849,
+          -4658.9767
+        ],
+        [
+          -4191.5496,
+          -4673.2037
+        ],
+        [
+          -4194.5426,
+          -4672.1874
+        ],
+        [
+          -4196.0594,
+          -4675.4296
+        ],
+        [
+          -4222.2498,
+          -4666.7867
+        ],
+        [
+          -4221.2301,
+          -4663.0417
+        ],
+        [
+          -4225.4684,
+          -4661.2685
+        ],
+        [
+          -4221.3988,
+          -4648.0389
+        ]
+      ]
+    ]
+  ],
+  "origin": {
+    "lat": 34.669067,
+    "lon": 135.5013
+  },
+  "baseY": -4.7526,
+  "height": 10.2397,
+  "sourceFile": {
+    "path": "assets/namba-map/districts/sources/plateau-2025/udx/bldg/52350356_bldg_6697_op.gml",
+    "bytes": 43159686,
+    "sha256": "4efebb443b812dab95fd6031d01cafeef7db3403f0580f51ffef96b74d773e97"
+  },
+  "sourcePhoto": {
+    "path": "assets/references/mitejima-resona-survey/original.jpg",
+    "bytes": 908186,
+    "sha256": "8cdb9ddd78740d5ea7545c0cb521c413eefad5627eb60c8c45adca1837d83b31"
+  },
+  "sourcePhotoSha1": "63c0c88e02cef0d5d261a5f48c8a7f54ad7a91c3",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Resona_Bank_Utajimabashi_Branch_%26_Kansai_Mirai_Bank_Dekijima_Branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Suikotei",
+  "captureDate": "30 December 2024 15:22:20",
+  "uploadDate": "2025-02-26 12:51:53",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "photos": [
+    {
+      "key": "upper-window-0",
+      "path": "assets/namba-map/mitejima-resona/upper-window-0-2024-v1.jpg",
+      "size": [
+        448,
+        92
+      ],
+      "sourceQuadPixels": [
+        [
+          418,
+          941
+        ],
+        [
+          639,
+          947
+        ],
+        [
+          638,
+          993
+        ],
+        [
+          413,
+          985
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.17764555886102848,
+          0.5325410299943407
+        ],
+        [
+          0.27156821079473015,
+          0.5359366157328805
+        ],
+        [
+          0.2711432214194645,
+          0.5619694397283531
+        ],
+        [
+          0.17552061198470037,
+          0.5574419920769667
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/upper-window-0-2024-v1.jpg",
+        "bytes": 7040,
+        "sha256": "df1b5886012ed2167690ecf65f3cae28e2144ca4e97babedc114256b1de2d847"
+      }
+    },
+    {
+      "key": "upper-window-1",
+      "path": "assets/namba-map/mitejima-resona/upper-window-1-2024-v1.jpg",
+      "size": [
+        416,
+        98
+      ],
+      "sourceQuadPixels": [
+        [
+          700,
+          950
+        ],
+        [
+          901,
+          957
+        ],
+        [
+          898,
+          1005
+        ],
+        [
+          696,
+          998
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.2974925626859328,
+          0.5376344086021505
+        ],
+        [
+          0.38291542711432214,
+          0.5415959252971138
+        ],
+        [
+          0.3816404589885253,
+          0.568760611205433
+        ],
+        [
+          0.2957926051848704,
+          0.5647990945104697
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/upper-window-1-2024-v1.jpg",
+        "bytes": 7660,
+        "sha256": "f1155590017ff957f165d49297f3bf8ee15c445d4871e7ee4cc588eb0cf0decf"
+      }
+    },
+    {
+      "key": "entrance-recess",
+      "path": "assets/namba-map/mitejima-resona/entrance-recess-2024-v1.jpg",
+      "size": [
+        352,
+        108
+      ],
+      "sourceQuadPixels": [
+        [
+          409,
+          1157
+        ],
+        [
+          581,
+          1159
+        ],
+        [
+          579,
+          1212
+        ],
+        [
+          404,
+          1211
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.1738206544836379,
+          0.654782116581777
+        ],
+        [
+          0.24691882702932427,
+          0.6559139784946236
+        ],
+        [
+          0.24606884827879302,
+          0.6859083191850595
+        ],
+        [
+          0.17169570760730982,
+          0.6853423882286361
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/entrance-recess-2024-v1.jpg",
+        "bytes": 4245,
+        "sha256": "f710c7176771ffe296f098c9cd11cab478528888419f14f7957aa99243f3a717"
+      }
+    },
+    {
+      "key": "entrance-lintel",
+      "path": "assets/namba-map/mitejima-resona/entrance-lintel-2024-v1.jpg",
+      "size": [
+        272,
+        38
+      ],
+      "sourceQuadPixels": [
+        [
+          464,
+          1253
+        ],
+        [
+          596,
+          1255
+        ],
+        [
+          595,
+          1273
+        ],
+        [
+          463,
+          1271
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.1971950701232469,
+          0.7091114883984154
+        ],
+        [
+          0.2532936676583085,
+          0.7102433503112621
+        ],
+        [
+          0.25286867828304294,
+          0.7204301075268817
+        ],
+        [
+          0.1967700807479813,
+          0.7192982456140351
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/entrance-lintel-2024-v1.jpg",
+        "bytes": 1705,
+        "sha256": "5bb195b1f9d1ab913ee800e7cd6032d68035e6b9512bb24cfd2b87a3e8301f07"
+      }
+    },
+    {
+      "key": "entrance-upper-glass",
+      "path": "assets/namba-map/mitejima-resona/entrance-upper-glass-2024-v1.jpg",
+      "size": [
+        224,
+        44
+      ],
+      "sourceQuadPixels": [
+        [
+          480,
+          1286
+        ],
+        [
+          591,
+          1288
+        ],
+        [
+          589,
+          1309
+        ],
+        [
+          479,
+          1307
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.20399490012749683,
+          0.7277872099603848
+        ],
+        [
+          0.25116872078198044,
+          0.7289190718732315
+        ],
+        [
+          0.2503187420314492,
+          0.7408036219581211
+        ],
+        [
+          0.2035699107522312,
+          0.7396717600452745
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/entrance-upper-glass-2024-v1.jpg",
+        "bytes": 1678,
+        "sha256": "8003f83e699dc58be27c5003b4b239a4389da8b6aa872f6583085a2c19f24f4b"
+      }
+    },
+    {
+      "key": "western-spandrel",
+      "path": "assets/namba-map/mitejima-resona/western-spandrel-2024-v1.jpg",
+      "size": [
+        480,
+        180
+      ],
+      "sourceQuadPixels": [
+        [
+          407,
+          1031
+        ],
+        [
+          640,
+          1038
+        ],
+        [
+          637,
+          1124
+        ],
+        [
+          402,
+          1120
+        ]
+      ],
+      "sourceQuadNormalized": [
+        [
+          0.17297067573310668,
+          0.5834748160724391
+        ],
+        [
+          0.27199320016999573,
+          0.5874363327674024
+        ],
+        [
+          0.27071823204419887,
+          0.6361063950198076
+        ],
+        [
+          0.17084572885677857,
+          0.6338426711941143
+        ]
+      ],
+      "sourceQuadOrder": "TL/TR/BR/BL",
+      "cornersEstimated": true,
+      "digest": {
+        "path": "assets/namba-map/mitejima-resona/western-spandrel-2024-v1.jpg",
+        "bytes": 9755,
+        "sha256": "d0756e51907cad88372e737e4141aaabfd2a4f37560d1cc2009464822aa7efbb"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "upper-window-0",
+      "role": "window-photo",
+      "from": 0.02,
+      "to": 0.175,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.04,
+      "front": 0.04,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/upper-window-0-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "window-0-left",
+      "role": "window-frame",
+      "from": 0.02,
+      "to": 0.022,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-right",
+      "role": "window-frame",
+      "from": 0.173,
+      "to": 0.175,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-head",
+      "role": "window-frame",
+      "from": 0.02,
+      "to": 0.175,
+      "bottom": 5.975,
+      "top": 6.01,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-sill",
+      "role": "window-frame",
+      "from": 0.02,
+      "to": 0.175,
+      "bottom": 5.25,
+      "top": 5.295,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-mullion-1",
+      "role": "window-mullion",
+      "from": 0.05805,
+      "to": 0.059449999999999996,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-mullion-2",
+      "role": "window-mullion",
+      "from": 0.0968,
+      "to": 0.09820000000000001,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-0-mullion-3",
+      "role": "window-mullion",
+      "from": 0.13554999999999998,
+      "to": 0.13695,
+      "bottom": 5.25,
+      "top": 6.01,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "upper-window-1",
+      "role": "window-photo",
+      "from": 0.208,
+      "to": 0.35,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.04,
+      "front": 0.04,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/upper-window-1-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "window-1-left",
+      "role": "window-frame",
+      "from": 0.208,
+      "to": 0.21,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-right",
+      "role": "window-frame",
+      "from": 0.348,
+      "to": 0.35,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-head",
+      "role": "window-frame",
+      "from": 0.208,
+      "to": 0.35,
+      "bottom": 6.0249999999999995,
+      "top": 6.06,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-sill",
+      "role": "window-frame",
+      "from": 0.208,
+      "to": 0.35,
+      "bottom": 5.25,
+      "top": 5.295,
+      "back": 0.025,
+      "front": 0.14,
+      "color": "#565750",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-mullion-1",
+      "role": "window-mullion",
+      "from": 0.2428,
+      "to": 0.2442,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-mullion-2",
+      "role": "window-mullion",
+      "from": 0.2783,
+      "to": 0.27969999999999995,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "window-1-mullion-3",
+      "role": "window-mullion",
+      "from": 0.3138,
+      "to": 0.3152,
+      "bottom": 5.25,
+      "top": 6.06,
+      "back": 0.04,
+      "front": 0.085,
+      "color": "#4d504a",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "upper-round-pier",
+      "role": "rounded-pier",
+      "from": 0.177,
+      "to": 0.203,
+      "bottom": 5.22,
+      "top": 6.17,
+      "back": 0.025,
+      "front": 0.38,
+      "color": "#cbc9bd",
+      "profile": "round",
+      "inferredDimensions": true
+    },
+    {
+      "id": "western-spandrel",
+      "role": "spandrel-photo",
+      "from": 0.014,
+      "to": 0.174,
+      "bottom": 3.7,
+      "top": 5.12,
+      "back": 0.16,
+      "front": 0.16,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/western-spandrel-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-recess-photo",
+      "role": "entrance-recess-photo",
+      "from": 0.02,
+      "to": 0.137,
+      "bottom": 2.74,
+      "top": 3.59,
+      "back": 0.035,
+      "front": 0.035,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/entrance-recess-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-lintel-solid",
+      "role": "entrance-lintel",
+      "from": 0.058,
+      "to": 0.15,
+      "bottom": 2.05,
+      "top": 2.35,
+      "back": 0.025,
+      "front": 0.18,
+      "color": "#29302d",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "entrance-lintel-photo",
+      "role": "entrance-lintel-photo",
+      "from": 0.058,
+      "to": 0.15,
+      "bottom": 2.05,
+      "top": 2.35,
+      "back": 0.182,
+      "front": 0.182,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/entrance-lintel-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "entrance-upper-glass",
+      "role": "partial-door-photo",
+      "from": 0.069,
+      "to": 0.147,
+      "bottom": 1.64,
+      "top": 2.01,
+      "back": 0.035,
+      "front": 0.035,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true,
+      "texture": "assets/namba-map/mitejima-resona/entrance-upper-glass-2024-v1.jpg",
+      "uvRect": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "portal-left-pier",
+      "role": "portal-pier",
+      "from": 0,
+      "to": 0.014,
+      "bottom": 0,
+      "top": 3.7,
+      "back": 0.025,
+      "front": 0.29,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "portal-right-pier",
+      "role": "portal-pier",
+      "from": 0.18,
+      "to": 0.204,
+      "bottom": 0,
+      "top": 3.7,
+      "back": 0.025,
+      "front": 0.29,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true
+    },
+    {
+      "id": "portal-head",
+      "role": "portal-head",
+      "from": 0,
+      "to": 0.204,
+      "bottom": 3.59,
+      "top": 3.7,
+      "back": 0.025,
+      "front": 0.29,
+      "color": "#cbc9bd",
+      "profile": "box",
+      "inferredDimensions": true
+    }
+  ],
+  "originalWallVerified": true,
+  "originalPhotoVerified": true,
+  "entrancePhotoPartial": true,
+  "fullEntranceVerified": false,
+  "fullEnvelopeVerified": false,
+  "currentAppearanceVerified": false,
+  "runtimeScreenReviewed": false,
+  "placementEstimated": true,
+  "photoCoverage": "western entrance upper recess/lintel/exposed top glazing, two western upper windows, intervening western spandrel only",
+  "unverified": [
+    "lower door and threshold hidden by vehicles",
+    "door operability and measured portal dimensions",
+    "bank sign partly occluded by traffic equipment; omitted, not reconstructed",
+    "eastern upper bays/palm-obscured facade and co-tenant entrance",
+    "north/east/west faces and roof/tower",
+    "all relief depths and photo-to-wall fractions are estimated, not surveyed",
+    "appearance after 2024-12-30, including 2026",
+    "gameplay camera/collision/day-night"
+  ],
+  "changes": "Perspective correction into six individual partial surfaces; no inpainting, no synthetic lettering, no vehicle/palm/people pasted; estimated raised portal/frame relief, not photogrammetry."
+}

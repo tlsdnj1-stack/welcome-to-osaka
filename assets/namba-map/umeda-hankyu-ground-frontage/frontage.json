@@ -1,0 +1,892 @@
+{
+  "schema": "umeda-hankyu-ground-frontage-v1",
+  "buildingId": "bldg_8e4695fb-0c30-41d2-bd5e-37f2b10c467e",
+  "coordinateSpace": "district-source-XYZ",
+  "axes": "+X east / -Z north / +Y up",
+  "sourceBottomY": -4.0629,
+  "source": {
+    "buildingId": "bldg_8e4695fb-0c30-41d2-bd5e-37f2b10c467e",
+    "sourceFile": "districts/sources/plateau-2025/udx/bldg/52350349_bldg_6697_op.gml",
+    "sourceGMLSHA256": "1d4238ea5923cf0cc34dde79cfe4d64ec8d96e3d2593bec2fab28a5fb34f7175",
+    "sourceName": "大阪梅田駅",
+    "surfaceCount": 571,
+    "lod": 2,
+    "verticalOriginMeters": 3.5629,
+    "allOrderedRingsMatch": true,
+    "maxCoordinateErrorMeters": 6.98237961160526e-05,
+    "allSurfaceRingsSHA256": "2a6768cf06dfc9490acd56921056faca47d2f589fc28de60acbd33ab94c9ffe8"
+  },
+  "registration": {
+    "buildingName": "大阪梅田駅",
+    "osmBuilding": {
+      "id": "139168082",
+      "version": "37",
+      "tags": {
+        "building": "train_station",
+        "building:levels": "3",
+        "name": "大阪梅田",
+        "name:en": "Osaka Umeda",
+        "name:es": "Osaka Umeda",
+        "name:ja": "大阪梅田",
+        "name:ja-Latn": "Osaka Umeda",
+        "name:ko": "오사카 우메다",
+        "name:zh": "大阪梅田",
+        "operator": "阪急電鉄",
+        "operator:en": "Hankyu Railway",
+        "public_transport": "station",
+        "wheelchair": "yes"
+      }
+    },
+    "groundEntrance": {
+      "id": "6333103882",
+      "version": "2",
+      "editedAt": "2024-10-02T03:17:53Z",
+      "lat": 34.7045728,
+      "lon": 135.4991269,
+      "tags": {
+        "entrance": "main"
+      },
+      "projectedXZ": [
+        -198.95876779834376,
+        -3939.0134520003116
+      ],
+      "sourceSurfaceId": "poly-11474315-d579-48f3-b905-704eeb32b7af",
+      "snappedXZ": [
+        -198.11585098218166,
+        -3939.1230034963373
+      ],
+      "distanceToSourceWallMeters": 0.8500060524786406
+    },
+    "signWall": {
+      "sourceId": "poly-02fa4180-1494-448b-8030-9e7f104c5a00",
+      "kind": "WallSurface",
+      "rings": [
+        [
+          [
+            -193.9014,
+            -4.0629,
+            -3903.8103
+          ],
+          [
+            -197.0339,
+            -4.0629,
+            -3930.7982
+          ],
+          [
+            -197.0339,
+            12.2671,
+            -3930.7982
+          ],
+          [
+            -194.8026,
+            12.2671,
+            -3911.5878
+          ],
+          [
+            -193.9014,
+            12.2671,
+            -3903.8103
+          ],
+          [
+            -193.9014,
+            -4.0629,
+            -3903.8103
+          ]
+        ]
+      ],
+      "originalRingsEPSG6697": [
+        [
+          [
+            34.704255482956334,
+            135.4991821381731,
+            -0.5
+          ],
+          [
+            34.70449874876185,
+            135.499147923692,
+            -0.5
+          ],
+          [
+            34.70449874876185,
+            135.499147923692,
+            15.83
+          ],
+          [
+            34.70432558862949,
+            135.49917229506826,
+            15.83
+          ],
+          [
+            34.704255482956334,
+            135.4991821381731,
+            15.83
+          ],
+          [
+            34.704255482956334,
+            135.4991821381731,
+            -0.5
+          ]
+        ]
+      ]
+    },
+    "entranceWall": {
+      "sourceId": "poly-11474315-d579-48f3-b905-704eeb32b7af",
+      "kind": "WallSurface",
+      "rings": [
+        [
+          [
+            -197.0339,
+            -4.0629,
+            -3930.7982
+          ],
+          [
+            -200.1515,
+            -4.0629,
+            -3954.7858
+          ],
+          [
+            -199.5145,
+            12.2671,
+            -3949.8823
+          ],
+          [
+            -197.4922,
+            12.2671,
+            -3934.3124
+          ],
+          [
+            -197.1399,
+            12.2671,
+            -3931.6098
+          ],
+          [
+            -197.0339,
+            12.2671,
+            -3930.7982
+          ],
+          [
+            -197.0339,
+            -4.0629,
+            -3930.7982
+          ]
+        ]
+      ]
+    },
+    "camera": {
+      "lat": 34.704281,
+      "lon": 135.499297,
+      "projectedXZ": [
+        -183.38521554280797,
+        -3906.641160000378
+      ],
+      "role": "camera-only-not-entrance"
+    },
+    "evidence": [
+      "OSM 139168082: Hankyu station footprint; node 6333103882 belongs to its east exterior",
+      "south-east corner -> east wall -> adjacent north entrance, same order as 2025 exterior photo",
+      "official station map independently distinguishes ground exterior from 2F/3F gates",
+      "photo-visible station/Sanbangai/17bangai signs identify this east terminal facade"
+    ],
+    "registrationGrade": "geographic-exterior-face; sign extents estimated, not surveyed",
+    "exactOpeningVerified": false,
+    "currentAppearanceVerified": false
+  },
+  "photo": {
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "f8f09c13af04e794ac8506cc1efd5ea29401c413586e199298e6bab4025112ee",
+    "sha1": "261cb77767f5417c6869031569612b8aab26f2d8",
+    "capturedAt": "2025-06-15 17:35:34",
+    "uploadedAt": "2025-06-16T13:37:06Z",
+    "author": "NatsuTV",
+    "license": "CC0-1.0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "rightsEvidence": {
+    "imageinfoSHA256": "796ec19e104ac8beffc986dad0e9785551e46da446f2cced9562eede1f05c3e8",
+    "commonsPageSHA256": "66b8a3158037b880bfc3821dfdeab51213d595ddbf6708d9379aa06a4c3fffae",
+    "observationSHA256": "8f86e6c149308091e193bf18345fc912303577b57aa3d7119824347aa09a05cd"
+  },
+  "observation": {
+    "schema": "hankyu-ground-observation-v1",
+    "original": "assets/references/umeda-hankyu-exterior/167808373-original.jpg",
+    "photoSHA256": "f8f09c13af04e794ac8506cc1efd5ea29401c413586e199298e6bab4025112ee",
+    "sourceSurfaceId": "poly-02fa4180-1494-448b-8030-9e7f104c5a00",
+    "chart": {
+      "parentPanel": "sanbangai",
+      "localBoundsUY": [
+        6.3,
+        -3.85,
+        21.3,
+        3.85
+      ],
+      "size": [
+        1050,
+        539
+      ]
+    },
+    "safeSourcePolygons": [
+      {
+        "name": "observed-brick-soffit-upper-window-row",
+        "points": [
+          [
+            1812,
+            1134
+          ],
+          [
+            2400,
+            1189
+          ],
+          [
+            2400,
+            1290
+          ],
+          [
+            1812,
+            1285
+          ]
+        ]
+      },
+      {
+        "name": "observed-colored-fascia-and-burgundy-awning",
+        "points": [
+          [
+            1812,
+            1300
+          ],
+          [
+            2400,
+            1310
+          ],
+          [
+            2400,
+            1395
+          ],
+          [
+            1812,
+            1390
+          ]
+        ]
+      },
+      {
+        "name": "storefront-top-lintel-only-not-interior",
+        "points": [
+          [
+            1905,
+            1405
+          ],
+          [
+            2375,
+            1408
+          ],
+          [
+            2375,
+            1435
+          ],
+          [
+            1905,
+            1431
+          ]
+        ]
+      },
+      {
+        "name": "south-visible-door-jamb",
+        "points": [
+          [
+            1892,
+            1400
+          ],
+          [
+            1904,
+            1400
+          ],
+          [
+            1904,
+            1465
+          ],
+          [
+            1892,
+            1465
+          ]
+        ]
+      }
+    ],
+    "excludedSourcePolygons": [
+      {
+        "name": "projecting-left-sign-different-plane-not-assigned",
+        "points": [
+          [
+            1760,
+            1080
+          ],
+          [
+            1828,
+            1080
+          ],
+          [
+            1828,
+            1580
+          ],
+          [
+            1760,
+            1580
+          ]
+        ]
+      },
+      {
+        "name": "lamp-post-and-clearance",
+        "points": [
+          [
+            2057,
+            1080
+          ],
+          [
+            2104,
+            1080
+          ],
+          [
+            2128,
+            1500
+          ],
+          [
+            2080,
+            1500
+          ]
+        ]
+      },
+      {
+        "name": "speed-limit-sign-and-clearance",
+        "points": [
+          [
+            2034,
+            1274
+          ],
+          [
+            2112,
+            1274
+          ],
+          [
+            2112,
+            1361
+          ],
+          [
+            2034,
+            1361
+          ]
+        ]
+      },
+      {
+        "name": "no-cars-people-lower-glazing-or-invented-interior",
+        "points": [
+          [
+            1760,
+            1466
+          ],
+          [
+            2500,
+            1438
+          ],
+          [
+            2500,
+            1700
+          ],
+          [
+            1760,
+            1700
+          ]
+        ]
+      }
+    ],
+    "hardwareSourceRects": [
+      {
+        "name": "window-mullion-1-observed-segment",
+        "bounds": [
+          2167,
+          1230,
+          2169,
+          1250
+        ],
+        "depth": 0.07,
+        "color": "#141915"
+      },
+      {
+        "name": "window-mullion-2-observed-segment",
+        "bounds": [
+          2206,
+          1230,
+          2208,
+          1250
+        ],
+        "depth": 0.07,
+        "color": "#141915"
+      },
+      {
+        "name": "window-mullion-3-observed-segment",
+        "bounds": [
+          2241,
+          1230,
+          2243,
+          1250
+        ],
+        "depth": 0.07,
+        "color": "#141915"
+      },
+      {
+        "name": "window-mullion-4-observed-segment",
+        "bounds": [
+          2276,
+          1230,
+          2278,
+          1250
+        ],
+        "depth": 0.07,
+        "color": "#141915"
+      },
+      {
+        "name": "window-mullion-5-observed-segment",
+        "bounds": [
+          2308,
+          1230,
+          2310,
+          1250
+        ],
+        "depth": 0.07,
+        "color": "#141915"
+      },
+      {
+        "name": "awning-edge-south-visible",
+        "bounds": [
+          1960,
+          1374,
+          2020,
+          1381
+        ],
+        "depth": 0.2,
+        "color": "#77363c"
+      },
+      {
+        "name": "awning-edge-north-visible",
+        "bounds": [
+          2140,
+          1378,
+          2330,
+          1385
+        ],
+        "depth": 0.2,
+        "color": "#77363c"
+      },
+      {
+        "name": "south-door-jamb-visible",
+        "bounds": [
+          1897,
+          1408,
+          1899,
+          1450
+        ],
+        "depth": 0.09,
+        "color": "#b9b8aa"
+      },
+      {
+        "name": "storefront-upper-lintel-south",
+        "bounds": [
+          1910,
+          1413,
+          2020,
+          1417
+        ],
+        "depth": 0.08,
+        "color": "#b9b8aa"
+      },
+      {
+        "name": "storefront-upper-lintel-north",
+        "bounds": [
+          2140,
+          1416,
+          2350,
+          1420
+        ],
+        "depth": 0.08,
+        "color": "#b9b8aa"
+      }
+    ],
+    "sourceClearSamples": [
+      [
+        1850,
+        1250
+      ],
+      [
+        2200,
+        1250
+      ],
+      [
+        1950,
+        1320
+      ],
+      [
+        2260,
+        1340
+      ],
+      [
+        1950,
+        1380
+      ],
+      [
+        2250,
+        1382
+      ],
+      [
+        1950,
+        1410
+      ],
+      [
+        1896,
+        1440
+      ]
+    ],
+    "sourceOmittedSamples": [
+      [
+        2090,
+        1190
+      ],
+      [
+        2072,
+        1320
+      ],
+      [
+        2104,
+        1410
+      ],
+      [
+        1900,
+        1530
+      ],
+      [
+        2300,
+        1500
+      ],
+      [
+        2460,
+        1340
+      ],
+      [
+        1960,
+        1470
+      ]
+    ],
+    "limitations": [
+      "One 2025 exterior image, not a survey. The parent sanbangai photo chart is extrapolated downward for consistent estimated proportions, not exact photo calibration.",
+      "Only the already registered south signWall is used. Adjacent north entrance wall is reference-only; no northern shop is reassigned.",
+      "All foreground exclusions have safety margins. Transparent omissions stay empty; no inpainting, hidden letters, door leaves, interiors or lower shop front are invented.",
+      "Observed upper-window row, colored fascia, awning edge and visible jamb/lintel fragments only. No floor opening, canopy continuity or operational storefront certification."
+    ]
+  },
+  "panels": [
+    {
+      "name": "observed-ground-frontage",
+      "file": "observed-ground-frontage.png",
+      "sha256": "e6ba57ece80b712d018f067d244f0e304ab6eb10e0a599224b97c5f67d8bf35a",
+      "rgbaSHA256": "8a942aa56412753f8f6ffc992af22ed66ca820181c35c9edc53236993b9eb102",
+      "size": [
+        1050,
+        539
+      ],
+      "maskFile": "observed-ground-frontage-mask.png",
+      "maskSHA256": "404c4cd16420dda982536686f4db30d0f852e6dcb222fd32cc277da9ff85339c",
+      "maskErosionSourcePixels": 3,
+      "observedPixelCount": 208758,
+      "omittedPixelCount": 357192,
+      "boundsUY": [
+        6.3,
+        -3.85,
+        21.3,
+        3.85
+      ],
+      "center": [
+        13.8,
+        0.0,
+        0.06
+      ],
+      "width": 15.0,
+      "height": 7.7,
+      "quadPixelsTLTRBRBL": [
+        [
+          1802.8322643071203,
+          1053.718940742513
+        ],
+        [
+          2462.846531880226,
+          1139.4918411115334
+        ],
+        [
+          2509.3956246445555,
+          1507.4406498018654
+        ],
+        [
+          1803.0933211050733,
+          1528.7499471486499
+        ]
+      ],
+      "outputToSourceHomography": [
+        1.3009782471522644,
+        -0.2823580874409633,
+        1802.8322643071203,
+        0.3925870927941703,
+        0.643148976948857,
+        1053.718940742513,
+        0.00027277136379973995,
+        -0.00015686560413386854
+      ],
+      "reprojectionErrorPixels": 5.084229945850415e-13,
+      "transcription": null
+    }
+  ],
+  "hardware": [
+    {
+      "name": "window-mullion-1-observed-segment",
+      "role": "window",
+      "center": [
+        13.437571243507806,
+        1.131221371022781,
+        0.115
+      ],
+      "size": [
+        0.07571551225794693,
+        0.3829804878852743,
+        0.07
+      ],
+      "color": "#141915",
+      "sourceBoundsPixels": [
+        2167,
+        1230,
+        2169,
+        1250
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "window-mullion-2-observed-segment",
+      "role": "window",
+      "center": [
+        14.325542496590066,
+        1.1889037488693057,
+        0.115
+      ],
+      "size": [
+        0.08151813937022823,
+        0.3893616675744691,
+        0.07
+      ],
+      "color": "#141915",
+      "sourceBoundsPixels": [
+        2206,
+        1230,
+        2208,
+        1250
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "window-mullion-3-observed-segment",
+      "role": "window",
+      "center": [
+        15.14680137329739,
+        1.242252724808629,
+        0.115
+      ],
+      "size": [
+        0.08701284875554904,
+        0.3952717509630035,
+        0.07
+      ],
+      "color": "#141915",
+      "sourceBoundsPixels": [
+        2241,
+        1230,
+        2243,
+        1250
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "window-mullion-4-observed-segment",
+      "role": "window",
+      "center": [
+        15.992157933271535,
+        1.2971673034539806,
+        0.115
+      ],
+      "size": [
+        0.0927972845642131,
+        0.4013635960321915,
+        0.07
+      ],
+      "color": "#141915",
+      "sourceBoundsPixels": [
+        2276,
+        1230,
+        2278,
+        1250
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "window-mullion-5-observed-segment",
+      "role": "window",
+      "center": [
+        16.78705719287518,
+        1.3488043639695135,
+        0.115
+      ],
+      "size": [
+        0.09835537900140778,
+        0.4070995570655498,
+        0.07
+      ],
+      "color": "#141915",
+      "sourceBoundsPixels": [
+        2308,
+        1230,
+        2310,
+        1250
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "awning-edge-south-visible",
+      "role": "awning",
+      "center": [
+        9.627443277925105,
+        -1.4772694042305603,
+        0.18
+      ],
+      "size": [
+        1.1428682671399706,
+        0.13961767823983262,
+        0.2
+      ],
+      "color": "#77363c",
+      "sourceBoundsPixels": [
+        1960,
+        1374,
+        2020,
+        1381
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "awning-edge-north-visible",
+      "role": "awning",
+      "center": [
+        14.800360224263759,
+        -1.4475196378294242,
+        0.18
+      ],
+      "size": [
+        4.359527783555684,
+        0.2085852829971495,
+        0.2
+      ],
+      "color": "#77363c",
+      "sourceBoundsPixels": [
+        2140,
+        1378,
+        2330,
+        1385
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "south-door-jamb-visible",
+      "role": "south",
+      "center": [
+        7.9161725735473745,
+        -2.3362684012655492,
+        0.125
+      ],
+      "size": [
+        0.04825368959249943,
+        0.6677290186538691,
+        0.09
+      ],
+      "color": "#b9b8aa",
+      "sourceBoundsPixels": [
+        1897,
+        1408,
+        1899,
+        1450
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "storefront-upper-lintel-south",
+      "role": "storefront",
+      "center": [
+        9.150439483081717,
+        -2.1044859870062704,
+        0.12
+      ],
+      "size": [
+        2.0365121937411423,
+        0.08104217520248103,
+        0.08
+      ],
+      "color": "#b9b8aa",
+      "sourceBoundsPixels": [
+        1910,
+        1413,
+        2020,
+        1417
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    },
+    {
+      "name": "storefront-upper-lintel-north",
+      "role": "storefront",
+      "center": [
+        14.979138760031432,
+        -2.1135983331051205,
+        0.12
+      ],
+      "size": [
+        4.808358510798504,
+        0.10499968808002169,
+        0.08
+      ],
+      "color": "#b9b8aa",
+      "sourceBoundsPixels": [
+        2140,
+        1416,
+        2350,
+        1420
+      ],
+      "dimensionsMeasured": false,
+      "depthMeasured": false
+    }
+  ],
+  "currentAppearanceVerified": false,
+  "exactOpeningVerified": false,
+  "fullEnvelopeVerified": false,
+  "dimensionsMeasured": false,
+  "depthMeasured": false,
+  "collisionRegistered": false,
+  "walkable": false,
+  "runtimeIntegrated": false,
+  "originalGeometryConsumed": 0,
+  "wholeFacadeVisualAccepted": false,
+  "finalQaStreak": 0,
+  "limits": [
+    "One 2025 exterior image, not a survey. The parent sanbangai photo chart is extrapolated downward for consistent estimated proportions, not exact photo calibration.",
+    "Only the already registered south signWall is used. Adjacent north entrance wall is reference-only; no northern shop is reassigned.",
+    "All foreground exclusions have safety margins. Transparent omissions stay empty; no inpainting, hidden letters, door leaves, interiors or lower shop front are invented.",
+    "Observed upper-window row, colored fascia, awning edge and visible jamb/lintel fragments only. No floor opening, canopy continuity or operational storefront certification."
+  ]
+}
