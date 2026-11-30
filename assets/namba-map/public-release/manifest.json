@@ -495,10 +495,10 @@
       "source": "https://www.glico.com/jp/newscenter/pressrelease/47938/"
     },
     {
-      "bytes": 87661,
+      "bytes": 87893,
       "license": "Project-created; no blanket open-source license granted",
       "path": "assets/namba-map/blender-street-details.mjs",
-      "sha256": "91613e5a6add3f87f4baeff5c07c51073607c76bcb66241e25d0f736b27c9b47",
+      "sha256": "fa64f76cfa629c0364df079606613d17004c5118851e2db90c91431c2bf740d5",
       "source": "town-shop:project-created"
     },
     {
@@ -2458,11 +2458,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 349797,
+      "bytes": 355801,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-glico-100m-specific.mjs",
       "permissionBasis": "",
-      "sha256": "cb935afb3b42053e4d21c716221ee7e0d6676c89495f50ba34f909a8e9922d16",
+      "sha256": "cb37af468acde733e012d2a9a488a2092f571002f80c6377c8b63d7ddf8907a5",
       "source": "town-shop:project-created"
     },
     {
@@ -2805,8 +2805,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "bldg_20a34d49-7e67-48bc-a3f4-12e5d8d8c5e1,bldg_4ff4bbe2-0870-49d6-b26e-4c40e55642d5",
-  "liveRevision": "a3114e9497e08aafb98e2e98fb98f3e13833d8e76d71883fa56d1b39954a8eca",
+  "liveBuilding": "bldg_f4a6d0d9-b534-4a85-80de-191704d229e6",
+  "liveRevision": "530633ac4a8115e34ec945e57d45cc7a0a10481c13e2703a61eb296ea39ec8ec",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

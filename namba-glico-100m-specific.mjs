@@ -5,7 +5,7 @@ import {batchAvatarParts} from './namba-avatar-batching.mjs';
 import {createWallSkin} from './namba-wall-skins.mjs';
 import {createNarumiyaCandidate} from './namba-glico-narumiya-candidate.mjs';
 import {createKitaebisu} from './namba-glico-kitaebisu.mjs';
-import {hipRoof as hipMesh,knee as kneeMesh,heart as heartMesh,sanrioFascia,bladeCase,shochikuStonePanel} from './assets/namba-map/blender-street-details.mjs';
+import {hipRoof as hipMesh,knee as kneeMesh,heart as heartMesh,sanrioFascia,bladeCase,shochikuStonePanel,fukuhoDisplayLouver} from './assets/namba-map/blender-street-details.mjs';
 
 function detailGeometry([positions,indices]){
  const geometry=new THREE.BufferGeometry();
@@ -33,6 +33,7 @@ export function sourceFrontSurfaceGeometry(record,surface,heightAt){
 }
 
  export const sourceFronts=Object.freeze([
+   {id:'fukuho-shinsaibashi',buildingId:'bldg_f4a6d0d9-b534-4a85-80de-191704d229e6',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-66.2425,z:-113.168,nx:-.9999944,nz:-.003333,len:18.832},observedWalls:{west:'poly-0358c478-da1c-4db1-89b6-832499b6270a',south:'poly-7bc16769-06c9-49f4-8a89-3d6a74cecd1a'},address:'大阪市中央区心斎橋筋2-6-9',source:'https://www.audemarspiguet.com/en/stores/osaka',cornerSource:'https://watch-yoshida.co.jp/img/apboutique/photo07.jpg',upperSource:'https://bb-building.net/tatemono/osaka/1598.html',captureDate:null,notice:'오데마 피게와 YOSHIDA의 사진에서 서·남 1층과 모서리 시계를, 건물 사진에서 위쪽 창띠를 참고했다. 북·동쪽 마감, 층 높이, 전시 내용은 추정이다.'},
   {id:'nissou-souemoncho',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',front:{x:-49.9542,z:-35.23075,nx:-.0049606,nz:-.9999877,len:6.67328},replacedSurfaceIds:['poly-747f5509-bcc1-43bf-a08c-50752d892368'],replacedThroughY:8.625,source:'https://commons.wikimedia.org/wiki/File:Souemoncho-dori_2026.jpg',captureDate:'2026-09-20',notice:'소에몬초 북쪽 벽 저층과 돌출 간판의 사진에서 판독한 글자와 구조만 적용. 치수·상층·광고의 현재 상태·사진에서 가린 구간은 미확인.'},
   {id:'sanrio-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_53667908-2a62-43e5-8c6b-e526e6abf83a',front:{x:.03085,z:164.3615,nx:.9986333455,nz:-.052262455,len:7.915817879},frontSurfaceIds:['poly-22c70acd-e1bf-49e1-80ae-3472b4c9734c'],frontOpenings:[[-3.31,.025,3.31,3.02]],lowerStoreysReferenced:[1,2],lampClearance:5.7,replacedOsmSignId:'node/2326885936',source:'https://ebisubashisuji.or.jp/shops/sanrio_gift_gate/',operatorSource:'https://stores.sanrio.co.jp/8278100',address:'大阪市中央区難波1-8-3',notice:'본사·상점회 주소, OSM 점과 공식 동벽을 대조했다. 사진에 보이는 두 층의 열린 입구·가로줄 간판·여섯 창호를 재현했다. 임대 폭/깊이·촬영일·측후면·캐릭터 광고 미확인.'},
  {id:'popmart-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_8d0439b0-eade-43ad-9f25-0131fbaccf15',front:{x:-5.161,z:96.036,nx:.711,nz:.703,len:4.594},source:'https://ebisubashisuji.or.jp/shops/popmart/',address:'大阪市中央区道頓堀1-9-5',observedWalls:{east:'poly-01105011-f50b-4328-be01-3d381a88739c',corner:'poly-c9c7728a-1db1-49b4-9eea-3715f65dc1f7',south:'poly-746647c9-fcea-4c8d-a13f-0aa2d44eb60b'},notice:'상점회 사진에 나온 저층 두 높이 구간만 참고했다. 사진 촬영일·건물 전층·임대 경계·측후면 미확인. 원본 사진과 광고·캐릭터 도안은 배포하지 않는다.'},
@@ -117,7 +118,75 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
   g.updateMatrixWorld(true);const inverse=g.matrixWorld.clone().invert();
   const placeGeo=(name,geo,material)=>{geo.applyMatrix4(inverse);const m=new THREE.Mesh(geo,material);m.name=name;m.castShadow=m.receiveShadow=true;g.add(m);};
   const trimSurface=(normal,part,name,material,sourceId,depth=.13)=>{if(part.length<3)return;const front=part.map(p=>[p[0]+normal.x*depth,p[1],p[2]+normal.z*depth]),face=surfaceGeometry([front]);if(face)placeGeo(name+':'+sourceId,face,material);for(let i=0;i<part.length;i++){const a=part[i],c=part[(i+1)%part.length],side=surfaceGeometry([[front[i],front[(i+1)%part.length],[c[0]+normal.x*.045,c[1],c[2]+normal.z*.045],[a[0]+normal.x*.045,a[1],a[2]+normal.z*.045]]]);if(side)placeGeo(name+'-return:'+sourceId,side,material);}};
-    if(record.id==='nissou-souemoncho'){
+     if(record.id==='fukuho-shinsaibashi'){
+      const facadeStone=createWallSkin('stone','#c1b9a8',surfaceMaterials);
+      facadeStone.emissive.set('#a48a69');facadeStone.emissiveIntensity=.14;
+      const metal=new THREE.MeshStandardMaterial({color:'#929fa1',roughness:.65,metalness:.22});
+      const bronze=new THREE.MeshStandardMaterial({color:'#b38b52',emissive:'#ad7233',emissiveIntensity:.14,roughness:.44,metalness:.24});
+      const display=lit('#b5793f',.26,.73),strip=lit('#f8ce8e',.25,1.05);
+      const upper=new THREE.MeshStandardMaterial({color:'#31494c',roughness:.34,metalness:.17,emissive:'#638381',emissiveIntensity:.15});
+      const dark=new THREE.MeshStandardMaterial({color:'#2b2926',roughness:.50,metalness:.24});
+      const louver=detailGeometry(fukuhoDisplayLouver);
+      for(const s of b.surfaces.filter(s=>s.kind==='WallSurface')){
+       const geo=surfaceGeometry(s.rings);if(!geo)continue;
+       const normal=new THREE.Vector3().fromBufferAttribute(geo.attributes.normal,0);geo.dispose();
+       trimSurface(normal,s.rings[0].slice(0,-1),'fukuho-wall-finish',metal,s.sourceId,.05);
+      }
+      const side=new THREE.Group();side.name='fukuho-south-frontage';
+      side.position.copy(g.worldToLocal(new THREE.Vector3(-57.897,ground,-103.535)));
+      side.rotation.y=Math.atan2(-.01736,.99985)-g.rotation.y;g.add(side);
+      g.updateMatrixWorld(true);
+      for(const [face,span,bays,caption] of [
+       [g,w,[[-6.9,'yoshida'],[-2.28,'window'],[2.25,'entry'],[6.77,'window']],'west'],
+       [side,16.65,[[-5.35,'display'],[-.37,'window'],[4.62,'window']],'south'],
+      ]){
+       box(face,'fukuho-stone-podium',span,5.28,.11,0,2.64,.10,facadeStone);
+       for(let y=.41;y<5.2;y+=.41)box(face,'fukuho-stone-joint',span,.018,.016,0,y,.161,metal);
+       for(const [x,kind] of bays){
+        const bw=caption==='west'?3.74:4.26;
+        box(face,'fukuho-dark-portal',bw,4.43,.20,x,2.29,.23,dark);
+        box(face,'fukuho-brow',bw,.13,.24,x,4.91,.20,dark);
+        box(face,'fukuho-brow-light',bw-.12,.033,.09,x,4.84,.30,strip);
+        for(const u of [-bw/2+.08,bw/2-.08])box(face,'fukuho-portal-return',.14,4.36,.25,x+u,2.28,.32,dark);
+        if(kind==='yoshida'){
+         box(face,'fukuho-yoshida-window',bw-.63,2.98,.046,x,1.68,.35,display);
+         label(face,'fukuho-yoshida','YOSHIDA',[x,3.91,.38],{width:2.3,height:.44,size:.32,color:'#fff6e7',landmarkSign:true});
+        }else if(kind==='entry'){
+         box(face,'fukuho-entry-warm-depth',bw-.48,2.88,.045,x,1.58,.347,display);
+         box(face,'fukuho-entry-glass',bw-.66,2.76,.055,x,1.56,.381,glass);
+         for(const u of [-1,0,1])box(face,'fukuho-entry-stile',.052,2.81,.065,x+u*1.21,1.58,.426,dark);
+         for(const u of [-.12,.12])box(face,'fukuho-entry-handle',.04,.55,.07,x+u,1.33,.47,bronze);
+         label(face,'fukuho-ap-west','Audemars Piguet',[x,3.92,.38],{width:3.38,height:.48,size:.31,color:'#fff9ed',landmarkSign:true});
+        }else if(kind==='display'){
+         box(face,'fukuho-neutral-display',bw-.55,3.0,.045,x,1.67,.36,upper);
+        }else{
+         const glassWidth=bw-.55;
+         box(face,'fukuho-display-back',glassWidth,3.0,.044,x,1.67,.35,display);
+         box(face,'fukuho-display-case',glassWidth,.51,.10,x,1.10,.47,glass);
+         for(const y of [.67,1.64,2.12,2.60,3.08])box(face,'fukuho-display-horizontal',glassWidth,.040,.047,x,y,.469,bronze);
+         for(const y of [.40,1.88,2.36,2.84])for(let i=0;i<7;i++){
+          const blade=new THREE.Mesh(louver,bronze);blade.name='fukuho-display-louver';
+          blade.position.set(x+(i-3)*(glassWidth/7),y,.46);blade.scale.set(glassWidth/7,.47,.038);blade.rotation.z=(i%2?.20:-.16);face.add(blade);
+         }
+        }
+       }
+       if(caption==='south')label(face,'fukuho-ap-south','Audemars Piguet',[-.37,3.92,.38],{width:3.7,height:.48,size:.33,color:'#fff9ed',landmarkSign:true});
+       const pitch=(21.6718-ground-5.28)/6,bayCount=caption==='west'?19:15;
+       for(let floor=0;floor<6;floor++){
+        const y=5.28+(floor+.5)*pitch;
+        box(face,'fukuho-upper-glazing',span-.20,pitch*.62,.06,0,y,.12,upper);
+        for(const dy of [-1,1])box(face,'fukuho-upper-horizontal-rail',span-.13,.055,.09,0,y+dy*pitch*.31,.156,metal);
+        for(let i=0;i<=bayCount;i++)box(face,'fukuho-upper-mullion',.065,pitch*.64,.07,(i/bayCount-.5)*(span-.20),y,.166,metal);
+       }
+      }
+      const clock=new THREE.Mesh(new THREE.CylinderGeometry(.40,.40,.13,12),steel);
+      clock.name='fukuho-corner-clock';clock.rotation.x=Math.PI/2;clock.position.set(8.66,4.1,.53);g.add(clock);
+      const dial=new THREE.Mesh(new THREE.CircleGeometry(.35,20),lit('#638a9f',.20,.63));
+      dial.name='fukuho-clock-dial';dial.position.set(8.66,4.1,.605);g.add(dial);
+      box(g,'fukuho-clock-mount',.27,.11,.54,8.66,4.10,.23,steel);
+      for(const [length,angle] of [[.22,1.0],[.29,-1.03]])box(g,'fukuho-clock-hand',.019,length,.017,8.66-Math.sin(angle)*length*.27,4.10+Math.cos(angle)*length*.27,.623,limestone).rotation.z=angle;
+      fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,observedWalls:record.observedWalls,currentAppearanceVerified:false});
+     }else if(record.id==='nissou-souemoncho'){
      const wall=b.surfaces.find(s=>s.sourceId===record.replacedSurfaceIds[0]);
      if(!wall){root.remove(g);continue;}
      const limestone=createWallSkin('stone','#a49277',surfaceMaterials);
