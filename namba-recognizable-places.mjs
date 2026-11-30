@@ -42,7 +42,13 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
  for(const x of[-5.3,5.3])box(glico,.16,22,.16,x,22.7,-.4);
  const kf=landmark('kinryu',-1),kinryu=pose(new THREE.Group(),kf,ground(kf.x+kf.nx*.5,kf.z+kf.nz*.5));kinryu.name='kinryu-dotonbori';
  kinryu.scale.x=Math.min(1,(kf.len+.2)/9.8);
- box(kinryu,8.6,3,.5,0,5.5,0,new THREE.MeshStandardMaterial({color:'#963b2c',roughness:.64}));
+ box(kinryu,8.6,3,.5,0,5.5,0,new THREE.MeshStandardMaterial({color:'#8f2b23',roughness:.59}));
+ const kinryuTrim=new THREE.MeshStandardMaterial({color:'#f8a84d',emissive:'#ff982e',roughness:.46});
+ kinryuTrim.userData.nightDriven=true;
+ box(kinryu,6.15,.038,.035,-.90,6.935,.281,kinryuTrim).name='kinryu-orange-top-trim';
+ for(const x of [-3.97,2.17])box(kinryu,.038,2.92,.035,x,5.48,.281,kinryuTrim);
+ const kinryuLamp=new THREE.PointLight('#ffc385',0,7,2);
+ kinryuLamp.name='kinryu-sign-wash';kinryuLamp.position.set(-.85,4.13,2.15);kinryu.add(kinryuLamp);
  const kinryuStorefront=createKinryuStorefront();kinryu.add(kinryuStorefront,createKinryuDragon());
  const ib=data.buildings.find(b=>b.osmId===222964052),imf=facadeAnchor(ib,-1);
  const imai=pose(createImaiStorefront(),imf,ground(imf.x+imf.nx*.5,imf.z+imf.nz*.5));imai.scale.x=Math.min(1,imf.len/5.5);
@@ -93,7 +99,19 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
   ['kani',kani,kani.userData.signAnchor,.62,'카니도라쿠','かに道楽',false],
   ['nakaza',nakaza,nakaza.userData.signAnchor,.58,'나카자 쿠이다오레 빌딩','中座くいだおれビル',false]
  ])Object.assign(labels.find(l=>l.id===id),{point:g.localToWorld(new THREE.Vector3(...p)).toArray(),size,ko,ja,vertical,surfaceLettering:true});
- labels.find(l=>l.id==='kani').color='#181c1c';
+ function mountLettering(label,owner,[x,y,z],width,height,extra){
+  const world=(x,y,z)=>owner.localToWorld(new THREE.Vector3(x,y,z)).toArray();
+  const normal=new THREE.Vector3(0,0,1).transformDirection(owner.matrixWorld).toArray();
+  Object.assign(label,{point:world(x,y,z),normal,width,height,
+   quad:[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>world(x+u*width/2,y+v*height/2,z)),
+   originalLettering:true,surfaceLettering:true,landmarkSign:true,facingThreshold:.14,maxDistance:50,...extra});
+  return label;
+ }
+ mountLettering(labels.find(l=>l.id==='kinryu'),kinryu,[3.37,5.4,.75],.78,3.93,{color:'#f1e3c3'});
+ labels.push(mountLettering({id:'kinryu-orb',ko:'킨류',ja:'金龍',size:.19,fictional:false},
+   kinryu,[.4,4.052,1.655],.54,.26,{color:'#ffe2a2',maxDistance:24}));
+ mountLettering(labels.find(l=>l.id==='kani'),kani,kani.userData.signAnchor,kani.userData.signWidth,.66,
+  {ja:'かに道楽 本店',color:'#181c1c',size:.56});
  const {nx,nz}=nakaza.userData.facade;
  const signPoint=(x,y,z)=>nakaza.localToWorld(new THREE.Vector3(x,y,z)).toArray();
  for(const {id,text,color,x,y,z,width,height,size,vertical} of nakaza.userData.signs){
@@ -101,10 +119,12 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
   const sign={id,ko:text,ja:text,color,point:signPoint(x,y,z),quad,width,height,size,vertical,normal:[nx,0,nz],facingThreshold:.12,maxDistance:56,originalLettering:true,landmarkSign:true,fictional:false,placementEstimated:true,referenceSource:'https://commons.wikimedia.org/wiki/File:Nakaza_Kuidaore_2025-04.jpg'};
   if(id==='nakaza')Object.assign(labels.find(l=>l.id===id),sign);else labels.push(sign);
  }
- labels.push({id:'kani-charcoal-banner',fictional:false,ko:'숯불구이 코스',ja:'炭火焼き会席',point:kani.localToWorld(new THREE.Vector3(...kani.userData.charcoalBanner)).toArray(),normal:[kani.userData.facade.nx,0,kani.userData.facade.nz],size:.53,vertical:true,surfaceLettering:true,color:'#a62d23',placementEstimated:true,referenceSource:'https://douraku.co.jp/lacne/photo/upload/OYRbCZyjstBd8H4l.jpg'});
+ labels.push(mountLettering({id:'kani-charcoal-banner',fictional:false,ko:'숯불구이 코스',ja:'炭火焼き会席',size:.53,vertical:true,
+   color:'#a62d23',placementEstimated:true,referenceSource:'https://douraku.co.jp/lacne/photo/upload/OYRbCZyjstBd8H4l.jpg'},
+   kani,kani.userData.charcoalBanner,.76,5.9,{}));
  let night=false;
  const textureErrors=[];
-   const setNight=value=>{night=Boolean(value);for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
+    const setNight=value=>{night=Boolean(value);kinryuTrim.emissiveIntensity=night?1.04:.09;kinryuLamp.intensity=night?17:0;for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
  root.userData={places,labels,obstacles,decoratedBuildingIds:[...buildingIds],assetPaths:Object.values(appearanceAssetMap),textureErrors,photoFacades,expandedSignage,groundShops,ebisuFrontages,glicoThreeDetails,setNight,update(seconds,night){if(!Number.isFinite(seconds))return;kani.userData.update(seconds);glicoThreeDetails.userData.update(seconds,night);donki.userData.update(seconds,night);},
   async loadTextures(loader){
    textureErrors.length=0;const cache=new Map();

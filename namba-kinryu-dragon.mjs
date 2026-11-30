@@ -1,10 +1,11 @@
 import * as THREE from './assets/vendor/three/build/three.module.js';
+import {blenderKitGeometry} from './assets/namba-map/street-furniture/blender-kit.mjs';
 
 // 사진에서 보이는 정면을 재구성해. 뒷면·두께·세부 치수는 추정이고 측량 모델은 아니야.
 export function createKinryuDragon(){
  const group=new THREE.Group();group.name='kinryu-dragon';
- const colors={skin:'#4c6043',scaleA:'#5d704c',scaleB:'#64754c',belly:'#a18f50',rim:'#615b36',bone:'#ded4aa',iris:'#46666a',dark:'#252a20',orb:'#bd3a27'};
- const materials=Object.fromEntries(Object.entries(colors).map(([name,color])=>{const m=new THREE.MeshStandardMaterial({color,roughness:name==='orb'?.44:.78,metalness:['belly','rim'].includes(name)?.12:0});m.name='kinryu-dragon-'+name;return [name,m];}));
+ const colors={skin:'#39594c',scaleA:'#50745e',scaleB:'#79865a',belly:'#b39a56',rim:'#897348',bone:'#ded4aa',iris:'#668b88',dark:'#252a20',orb:'#c63324'};
+ const materials=Object.fromEntries(Object.entries(colors).map(([name,color])=>{const m=new THREE.MeshStandardMaterial({color,roughness:name==='orb'?.33:.54,metalness:['belly','rim'].includes(name)?.28:.04});m.name='kinryu-dragon-'+name;return [name,m];}));
  const bumpBytes=new Uint8Array(128*128);for(let y=0;y<128;y++)for(let x=0;x<128;x++)bumpBytes[y*128+x]=Math.round(128+29*Math.sin(x*.73+y*.19)+18*Math.sin(y*1.1-x*.31));
  const bump=new THREE.DataTexture(bumpBytes,128,128,THREE.RedFormat);bump.wrapS=bump.wrapT=THREE.RepeatWrapping;bump.magFilter=bump.minFilter=THREE.LinearFilter;bump.needsUpdate=true;for(const key of ['skin','scaleA','scaleB','belly','rim']){materials[key].bumpMap=bump;materials[key].bumpScale=.006;}
  const parts=[];
@@ -39,8 +40,7 @@ export function createKinryuDragon(){
   for(let i=0;i<boundary.length;i++){const a=boundary[i],b=boundary[(i+1)%boundary.length];indices.push(b,a,a+count,b,a+count,b+count);}
   const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));geometry.setIndex(indices);geometry.computeVertexNormals();add(geometry,'belly');
  }
- const shield=new THREE.BufferGeometry();shield.setAttribute('position',new THREE.Float32BufferAttribute([-.11,-.1,0,.11,-.1,0,.14,.02,0,0,.17,0,-.14,.02,0,0,0,.045,0,0,-.018],3));
- const shieldIndex=[];for(let j=0;j<5;j++)shieldIndex.push(5,j,(j+1)%5,6,(j+1)%5,j);shield.setIndex(shieldIndex);shield.computeVertexNormals();
+ const shield=blenderKitGeometry('dragonScale').clone();
  for(let row=0;row<38;row++){
   const t=(row+.5)/38,{p,tangent,n,b,r}=frame(t);
   for(let col=0;col<11;col++){

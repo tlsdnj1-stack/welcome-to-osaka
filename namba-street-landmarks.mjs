@@ -1,5 +1,7 @@
 import * as THREE from './assets/vendor/three/build/three.module.js';
 import {facadeAnchor} from './namba-storefronts.mjs';
+import {blenderKitGeometry} from './assets/namba-map/street-furniture/blender-kit.mjs';
+import {lantern as paperLantern} from './assets/namba-map/blender-street-details.mjs';
 
 function kit(name,extraColors={}){
  const group=new THREE.Group();group.name=name;
@@ -20,7 +22,7 @@ function kit(name,extraColors={}){
  return {group,box,oval,rod,curve,add,finish};
 }
 export function createKaniStorefront(width=14.5){
- const {group,box,oval,rod,curve,add,finish}=kit('kani-honten');
+ const {group,box,oval,rod,curve,add,finish}=kit('kani-honten',{red:'#ba3728',lightRed:'#d65336',lantern:'#bf301c'});
  const fixed=new THREE.Bone(),bones=[fixed],motions=[];fixed.name='kani-fixed';
  function jointSince(start,pivot,side,index,claw=false){const bone=new THREE.Bone();bone.name='kani-joint-'+side+'-'+index;bone.position.fromArray(pivot);fixed.add(bone);const joint=bones.length;bones.push(bone);for(const mesh of group.children.slice(start))mesh.userData.joint=joint;motions.push({bone,side,index,claw});}
  box('cream',width,11.3,.1,0,5.65,.04);
@@ -33,7 +35,17 @@ export function createKaniStorefront(width=14.5){
  for(const s of[-1,1]){box('glass',1.34,2.25,.10,s*.74,1.2,.26).name='kani-glazed-door';for(const y of[.12,2.32])box('frame',1.42,.055,.10,s*.74,y,.35);box('frame',.065,2.25,.10,s*1.43,1.2,.35);rod('frame',[s*.17,.95,.43],[s*.17,1.55,.43],.025);}
  box('white',width-.15,.83,.43,0,3.3,.49);box('red',width,.13,.74,0,2.84,.62);
  const canopy=box('warm',width-.2,.10,1.12,0,2.7,.88);canopy.rotation.x=.1;box('warm',width-.2,.16,.08,0,2.56,1.42);
- for(let i=0;i<10;i++)oval('warm',[.10,.10,.10],[-width*.42+i*width*.84/9,2.43,1.17]);
+ const lantern=new THREE.BufferGeometry();
+ lantern.setAttribute('position',new THREE.Float32BufferAttribute(paperLantern[0],3));
+ lantern.setAttribute('uv',new THREE.Float32BufferAttribute(new Float32Array(paperLantern[0].length/3*2),2));
+ lantern.setIndex(paperLantern[1]);lantern.computeVertexNormals();
+ let lanternGlow;
+ for(let i=0;i<10;i++){
+  const x=-width*.42+i*width*.84/9;
+  const light=add(lantern,'lantern',x,2.43,1.21);light.scale.set(.29,.255,.29);light.name='kani-red-paper-lantern';
+  lanternGlow=light.material;rod('frame',[x,2.57,1.21],[x,2.63,1.21],.031);
+ }
+ lanternGlow.emissive.set('#ff672a');lanternGlow.userData.nightDriven=true;
  for(let i=0;i<12;i++)box('cream',width*.075,.62,.055,-width*.44+i*width*.08,2.22,1.12).name='kani-noren-panel';
  for(const x of[-width*.30,width*.24]){
   box('frame',2.7,.15,.9,x,.85,.64);box('stone',2.65,.7,.08,x,.43,.22);
@@ -44,7 +56,9 @@ export function createKaniStorefront(width=14.5){
  }
  box('white',.87,7.1,.08,-width*.417,7.05,.24).name='kani-charcoal-banner';
  // 도색 조형물의 갑각·관절·8다리·2집게를 실제 볼륨으로 만들어.
- oval('red',[1.05,1.26,.48],[0,6.8,1.05]).name='kani-crab-shell';oval('red',[.62,.62,.23],[0,7.25,1.23]).name='kani-crab-crown';
+ const carapace=add(blenderKitGeometry('crabCarapace').clone(),'red',0,6.8,1.05);
+ carapace.scale.set(1.05,1.26,.48);carapace.name='kani-crab-shell';
+ oval('red',[.59,.49,.21],[0,7.25,1.23]).name='kani-crab-crown';
  // 돌기 중심을 타원체 앞면에 맞춰야 갑각 내부에 묻히지 않아.
  for(let row=0;row<7;row++)for(let j=0;j<9;j++){const x=(j-4)*.19,y=6.12+row*.22,q=(x/1.05)**2+((y-6.8)/1.26)**2;if(q<.80)oval('lightRed',[.045,.042,.038],[x,y,1.05+.48*Math.sqrt(1-q)+.012]).name='kani-shell-nodule';}
  for(const s of[-1,1]){
@@ -64,7 +78,8 @@ export function createKaniStorefront(width=14.5){
   jointSince(start,a,s,4,true);
  }
  finish(bones);const entry=new THREE.PointLight('#ffe0b1',0,6,2);entry.name='kani-entry-light';entry.position.set(0,1.7,.7);group.children[0].add(entry);const lights=[];for(const x of[-2.6,2.6]){const light=new THREE.SpotLight('#fff0dc',0,17,.70,.55,2);light.name='kani-front-floodlight';light.position.set(x,10.8,3.8);light.target.position.set(x*.5,6.6,1.0);group.children[0].add(light,light.target);lights.push(light);}
- group.userData={crabLegs:8,crabClaws:2,crabAnchor:[0,6.8,1.5],signAnchor:[0,3.3,.73],photoBasedDimensions:true,detailDimensionsEstimated:true,menuSamplesEstimated:true,charcoalBanner:[-width*.417,7.05,.30],mechanicalJoints:motions.length,motionTimingEstimated:true,motionSource:'https://prtimes.jp/main/html/rd/p/000000033.000093595.html',update(seconds){for(const {bone,side,index,claw}of motions)bone.rotation.z=side*(claw?.04:.06)*Math.sin(seconds*.72+index*.55+side*.35);},setNight(value){for(const light of lights)light.intensity=value?35:0;entry.intensity=value?4:0;}};return group;
+ group.userData={crabLegs:8,crabClaws:2,crabAnchor:[0,6.8,1.5],signAnchor:[0,3.3,.73],signWidth:width*.67,photoBasedDimensions:true,detailDimensionsEstimated:true,menuSamplesEstimated:true,charcoalBanner:[-width*.417,7.05,.30],mechanicalJoints:motions.length,motionTimingEstimated:true,motionSource:'https://prtimes.jp/main/html/rd/p/000000033.000093595.html',update(seconds){for(const {bone,side,index,claw}of motions)bone.rotation.z=side*(claw?.04:.06)*Math.sin(seconds*.72+index*.55+side*.35);},setNight(value){for(const light of lights)light.intensity=value?35:0;entry.intensity=value?4:0;lanternGlow.emissiveIntensity=value?.85:.055;}};
+ group.userData.setNight(false);return group;
 }
 export function createNakazaStorefront(width=35.2,hasTsuruha=false,detailedSignboards=false){
  const {group,box,rod,add,finish}=kit('nakaza-building',detailedSignboards?{lemon:'#f0bb32',lacquer:'#242b29',vermilion:'#b83a24',jade:'#176754'}:{});

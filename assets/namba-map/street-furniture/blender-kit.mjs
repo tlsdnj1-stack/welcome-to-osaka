@@ -9,9 +9,9 @@ export function blenderKitGeometry(name){
   geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
   geometry.setIndex(indices);
   geometry.computeVertexNormals();
-  if(name==='quayStone'){
+  if(name==='quayStone'||name==='crabCarapace'){
    const uv=new Float32Array(positions.length/3*2);
-   for(let i=0;i<positions.length/3;i++){uv[2*i]=positions[3*i]+.5;uv[2*i+1]=positions[3*i+2]+.5;}
+   for(let i=0;i<positions.length/3;i++){uv[2*i]=positions[3*i]+.5;uv[2*i+1]=positions[3*i+(name==='quayStone'?2:1)]+.5;}
    geometry.setAttribute('uv',new THREE.BufferAttribute(uv,2));
   }
   meshes.set(name,geometry);
@@ -63,7 +63,7 @@ export function attachBlenderLamps(group,lamps,{utility=false}={}){
 }
 
 let roadMask;
-export function applyBlenderRoadFinish(material,{paint=false}={}){
+export function applyBlenderRoadFinish(material,{paint=false,shadeFill}={}){
  roadMask??=tile(kit.asphaltMask,THREE.RedFormat);
  material.userData.blenderFinish=paint?'road-paint-wear':'asphalt-grain';
  material.onBeforeCompile=shader=>{
@@ -77,7 +77,12 @@ export function applyBlenderRoadFinish(material,{paint=false}={}){
     diffuseColor.rgb *= ${paint?'mix(0.68,1.02,smoothstep(.16,.74,osakaAggregate))':'mix(.78,1.24,osakaResurfacing)*mix(.87,1.12,osakaAggregate)'};`);
   if(!paint)shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',
    '#include <roughnessmap_fragment>\nroughnessFactor=clamp(roughnessFactor+.28*(osakaResurfacing-.38),.35,1.0);');
+  if(shadeFill){
+   shader.uniforms.osakaRoadNight=shadeFill;
+   shader.fragmentShader='uniform float osakaRoadNight;\n'+shader.fragmentShader.replace('#include <emissivemap_fragment>',
+    '#include <emissivemap_fragment>\n totalEmissiveRadiance+=vec3(.024,.027,.029)*mix(1.,.23,osakaRoadNight)*mix(.80,1.18,osakaResurfacing);');
+  }
  };
- material.customProgramCacheKey=()=>paint?'osaka-blender-marking-v1':'osaka-blender-asphalt-v1';
+ material.customProgramCacheKey=()=>paint?'osaka-blender-marking-v1':shadeFill?'osaka-blender-asphalt-shade-fill':'osaka-blender-asphalt-v1';
  return material;
 }

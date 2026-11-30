@@ -1337,10 +1337,10 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 2982,
+      "bytes": 5597,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "5c7af8d119ba5ad6070476fe6354e17869ef369e8ad2739483f3197a16817510",
+      "sha256": "65b151d3d8691d5783192df1179774d6fd22513db936a35540a4e5c6fbcc8245",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1400,10 +1400,10 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
     },
     {
-      "bytes": 989,
+      "bytes": 1188,
       "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
       "path": "assets/namba-map/namba-store-signage/README.md",
-      "sha256": "401f71f3d04214fc88d09be36cb0dd73e8aaf88382cf8d3b2b72dc06896735be",
+      "sha256": "46f89c0f25a5646b1e7478a25d4801afd6f3b60f57a87066b88f2a1c3e0b0883",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1798,17 +1798,17 @@
       "source": "https://plateau.mlit.go.jp/"
     },
     {
-      "bytes": 45183,
+      "bytes": 72611,
       "license": "Project-authored Blender geometry and procedural maps (MIT)",
       "path": "assets/namba-map/street-furniture/blender-kit-data.mjs",
-      "sha256": "884992517f8e57d46f0b8833fe9e929c49421a55b410781868f651af9f8d9b22",
+      "sha256": "655fce5714eadd20c48719830bb20880a1e5a6481ad684daccad3e9a5df60207",
       "source": "tools/build_osaka_street_kit.py"
     },
     {
-      "bytes": 3773,
+      "bytes": 4209,
       "license": "Project-authored runtime (MIT)",
       "path": "assets/namba-map/street-furniture/blender-kit.mjs",
-      "sha256": "d0ba3985e31353a3a47f64f7ade8e32075107adc1b891e82063e43d4a147b72c",
+      "sha256": "08bdf71f591bf4ee8c2e9a28ad0c14b59c1d509b401cb1ada2c36957689d1bff",
       "source": "project-authored"
     },
     {
@@ -2553,11 +2553,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 11196,
+      "bytes": 11018,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-kinryu-dragon.mjs",
       "permissionBasis": "",
-      "sha256": "a054c39634b9d62e858f97081d62ddffb87ed0ab33d18a9530525caa5bdf1fcd",
+      "sha256": "2316b57725268a6c30a40e28d0070c2b48d9d8b125c033e90c01f404b089fb98",
       "source": "town-shop:project-created"
     },
     {
@@ -2666,20 +2666,20 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 61321,
+      "bytes": 61647,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "6097ce92fefe49a10951e5ec6602106ebbe256bf85d2f262df5e8bfe936d6232",
+      "sha256": "033dfe92f205f439ff301d0122506d860612f54761ba5ee0eb0df262f303f000",
       "source": "town-shop:project-created"
     },
     {
       "authorizationLedger": "",
-      "bytes": 14001,
+      "bytes": 15339,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-recognizable-places.mjs",
       "permissionBasis": "",
-      "sha256": "a4aabe8cfdc82a6e451945323b3e56796c552456976e4844dc40ebc75ee84c6d",
+      "sha256": "a95d11ed15e2160bb427b39c7db431d4e8e5fad7ff25af70be61e4ed963ba32f",
       "source": "town-shop:project-created"
     },
     {
@@ -2739,11 +2739,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 14881,
+      "bytes": 15862,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-street-landmarks.mjs",
       "permissionBasis": "",
-      "sha256": "5273bdce7f4d7384d7fbec5e9f73a75a340940be27b04ea65146bdbea695211d",
+      "sha256": "f3abe0551d98b66b68ef01951222fb1382ff39190ea9d258ee0bdcb0a3ca9e40",
       "source": "town-shop:project-created"
     },
     {
@@ -2790,10 +2790,10 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 72098,
+      "bytes": 72164,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "c1a7f3a03e09211508ab25c2e84865c18e79e29df2fd37f7887c3e9f7a64ac09",
+      "sha256": "45893b29e7aaf5f17a48e8878dfb3df96c0f1918bf433fef2ba1b3794652a3ea",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2819,8 +2819,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "osaka-blender-street-kit",
-  "liveRevision": "666f63427a41728040e05765807c16ff9f9b82611d47c389b8f6057019d419d8",
+  "liveBuilding": "osaka-landmark-signs",
+  "liveRevision": "8fd8e9a3d1d6a033c95c61bafb40e69294b1c64469229b6008102812a0a8bedf",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
