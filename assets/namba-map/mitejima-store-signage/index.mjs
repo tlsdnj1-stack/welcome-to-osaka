@@ -38,7 +38,7 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     mesh.name = `mitejima-sign-${sign.osmId.replace('/', '-')}`;
     mesh.position.set(sign.x + sign.normal[0] * .12, y + 3.0, sign.z + sign.normal[1] * .12);
     mesh.rotation.y = Math.atan2(sign.normal[0], sign.normal[1]);
-    mesh.userData = {osmId: sign.osmId, name: sign.name, brand: sign.brand ?? null,
+    mesh.userData = {osmId: sign.osmId, buildingGmlId: sign.buildingGmlId, name: sign.name, brand: sign.brand ?? null,
       evidence: 'OSM name (ODbL) + observed color family approximation'};
     group.add(mesh);
     applied++;

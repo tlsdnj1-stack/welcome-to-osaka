@@ -1337,10 +1337,10 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 2947,
+      "bytes": 2982,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "312f3cc3507fcff78d59f9979a6397c70d71c385f008a953cb2f10e973411eb9",
+      "sha256": "5c7af8d119ba5ad6070476fe6354e17869ef369e8ad2739483f3197a16817510",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -2530,11 +2530,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 26415,
+      "bytes": 26534,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-japanese-streets.mjs",
       "permissionBasis": "",
-      "sha256": "07a24a12e3cb465beb5f0d07752d75968e7d6b9f729296916fdb25ce22652576",
+      "sha256": "0fae759f86a077ef1aa278f928dba3a751217bbc913363546e5b644a60389beb",
       "source": "town-shop:project-created"
     },
     {
@@ -2634,11 +2634,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 1401,
+      "bytes": 1766,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public-frontages.mjs",
       "permissionBasis": "",
-      "sha256": "04971f46ffab5267111ab2e1c4318209265c19c49d207fee35528d47ff531735",
+      "sha256": "9e7421aac4ea270662390b376f0d83c5c1459bc99f7364478b062c9646ce9dff",
       "source": "town-shop:project-created"
     },
     {
@@ -2700,11 +2700,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 3849,
+      "bytes": 5292,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-sign-display.mjs",
       "permissionBasis": "",
-      "sha256": "9a6137f96949fa7bca12b9a3b417363cef3301f34525198c76bd8957fd73ec21",
+      "sha256": "0d41b4f49a10914afd5e03a4c3a6cadf4e91b40735758b8acabd61f24d358afc",
       "source": "town-shop:project-created"
     },
     {
@@ -2776,10 +2776,10 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 69689,
+      "bytes": 71913,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "5eb7d39e2a7767c30dab53b3c88740a8ddc39f4c35f4a4ce1614e508ed7c441d",
+      "sha256": "674e6bf8ed53d363d146fd262d144613e83c426510f5d33346b10554d7c8060f",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2805,8 +2805,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "bldg_22258c4c-6837-4207-84dd-bff12f4526e4",
-  "liveRevision": "b320125ee10bcfcbcb6b6405373d86874e0b51b778be6a3c3cb6f23f020a3bed",
+  "liveBuilding": "osaka-street-frontages",
+  "liveRevision": "9c935d7201bf9cfb81c0e08432fee82b6ec7e3517240cc86e6d071a02af58621",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

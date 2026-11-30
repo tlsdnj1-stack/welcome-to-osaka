@@ -25,7 +25,7 @@ function index(items){
  return lookup;
 }
 
- export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],surfaceMaterials={},detailedSignboards=false,blenderDetails=false}={}){
+export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],surfaceMaterials={},detailedSignboards=false,blenderDetails=false,roadFrontagesOnly=false}={}){
  // 브라우저 중첩 setTimeout의 최소 지연을 피하면서 입력·화면 갱신에는 실행권을 양보해.
  const tick=()=>typeof globalThis.scheduler?.yield==='function'?globalThis.scheduler.yield():new Promise(r=>setTimeout(r,0));let yielded=0;
  const excluded=new Set(excludedBuildingIds);
@@ -37,7 +37,7 @@ function index(items){
  const areas=(data.roadAreas??[]).map(a=>({id:a.surfaceId??a.gmlId,rings:a.rings.map(r=>r.map(p=>[p[0],p[2]])),bridge:a.crossesWater}));
  const areaIndex=index(areas),roads=data.roads??[];await tick();
  const roadIndex=index(roads.map(r=>({id:r.osmId,road:r,rings:[r.points],pad:r.width/2})));await tick();
- const bounds=data.bounds,water=data.water.points;
+ const bounds=data.bounds,water=data.water?.points??[];
  const wx=water.map(p=>p[0]),wz=water.map(p=>p[1]),waterBounds=[Math.min(...wx),Math.min(...wz),Math.max(...wx),Math.max(...wz)];
  const nearWater=(x,z,r=0)=>x+r>=waterBounds[0]&&z+r>=waterBounds[1]&&x-r<=waterBounds[2]&&z-r<=waterBounds[3],inWater=(x,z)=>nearWater(x,z)&&pointInPolygon(x,z,water);
  const freeExcept=(x,z,id)=>Number.isFinite(x)&&Number.isFinite(z)&&x>=bounds[0]&&z>=bounds[1]&&x<=bounds[2]&&z<=bounds[3]&&!inWater(x,z)&&!buildings(x,z).some(b=>(b.id??b.gmlId)!==id&&polygon(x,z,b.rings));
@@ -111,7 +111,7 @@ function index(items){
      if(!freeExcept(qx,qz,b.gmlId)){if(d<=1.8)openRun=false;else if(d<=3.5){if(!road)openRun=false;else{f.compact=true;f.alley=true;}}break;}
      if(!road){const hit=roadAt(qx,qz);if(hit)road={...hit,distance:d};}
     }
-    if(!openRun)continue;
+    if(!openRun||(roadFrontagesOnly&&!road))continue;
     if(road)Object.assign(f,{roadDistance:road.distance,roadId:road.id,roadSource:road.source,roadType:road.type});
     else Object.assign(f,{roadDistance:null,roadId:null,roadSource:waterfront?'waterfront':'open-ground',roadType:waterfront?'promenade':'plaza'});
     f.tag='sh'+frontages.length;frontages.push(f);
@@ -207,7 +207,7 @@ function index(items){
   if(nearby(obstacleIndex,px,pz,radius).some(({obstacle:o})=>Math.hypot(o.position.x-px,o.position.z-pz)<o.radius+radius+1.2))return null;
   const position=new THREE.Vector3(px,y,pz),item={tag:'fx'+furniture.length,kind,position,radius,buildingId:f.buildingId,fictional:true},obstacle={position:position.clone(),radius};furniture.push(item);obstacles.push(obstacle);obstacleIndex.add({rings:[[[px,pz]]],pad:radius+1.2,obstacle});return {...f,position,tag:item.tag};
  }
- for(const f of frontages){
+ for(const f of roadFrontagesOnly?[]:frontages){
   if(++yielded%16===0)await tick();
   const n=hash(f.buildingId+':'+f.segment),kind=['vending-machine','planter','street-lamp','recycling-bin'][n%4],radius=kind==='vending-machine'?.64:kind==='planter'?.43:kind==='street-lamp'?.36:.38;
   if(f.width<4.2||f.alley)continue;const g=reserve(f,kind,f.width*.31,radius+.21,radius);if(!g)continue;
@@ -235,7 +235,7 @@ function index(items){
   const y=points.reduce((s,p)=>s+p[1]/4,0),sy=(points[1][1]+points[3][1]-points[0][1]-points[2][1])/2,sz=(points[2][1]+points[3][1]-points[0][1]-points[1][1])/2;
   const m=new THREE.Matrix4().set(nx*w,0,dx*d,x,sy,1,sz,y,nz*w,0,dz*d,z,0,0,0,1);add(kind,'plane',material,m);markings.push({kind,roadId,points,fictional:true});return true;
  }
- for(const r of roads){
+ for(const r of roadFrontagesOnly?[]:roads){
   const crossing=r.tags?.crossing==='zebra'||r.tags?.footway==='crossing';
   const vehicle=!pedestrian.has(r.type)&&['residential','service','tertiary','secondary','primary','unclassified','living_street'].includes(r.type);
   if(!crossing&&!vehicle||r.bridge)continue;let added=0,travel=0;
@@ -248,7 +248,7 @@ function index(items){
  }
  const drains=[];
  // PLATEAU 9020 alone does not identify traffic lanes: no invented centerlines/crossings on unclassified areas.
- for(const a of areas){
+ for(const a of roadFrontagesOnly?[]:areas){
   if(a.bridge)continue;const ring=a.rings[0];
   for(let i=1;i<ring.length;i++){
    const p=ring[i-1],q=ring[i],len=Math.hypot(q[0]-p[0],q[1]-p[1]);if(len<5)continue;const dx=(q[0]-p[0])/len,dz=(q[1]-p[1])/len;let nx=dz,nz=-dx;

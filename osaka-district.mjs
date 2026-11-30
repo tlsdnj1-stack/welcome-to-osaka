@@ -5,8 +5,11 @@ import {cutGroundGeometry,createStairSupportHeight} from './namba-station-ground
 import {createWalkableHeight,roadRibbonGeometry} from './namba-walkable-ground.mjs';
 import {pointInPolygon,edgeDistance} from './namba-explorer.mjs';
 import {createExplorerCollisionObjects} from './namba-exploration-camera.mjs';
-import {indexStaticSceneAsync} from './namba-instance-raycast.mjs';
-import {createUmedaSkyAppearance} from './namba-umeda-sky-appearance.mjs';
+import {indexStaticSceneAsync,opaqueRayBlocked} from './namba-instance-raycast.mjs';
+import {createUmedaSkyAppearance,SKY_BUILDING_ID} from './namba-umeda-sky-appearance.mjs';
+import {createPublicFrontages} from './namba-public-frontages.mjs';
+import {assignRetroShopNames} from './namba-shop-names.mjs';
+import {SignDisplay} from './namba-sign-display.mjs';
 import {createMapSky,readMapNight,writeMapNight} from './namba-night-sky.mjs';
 import {createOfficialAppearance} from './namba-official-appearance.mjs';
 import {REGIONS} from './namba-regions.mjs';
@@ -19,6 +22,19 @@ export {loadDistrictUmedaSkyTowerFaces};
 
 const names={umeda:REGIONS.umeda,misenjima:REGIONS.misenjima};
 const hepFiveId='bldg_4ff4bbe2-0870-49d6-b26e-4c40e55642d5';
+const umedaDedicatedExteriors=[
+ hepFiveId,SKY_BUILDING_ID,
+ 'bldg_947f6fc4-dfdf-460a-aba9-11304a35e021', // Grand Front South
+ 'bldg_8e4695fb-0c30-41d2-bd5e-37f2b10c467e', // Hankyu Osaka-Umeda
+ 'bldg_30063c01-62e8-4b40-aa2d-36c823fdba1b', // LINKS / Yodobashi
+ 'bldg_83d21bb8-3fbb-4b8f-b9e2-6385663a9e71',
+];
+
+export function createUmedaStreetFrontages(data,heightAt,{excludedBuildingIds=[],surfaceMaterials}={}){
+ return createPublicFrontages(data,heightAt,{roadFrontagesOnly:true,surfaceMaterials,
+  excludedBuildingIds:[...umedaDedicatedExteriors,...excludedBuildingIds]});
+}
+
 const hepFiveSigns={
  'poly-21b26fab-570b-4b6d-9612-73cb5a24cd36':['HEP FIVE',2.9,1.14,.88],
  'poly-7ffc0b18-1633-4c5e-a9b5-00be4345c833':['HANKYU',4.5,.78,3.8],
@@ -511,10 +527,28 @@ export async function startDistrict({region,data,release}){
   const skyFacade=await loadDistrictSkyFacade({region,data,release,failures:appearanceFailures});if(skyFacade?.group.children.length){scene.add(skyFacade.group);skyFacade.group.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,skyFacade.appliedSurfaceIds);}
   const skyTowerFaces=await loadDistrictUmedaSkyTowerFaces({region,data,release,loader,failures:appearanceFailures});if(skyTowerFaces?.children.length){scene.add(skyTowerFaces);skyTowerFaces.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,skyTowerFaces.userData.appliedSourceIds);}
   const donkiFrontage=await loadDistrictDonkiFrontage({region,data,release,loader,failures:appearanceFailures});if(donkiFrontage&&!donkiFrontage.userData.fallback){scene.add(donkiFrontage);donkiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,donkiFrontage.userData.appliedSourceIds);}
-  const maruhachiFrontage=await loadDistrictMaruhachiFrontage({region,data,release,loader,failures:appearanceFailures});if(maruhachiFrontage?.children.length){scene.add(maruhachiFrontage);maruhachiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,maruhachiFrontage.userData.appliedSourceIds);}
+   const maruhachiFrontage=await loadDistrictMaruhachiFrontage({region,data,release,loader,failures:appearanceFailures});if(maruhachiFrontage?.children.length){scene.add(maruhachiFrontage);maruhachiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,maruhachiFrontage.userData.appliedSourceIds);}
+   const frontages=region==='umeda'?await createUmedaStreetFrontages(data,walkableHeight,{
+    excludedBuildingIds:[
+     ...Object.entries(officialAppearance?.stats.byBuilding??{}).filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id),
+     ...(storeSignage?.children??[]).map(mesh=>mesh.userData.buildingGmlId).filter(Boolean),
+    ],surfaceMaterials:materials,
+   }):null;
+   if(frontages)scene.add(frontages);
    const [x0,z0,x1,z1]=data.bounds,cx=(x0+x1)/2,cz=(z0+z1)/2,span=Math.max(x1-x0,z1-z0);
    camera=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.1,span*6);
-  renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;document.body.prepend(renderer.domElement);
+   renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;document.body.prepend(renderer.domElement);
+   const letterRay=new THREE.Raycaster(),letterDirection=new THREE.Vector3();
+   const signDisplay=frontages?new SignDisplay({
+    signDefinitions:assignRetroShopNames(frontages.userData.labels).map(label=>({...label,gmlId:label.id})),
+    camera,container:get('labels'),maxVisible:40,maxDistance:42,
+    isOccluded:(sign,eye,distance)=>{
+     letterDirection.fromArray(sign.point).sub(camera.position).normalize();
+     letterRay.set(camera.position,letterDirection);
+     letterRay.near=camera.near;letterRay.far=Math.max(0,distance-.045);
+     return opaqueRayBlocked(scene.children,letterRay);
+    },
+   }):null;
   const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.08;controls.minDistance=1;controls.maxDistance=span*3;controls.maxTargetRadius=Infinity;controls.maxPolarAngle=Math.PI*.49;controls.target.set(cx,0,cz);
    const mapSky=createMapSky(scene,renderer,new Sky(),new THREE.Vector3(cx,0,cz));
   const collisionObjects=[];
@@ -567,12 +601,14 @@ export async function startDistrict({region,data,release}){
    if(postOffice?.userData.applied)get('sourceDescription').textContent+=ja?' 西淀川歌島橋郵便局はSuikoteiの2024年12月30日写真、CC BY 4.0。南東隅面の部分表現で、現在外観は未確認です。':' 우타지마바시 우체국은 Suikotei의 2024년 12월 30일 사진, CC BY 4.0을 사용했습니다. 남동 모서리 부분 표현이며 현재 외관은 확인되지 않았습니다.';
    if(postOfficeSides?.userData.applied)get('sourceDescription').textContent+=ja?' 写真で確認できる側壁・上階窓・突出看板も追加しています。寸法は推定を含み、遮蔽部分・裏面・屋上は未制作です。':' 사진에서 확인되는 외벽·상층 창틀·돌출 간판도 추가했습니다. 치수는 추정을 포함하며 가림 부분·후면·옥상은 아직 제작하지 않았습니다.';
    exploration?.ui.setLanguage(lang);const hud=get('explorationHud');if(hud){hud.setAttribute('aria-label',name+(ja?'さんぽ操作':' 탐방 조작'));hud.querySelector('.exploration-top strong').textContent=name;}
-   if(storefronts?.userData.photoStores)get('sourceDescription').textContent+=ja?' マルハチ南面の写真は2011年撮影、Mr.ちゅらさん、CC BY-SA 4.0。部分的な歴史外観で、現在の全外観ではありません。詳細は利用条件の店舗別クレジットをご覧ください。':' 마루하치 남측 사진은 2011년 촬영, Mr.ちゅらさん, CC BY-SA 4.0입니다. 역사적 부분 입면이며 현재 전체 외관이 아닙니다. 상세 출처와 변경 내역은 이용 조건의 점포별 크레딧에 있습니다.';
+    if(storefronts?.userData.photoStores)get('sourceDescription').textContent+=ja?' マルハチ南面の写真は2011年撮影、Mr.ちゅらさん、CC BY-SA 4.0。部分的な歴史外観で、現在の全外観ではありません。詳細は利用条件の店舗別クレジットをご覧ください。':' 마루하치 남측 사진은 2011년 촬영, Mr.ちゅらさん, CC BY-SA 4.0입니다. 역사적 부분 입면이며 현재 전체 외관이 아닙니다. 상세 출처와 변경 내역은 이용 조건의 점포별 크레딧에 있습니다.';
+    if(frontages)get('sourceDescription').textContent+=ja?' 資料がない道路沿いの店先と店名は創作です。':' 사진 자료가 없는 도로변 점포 입면과 상호는 창작입니다.';
+    get('labels').hidden=view!=='walk';
   }
   function setFov(){const base=view==='walk'?58:52;camera.fov=2*Math.atan(Math.tan(base*Math.PI/360)/Math.min(1,camera.aspect))*180/Math.PI;camera.updateProjectionMatrix();}
   function startWalking(){down=lastTap=null;selected=null;marker.visible=false;get('travelPanel').hidden=true;get('travelConfirm').disabled=true;document.body.classList.remove('travel-map-active');view='walk';if(!exploration.walking)exploration.setWalking(true);setFov();syncText();}
   function setView(name){if(name==='walk'){startWalking();return;}const preset=views[name];if(!preset)return false;down=lastTap=null;selected=null;marker.visible=false;exploration.setWalking(false);view=name;get('travelPanel').hidden=name!=='top';get('travelConfirm').disabled=true;document.body.classList.toggle('travel-map-active',name==='top');camera.position.fromArray(preset.p);controls.target.fromArray(preset.t);controls.update();setFov();syncText();return true;}
-    function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;built.referenceDetails?.setNight(night);for(const facade of [resonaFascia,hankyuExterior,hankyuGroundFrontage])facade?.traverse(o=>{if(o.material?.isMeshBasicMaterial)o.material.color.setScalar(night?.25:1);});donkiFrontage?.userData.setNight?.(night);maruhachiFrontage?.traverse(o=>{if(o.material?.isMeshStandardMaterial&&o.material.map)o.material.color.setScalar(night?.7:1);});skyFacade?.setNight(night);skyTowerFaces?.traverse(o=>{if(o.material?.isMeshStandardMaterial)o.material.color.setScalar(night?.32:1);});syncText();}
+     function setNight(value){night=Boolean(value);mapSky.setNight(night);cityNight.value=night?1:0;built.referenceDetails?.setNight(night);frontages?.userData.setNight(night);for(const facade of [resonaFascia,hankyuExterior,hankyuGroundFrontage])facade?.traverse(o=>{if(o.material?.isMeshBasicMaterial)o.material.color.setScalar(night?.25:1);});donkiFrontage?.userData.setNight?.(night);maruhachiFrontage?.traverse(o=>{if(o.material?.isMeshStandardMaterial&&o.material.map)o.material.color.setScalar(night?.7:1);});skyFacade?.setNight(night);skyTowerFaces?.traverse(o=>{if(o.material?.isMeshStandardMaterial)o.material.color.setScalar(night?.32:1);});syncText();}
   function selectDestination(x,z){
    if(!onRoad(data,x,z)||!exploration.controller.canStand(x,z)){selected=null;marker.visible=false;get('travelConfirm').disabled=true;syncText();get('travelStatus').textContent=lang==='ja'?'建物と水を避けて地区内の道を選んでください。':'건물·물 밖의 구역 내 도로를 선택하세요.';return false;}
    selected=[x,z];marker.position.set(x,walkableHeight(x,z)+.06,z);marker.visible=true;get('travelConfirm').disabled=false;syncText();return true;
@@ -597,8 +633,9 @@ export async function startDistrict({region,data,release}){
   renderer.domElement.addEventListener('dblclick',e=>{if(view!=='top')return;const p=pick(e);if(p)travelTo(p.x,p.z);});
    for(const b of get('views').querySelectorAll('[data-view]'))b.onclick=()=>setView(b.dataset.view);get('timeBtn').onclick=()=>{setNight(!night);writeMapNight(night);};get('langBtn').onclick=()=>{lang=lang==='ko'?'ja':'ko';syncText();};get('sourceToggle').onclick=()=>{get('sourcePanel').hidden=!get('sourcePanel').hidden;};
   function resize(){camera.aspect=innerWidth/innerHeight;setFov();renderer.setSize(innerWidth,innerHeight,false);}addEventListener('resize',resize);
-    function render(time=0){const dt=Math.max(0,Math.min(.25,time-previousFrame));previousFrame=time;exploration.step(dt);if(!exploration.walking)controls.update();mapSky.update(camera,time);get('needle').style.transform='rotate('+(-controls.getAzimuthalAngle()*180/Math.PI)+'deg)';renderer.render(scene,camera);}
-  const api={publicRelease:true,independentRegion:region,release,data,scene,camera,renderer,controls,exploration,setNight,get night(){return night;},get language(){return lang;},get view(){return view;},walkableHeight,terrainHeight,walkableObjects,officialGeometryStats,skyAppearance:built.skyAppearance,officialAppearance:built.officialAppearance,storefronts,postOffice,postOfficeSides,resona,resonaFascia,station,stationExit1,stationLining,storeSignage,streetFurniture,hankyuExterior,hankyuGroundFrontage,skyFacade,skyTowerFaces,donkiFrontage,maruhachiFrontage,appearanceFailures,music,views,setView,travelTo,render,spawn,registry};window.__namba=api;
+     let signFrame=0;
+     function render(time=0){const dt=Math.max(0,Math.min(.25,time-previousFrame));previousFrame=time;exploration.step(dt);if(!exploration.walking)controls.update();mapSky.update(camera,time);get('needle').style.transform='rotate('+(-controls.getAzimuthalAngle()*180/Math.PI)+'deg)';renderer.render(scene,camera);if(signDisplay&&view==='walk'&&(signFrame^=1))signDisplay.update();}
+   const api={publicRelease:true,independentRegion:region,release,data,scene,camera,renderer,controls,exploration,setNight,get night(){return night;},get language(){return lang;},get view(){return view;},walkableHeight,terrainHeight,walkableObjects,officialGeometryStats,skyAppearance:built.skyAppearance,officialAppearance:built.officialAppearance,storefronts,postOffice,postOfficeSides,resona,resonaFascia,station,stationExit1,stationLining,storeSignage,frontages,streetFurniture,hankyuExterior,hankyuGroundFrontage,skyFacade,skyTowerFaces,donkiFrontage,maruhachiFrontage,appearanceFailures,music,views,setView,travelTo,render,spawn,registry};window.__namba=api;
    setNight(readMapNight());startWalking();resize();render(0);await renderer.compileAsync(scene,camera);renderer.setAnimationLoop(t=>{try{render(t/1000);}catch(error){fail(error);}});status.hidden=true;return api;
  }catch(error){fail(error);throw error;}
 }

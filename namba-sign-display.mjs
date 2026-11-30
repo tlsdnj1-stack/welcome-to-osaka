@@ -2,6 +2,11 @@
 // 전역 보류: 카메라 근처 N개(최대 maxVisible)만 활성, 멀리 있는 간판은 숨기고 이동 시 갱신.
 // 근거리 상한으로 1,310동 이상 간판에서 보행 p95(9.6ms)가 죽지 않게 한다.
 import * as THREE from './assets/vendor/three/build/three.module.js';
+import {projectedSignMatrix} from './namba-dom-signs.mjs';
+
+function signText(sign) {
+  return (sign.originalLettering ? sign.ja : sign.ko || sign.ja || '').trim() || '출구';
+}
 
 export class SignDisplay {
   constructor({ signDefinitions, camera, container, maxVisible = 120, maxDistance = 160, isOccluded }) {
@@ -23,7 +28,9 @@ export class SignDisplay {
     const maxD2 = this.maxDistance * this.maxDistance;
     for (const sd of this.signDefinitions) {
       const dx = cx - sd.point[0], dy = cy - sd.point[1], dz = cz - sd.point[2], d2 = dx * dx + dy * dy + dz * dz;
-      if (d2 < maxD2) {
+      const range = sd.maxDistance ?? this.maxDistance;
+      const facing = !sd.quad || dx * sd.normal[0] + dy * sd.normal[1] + dz * sd.normal[2] > Math.sqrt(d2) * sd.facingThreshold;
+      if (d2 < Math.min(maxD2, range * range) && facing) {
         const {x, y, z} = this.projected.fromArray(sd.point).project(this.camera);
         if (Math.abs(x) < 1 && Math.abs(y) < 1 && z > -1 && z < 1) visible.push({sd, dist: Math.sqrt(d2), x, y});
       }
@@ -33,7 +40,7 @@ export class SignDisplay {
     const keepRows = [];
     const now = performance.now();
     for (const row of visible) {
-      const name = (row.sd.ko || row.sd.ja || '').trim();
+      const name = signText(row.sd);
       const key = name + '@' + Math.round(row.sd.point[0] / 24) + ',' + Math.round(row.sd.point[2] / 24);
       if (seen.has(key)) continue;
       if (this.isOccluded) {
@@ -71,7 +78,23 @@ export class SignDisplay {
         el = d;
         this.els.set(sd.gmlId, el);
       }
-      el.textContent = (sd.ko || sd.ja || '').trim() || '출구';
+      el.textContent = signText(sd);
+      if (sd.quad) {
+        const points = sd.quad.map(point => this.projected.fromArray(point).project(this.camera).toArray());
+        const width = 400, height = width * sd.height / sd.width;
+        const matrix = points.some(p => Math.abs(p[2]) >= 1) ? null :
+          projectedSignMatrix(points.map(([x,y]) => [(x*.5+.5)*innerWidth, (.5-y*.5)*innerHeight]), width, height);
+        if (matrix) {
+          const length = [...el.textContent].length;
+          const size = sd.vertical ? Math.min(width*.72,height/(1.22*length)) :
+            Math.min(sd.size*width/sd.width,width*.96/length);
+          Object.assign(el.style,{display:'block',left:'0',top:'0',width:`${width}px`,height:`${height}px`,
+            fontSize:`${size}px`,lineHeight:`${sd.vertical?width:height}px`,writingMode:sd.vertical?'vertical-rl':'horizontal-tb',
+            textAlign:'center',overflow:'hidden',padding:'0',background:'none',border:'0',boxShadow:'none',
+            transformOrigin:'0 0',transform:`matrix3d(${matrix.join(',')})`});
+        } else el.style.display = 'none';
+        continue;
+      }
       const near = 1 - dist / this.maxDistance;
       el.style.fontSize = Math.max(12, Math.min(26, 12 + near * 14)) + 'px';
       el.style.opacity = (0.25 + near * 0.75).toFixed(2);
