@@ -21,7 +21,7 @@ export async function createPublicFrontages(data,heightAt,options={}){
   const point=[x+nx*.025,y,z+nz*.025];
   const quad=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>[point[0]+nz*u*width/2,y+v*height/2,point[2]-nx*u*width/2]);
   Object.assign(label,{point,quad,width,height,size:.29,facingThreshold:.22});
-  if(front.height>6)for(const side of [-1,1]){
+   if(!options.namedOnly&&front.height>6)for(const side of [-1,1]){
     const x=front.width*.42+side*.116, y=front.position.y+4.45;
    const point=[front.position.x+nz*x+nx*.4,y,front.position.z-nx*x+nz*.4];
    const quad=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>[point[0]-nx*side*u*.24,y+v*.68,point[2]-nz*side*u*.24]);
@@ -112,10 +112,11 @@ export function drawCampaign([title,subtitle,base,paper,accent,subject],aspect=5
 }
 
 // Project the actual wall rings into the proposed sign's local plane.
-function supportingWall(building,center,normal,width,height){
+export function supportingWall(building,center,normal,width,height,wallId){
+ if(wallId&&!building.surfaces?.length)return null;
  if(!building.surfaces?.length)return {offset:0,sourceId:null};
  for(const face of building.surfaces){
-  if(face.kind!=='WallSurface'||!face.rings?.length)continue;
+  if(face.kind!=='WallSurface'||!face.rings?.length||(wallId&&face.sourceId!==wallId))continue;
   const depths=face.rings[0].map(([x,,z])=>(x-center.x)*normal.x+(z-center.z)*normal.z);
   const near=Math.min(...depths),far=Math.max(...depths);
   if(near<-.23||far>.18||far-near>.14)continue;
@@ -128,7 +129,7 @@ function supportingWall(building,center,normal,width,height){
  return null;
 }
 
-function attachNambaSignboards(root,data,heightAt,{storeSigns=[],excludedBuildingIds=[],protectedSignBuildingIds=new Set()}){
+function attachNambaSignboards(root,data,heightAt,{storeSigns=[],excludedBuildingIds=[],protectedSignBuildingIds=new Set(),namedOnly=false}){
  const {frontages,labels,free,roadAt}=root.userData;
  const city=new THREE.Group();city.name='namba-city-signboards';city.userData.fictional=true;
  const records=[],buckets=new Map(),byId=new Map(data.buildings.map(b=>[b.gmlId,b]));
@@ -175,7 +176,7 @@ function attachNambaSignboards(root,data,heightAt,{storeSigns=[],excludedBuildin
   });
   if(hasReal){
    label.coveredByStoreSign=true;hiddenLabels.add(label.id);
-  }else if(!protectedSignBuildingIds.has(f.buildingId)){
+   }else if(!namedOnly&&!protectedSignBuildingIds.has(f.buildingId)){
    const width=label.width,height=label.height+(f.compact?.055:.13);
    if(style==='neon'||style==='lightbox'){
     panelPart('namba-fascia-case',cabinet,frame,center,normal,width+.075,height+.027,.10,0,0,-.049);

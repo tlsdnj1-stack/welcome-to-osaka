@@ -25,7 +25,7 @@ function index(items){
  return lookup;
 }
 
-export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],surfaceMaterials={},detailedSignboards=false,blenderDetails=false,roadFrontagesOnly=false}={}){
+export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],surfaceMaterials={},detailedSignboards=false,blenderDetails=false,roadFrontagesOnly=false,namedOnly=false}={}){
  // 브라우저 중첩 setTimeout의 최소 지연을 피하면서 입력·화면 갱신에는 실행권을 양보해.
  const tick=()=>typeof globalThis.scheduler?.yield==='function'?globalThis.scheduler.yield():new Promise(r=>setTimeout(r,0));let yielded=0;
  const excluded=new Set(excludedBuildingIds);
@@ -134,8 +134,10 @@ export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[
    p('compact-plinth',w,.16,.12,0,.09,.07,materials.dark);p('compact-window-frame',display+.10,1.56,.13,dx,1.27,.16,materials.wood);p('compact-display-glass',display,1.44,.04,dx,1.27,.24,materials.glass);
    p('compact-door-frame',dw+.10,2.16,.16,door,1.11,.18,materials.wood);p('compact-door-leaf',dw-.04,2.04,.045,door,1.10,.28,materials.glass);p('compact-door-stile',.045,2.04,.06,door,1.10,.315,materials.frame);p('compact-handle',.025,.31,.05,door+dw*.28,1.13,.34,materials.frame);
    p('compact-display-sill',display+.07,.09,.22,dx,.51,.22,materials.wood);p('compact-window-transom',display+.08,.045,.07,dx,1.50,.30,materials.wood);p('compact-canopy',w,.065,.52,0,2.24,.30,s,detail('canvas'),.10);p('compact-valance',w,.12,.04,0,2.19,.55,s);
-    p('compact-fascia-frame',w,fh,.17,0,fy,.15,materials.wood);p('compact-fascia-inset',w-.12,fh-.10,.035,0,fy,.255,s);
-    if(detailedSignboards)signRelief(p,w-.05,fh,fy,.28,type);
+     if(!namedOnly){
+      p('compact-fascia-frame',w,fh,.17,0,fy,.15,materials.wood);p('compact-fascia-inset',w-.12,fh-.10,.035,0,fy,.255,s);
+      if(detailedSignboards)signRelief(p,w-.05,fh,fy,.28,type);
+     }
    if(type===0){for(const x of[dx-display*.23,dx+display*.23]){p('compact-coffee-cup',.16,.18,.16,x,.65,.30,materials.warm,'cylinder');p('compact-cup-rim',.18,.025,.18,x,.75,.30,materials.tile,'cylinder');}p('compact-coffee-bag',.21,.34,.12,dx,.79,.28,materials.wood);}
    else if(type===1){for(const x of[dx-display*.22,dx+display*.22]){p('compact-bowl',.24,.11,.24,x,.65,.29,materials.warm,'cylinder');p('compact-bowl-rim',.26,.025,.26,x,.71,.29,materials.tile,'cylinder');}p('compact-menu-case',display*.7,.56,.08,dx,1.08,.28,materials.wood);}
    else if(type===2){for(let x=dx-display/2+.10;x<dx+display/2-.06;x+=.18){p('compact-retail-packet',.13,.32,.12,x,.74,.28,signs[Math.abs(Math.round(x*10))%signs.length]);p('compact-packet-label',.09,.07,.025,x,.76,.35,materials.warm);}p('compact-retail-shelf',display,.05,.19,dx,.53,.26,materials.wood);}
@@ -174,9 +176,11 @@ export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[
    p('steel-canopy',w,.075,.7,0,2.77,.4,materials.steel,detail('metalCanopy'),.1);
    for(const x of[-w*.44,w*.44])p('canopy-bracket',.045,.4,.045,x,2.53,.45,materials.dark,'box',-.65);
   }
-   p('fascia-frame',w+.05,.62,.24,0,3.16,.18,materials.frame);p('fascia-inset',w-.15,.46,.055,0,3.16,.33,s);
-   if(detailedSignboards)signRelief(p,w-.04,.54,3.16,.35,type);
-  if(f.height>6){
+    if(!namedOnly){
+     p('fascia-frame',w+.05,.62,.24,0,3.16,.18,materials.frame);p('fascia-inset',w-.15,.46,.055,0,3.16,.33,s);
+     if(detailedSignboards)signRelief(p,w-.04,.54,3.16,.35,type);
+    }
+   if(!namedOnly&&f.height>6){
    const x=w*.42;p('blade-bracket',.09,.08,.72,x,4.5,.36,materials.dark);p('blade-sign',.16,1.6,.62,x,4.45,.4,s,detail('bladeCase'));
    for(const y of[3.62,5.28])p('blade-cap',.21,.055,.68,x,y,.4,materials.frame);
   }

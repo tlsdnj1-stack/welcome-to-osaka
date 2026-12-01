@@ -8,7 +8,6 @@ import {createExplorerCollisionObjects} from './namba-exploration-camera.mjs';
 import {indexStaticSceneAsync,opaqueRayBlocked} from './namba-instance-raycast.mjs';
 import {createUmedaSkyAppearance,SKY_BUILDING_ID} from './namba-umeda-sky-appearance.mjs';
 import {createPublicFrontages} from './namba-public-frontages.mjs';
-import {assignRetroShopNames} from './namba-shop-names.mjs';
 import {SignDisplay} from './namba-sign-display.mjs';
 import {createMapSky,readMapNight,writeMapNight} from './namba-night-sky.mjs';
 import {applyBlenderRoadFinish} from './assets/namba-map/street-furniture/blender-kit.mjs';
@@ -32,9 +31,9 @@ const umedaDedicatedExteriors=[
  'bldg_83d21bb8-3fbb-4b8f-b9e2-6385663a9e71',
 ];
 
-export function createUmedaStreetFrontages(data,heightAt,{excludedBuildingIds=[],surfaceMaterials}={}){
+export function createUmedaStreetFrontages(data,heightAt,{excludedBuildingIds=[],surfaceMaterials,namedOnly=false}={}){
  return createPublicFrontages(data,heightAt,{roadFrontagesOnly:true,surfaceMaterials,
-  excludedBuildingIds:[...umedaDedicatedExteriors,...excludedBuildingIds]});
+  excludedBuildingIds:[...umedaDedicatedExteriors,...excludedBuildingIds],namedOnly});
 }
 
 const hepFiveSigns={
@@ -444,7 +443,7 @@ export async function loadDistrictStationExit1({region,data,release,sampleGround
   return createMitejimaStationExit1({sampleGroundHeight});
  }catch(error){failures.push({path,error:String(error)});return null;}
 }
-export async function loadDistrictStoreSignage({region,data,release,sampleGroundHeight,failures,excludeOsmIds}){
+export async function loadDistrictStoreSignage({region,data,release,sampleGroundHeight,failures,excludeOsmIds,excludeSurfaceIds,excludeBuildingIds}){
  const dir={misenjima:'mitejima-store-signage',umeda:'umeda-store-signage',namba:'namba-store-signage'}[region];
  if(!dir)return null;
  const path='assets/namba-map/mitejima-store-signage/index.mjs';
@@ -454,7 +453,7 @@ export async function loadDistrictStoreSignage({region,data,release,sampleGround
   const [{signage}]=await Promise.all([import(`./assets/namba-map/${dir}/definition.mjs`)]);
   if(signage.region!==region)throw Error('점포 간판 정의 지역 불일치');
   const {createMitejimaStoreSignage}=await import('./assets/namba-map/mitejima-store-signage/index.mjs');
-   return createMitejimaStoreSignage({signage,sampleGroundHeight,excludeOsmIds});
+    return createMitejimaStoreSignage({signage,sampleGroundHeight,excludeOsmIds,buildings:data.buildings,excludeSurfaceIds,excludeBuildingIds});
  }catch(error){failures.push({path,error:String(error)});return null;}
 }
 export async function loadDistrictStreetFurniture({region,data,release,sampleGroundHeight,getListenerPosition,getNight,failures}){
@@ -524,8 +523,6 @@ export async function startDistrict({region,data,release}){
   const stationLining=await loadDistrictStationLining({station,release,failures:appearanceFailures});if(stationLining?.userData.applied)scene.add(stationLining);
   const stationExit1=await loadDistrictStationExit1({region,data,release,sampleGroundHeight:walkableHeight,failures:appearanceFailures});if(stationExit1)scene.add(stationExit1);
   try{walkableHeight=connectDistrictStationGround({group,station:stationExit1,walkableHeight});}catch(error){appearanceFailures.push({path:'namba-station-ground-cutout.mjs',error:`1호 출구: ${error}`});}
-  const storeSignage=await loadDistrictStoreSignage({region,data,release,sampleGroundHeight:walkableHeight,failures:appearanceFailures});
-  if(storeSignage?.userData.applied){scene.add(storeSignage);storeSignage.userData.productionConnected=true;}
    const streetFurniture=await loadDistrictStreetFurniture({region,data,release,sampleGroundHeight:walkableHeight,getListenerPosition:()=>camera?.position,getNight:()=>night,failures:appearanceFailures});
   if(streetFurniture?.userData.applied){scene.add(streetFurniture);streetFurniture.userData.productionConnected=true;}
   try{const livedIn=createGenericLivedInDetails(data);livedIn.name='generic-livedin-details-'+region;scene.add(livedIn);livedIn.userData.runtimeIntegrated=true;}catch(error){appearanceFailures.push({path:'namba-city-skin.mjs:livedin',error:String(error)});}
@@ -534,12 +531,19 @@ export async function startDistrict({region,data,release}){
   const skyFacade=await loadDistrictSkyFacade({region,data,release,failures:appearanceFailures});if(skyFacade?.group.children.length){scene.add(skyFacade.group);skyFacade.group.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,skyFacade.appliedSurfaceIds);}
   const skyTowerFaces=await loadDistrictUmedaSkyTowerFaces({region,data,release,loader,failures:appearanceFailures});if(skyTowerFaces?.children.length){scene.add(skyTowerFaces);skyTowerFaces.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,skyTowerFaces.userData.appliedSourceIds);}
   const donkiFrontage=await loadDistrictDonkiFrontage({region,data,release,loader,failures:appearanceFailures});if(donkiFrontage&&!donkiFrontage.userData.fallback){scene.add(donkiFrontage);donkiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,donkiFrontage.userData.appliedSourceIds);}
-   const maruhachiFrontage=await loadDistrictMaruhachiFrontage({region,data,release,loader,failures:appearanceFailures});if(maruhachiFrontage?.children.length){scene.add(maruhachiFrontage);maruhachiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,maruhachiFrontage.userData.appliedSourceIds);}
+    const maruhachiFrontage=await loadDistrictMaruhachiFrontage({region,data,release,loader,failures:appearanceFailures});if(maruhachiFrontage?.children.length){scene.add(maruhachiFrontage);maruhachiFrontage.userData.runtimeIntegrated=true;disableProceduralFacadeForSources(group,maruhachiFrontage.userData.appliedSourceIds);}
+    const protectedShopSurfaces=new Set([
+      ...(postOfficeSides?.userData.appliedSourceIds??[]),...(resonaFascia?.userData.applied?[resonaFascia.userData.sourceId]:[]),
+      ...(maruhachiFrontage?.userData.appliedSourceIds??[]),...(donkiFrontage?.userData.appliedSourceIds??[]),
+    ]);
+    const storeSignage=await loadDistrictStoreSignage({region,data,release,sampleGroundHeight:walkableHeight,failures:appearanceFailures,
+      excludeSurfaceIds:protectedShopSurfaces,excludeBuildingIds:new Set(region==='umeda'?umedaDedicatedExteriors:[])});
+    if(storeSignage?.userData.applied){scene.add(storeSignage);storeSignage.userData.productionConnected=true;}
    const frontages=region==='umeda'?await createUmedaStreetFrontages(data,walkableHeight,{
     excludedBuildingIds:[
      ...Object.entries(officialAppearance?.stats.byBuilding??{}).filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id),
      ...(storeSignage?.children??[]).map(mesh=>mesh.userData.buildingGmlId).filter(Boolean),
-    ],surfaceMaterials:materials,
+     ],surfaceMaterials:materials,namedOnly:true,
    }):null;
     if(frontages)scene.add(frontages);
     const blenderFacades=createBlenderFacades(data.buildings,{
@@ -558,8 +562,8 @@ export async function startDistrict({region,data,release}){
    camera=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.1,span*6);
    renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;document.body.prepend(renderer.domElement);
    const letterRay=new THREE.Raycaster(),letterDirection=new THREE.Vector3();
-   const signDisplay=frontages?new SignDisplay({
-    signDefinitions:assignRetroShopNames(frontages.userData.labels).map(label=>({...label,gmlId:label.id})),
+    const signDisplay=frontages?new SignDisplay({
+     signDefinitions:frontages.userData.labels.filter(label=>!label.fictional).map(label=>({...label,gmlId:label.id})),
     camera,container:get('labels'),maxVisible:40,maxDistance:42,
     isOccluded:(sign,eye,distance)=>{
      letterDirection.fromArray(sign.point).sub(camera.position).normalize();
@@ -610,7 +614,13 @@ export async function startDistrict({region,data,release}){
    if(station)get('sourceDescription').textContent+=station.userData.integration.groundCutoutConnected?(ja?' 御幣島駅2号出入口の地上部分と推定8段を表示しています。派生地面の開口・踏面支持は接続済みですが、通行は安全境界で制限し、地下施設は未制作です。':' 미테지마역 2호 지상 출입구와 추정 8단 계단을 표시했습니다. 파생 지면 개구부·계단 지지면은 연결했지만 통행은 안전 경계로 제한하며 지하 시설은 아직 제작하지 않았습니다.'):(ja?' 御幣島駅2号出入口の地上部分を原位置に表示しています。寸法は推定を含み、地面の開口と地下歩行は未接続です。':' 미테지마역 2호 출입구의 지상 부분을 원본 위치에 표시했습니다. 치수는 추정을 포함하며 지면 개구부와 지하 보행은 아직 연결하지 않았습니다.');
    if(stationExit1)get('sourceDescription').textContent+=stationExit1.userData.integration.groundCutoutConnected?(ja?' 御幣島駅1号出入口は2023年写真で確認できる地上部と 역명판·1番標識を表示し、推定8段まで接続しました。地下施設は未制作です。':' 미테지마역 1번 출구는 2023년 사진으로 확인한 지상부와 역명판·1번 표지를 표시하고 추정 8단까지 연결했습니다. 사진은 2023년 촬영이며 지하 시설은 제작하지 않았습니다.'):(ja?' 御幣島駅1号出入口の地上部分を原位置に表示しています。寸法は推定を含み、地下歩行は未接続です。':' 미테지마역 1번 출구의 지상 부분을 원본 위치에 표시했습니다. 치수는 추정을 포함하며 지하 보행은 아직 연결하지 않았습니다.');
 
-   if(storeSignage?.userData.applied)get('sourceDescription').textContent+=ja?` 地図全体の実在店舗名(OSM・ODbL)を根拠に観察色系の看板を${storeSignage.userData.signCount}枚表示しています。取付位置・寸法は推定で、現行外観・商標図形は未検証です。`: ` 지도 전역 실제 점포 이름(OSM·ODbL 근거)으로 관찰 색계의 간판 ${storeSignage.userData.signCount}장을 표시했습니다. 간판 위치·치수는 추정이며 현행 외관과 상표 도형은 검증하지 않았습니다.`;   if(hankyuExterior&&!hankyuExterior.userData.fallback)get('sourceDescription').textContent+=ja?' 阪急大阪梅田駅の東側部分外壁はNatsuTVの2025年6月15日写真、CC0です。看板の範囲・窓枠・柱・夜間減光は推定で、正確な開口・全外観・現在状態は未確認です。':' 한큐 오사카우메다역 동측 부분 외벽에 NatsuTV의 2025년 6월 15일 사진, CC0을 적용했습니다. 간판 범위·창틀·기둥·야간 감광은 추정이며 정확한 개구부·전체 외관·현재 상태는 미확인입니다.';
+   if(storeSignage?.userData.applied){
+    const {'photo-front':photo=0,'shop-directory':directory=0,'osm-building':osm=0}=storeSignage.userData.countsByEvidence;
+    get('sourceDescription').textContent+=ja
+     ?` 写真参照 ${photo}件、公式店舗案内 ${directory}件、OSM（ODbL）の店舗名と建物照合 ${osm}件の看板を表示します。取付位置や寸法、現在の外観は実測されていません。`
+     :` 사진 참고 ${photo}개, 공식 점포 안내 ${directory}개, OSM(ODbL) 상호와 건물 대조 ${osm}개를 표시합니다. 설치 치수와 현재 외관을 실측한 것은 아닙니다.`;
+   }
+   if(hankyuExterior&&!hankyuExterior.userData.fallback)get('sourceDescription').textContent+=ja?' 阪急大阪梅田駅の東側部分外壁はNatsuTVの2025年6月15日写真、CC0です。看板の範囲・窓枠・柱・夜間減光は推定で、正確な開口・全外観・現在状態は未確認です。':' 한큐 오사카우메다역 동측 부분 외벽에 NatsuTV의 2025년 6월 15일 사진, CC0을 적용했습니다. 간판 범위·창틀·기둥·야간 감광은 추정이며 정확한 개구부·전체 외관·현재 상태는 미확인입니다.';
    if(hankyuGroundFrontage&&!hankyuGroundFrontage.userData.fallback)get('sourceDescription').textContent+=ja?' 同じ2025年写真の観察可能な地上部分と短い窓枠・庇を追加しています。車両・人・隠れた入口や内部は省略し、正確な開口・全外観は未確認です。':' 같은 2025년 사진에서 관찰 가능한 지상부와 짧은 창틀·차양을 추가했습니다. 차량·사람·가려진 입구·실내는 생략하며 정확한 개구부·전체 외관은 미확인입니다.';
    if(skyFacade?.group.children.length)get('sourceDescription').textContent+=ja?' 梅田スカイビル東側の観察可能な部分に2026年7月写真と窓枠を適用しています。出典:Umeda Sky Building 2026-07 2.jpg by Mr.ちゅらさん(Wikimedia Commons,CC BY-SA 3.0)・利用者の出典表示による再配布裁定に基づきます。全外観・リセス形状・現在状態の確認ではありません。':' 우메다 스카이빌딩 동측의 관찰 가능한 부분에 2026년 7월 사진과 창틀을 적용했습니다. 출처: Umeda Sky Building 2026-07 2.jpg by Mr.ちゅらさん(Wikimedia Commons, CC BY-SA 3.0)이며 이용자의 출처표기 재배포 판결에 따릅니다. 전체 외관·리세스 형상·현재 상태의 확인은 아닙니다.';
    if(skyTowerFaces?.children.length)get('sourceDescription').textContent+=ja?' 北側はKakidai撮影2018年8月(Commons,CC BY-SA 4.0)、南側はKishujiRapid撮影2026年3月5日(Commons,CC BY 4.0)の写真を、利用者の出典表示による再配布裁定で観察範囲のみ平面適用し、写真から検出した層間帯・縦枠の粗い立体部を併設しています。位置合わせは推定基準点に基づき、実測深さ・遮蔽下の基部・屋根設備は未制作です。':' 우메다 스카이빌딩 북측은 Kakidai의 2018년 8월(Commons, CC BY-SA 4.0), 남측은 KishujiRapid의 2026년 3월 5일(Commons, CC BY 4.0) 사진을 이용자의 출처표기 재배포 판결로 관찰 범위만 평면 적용하고 사진에서 추출한 층간 띠·세로 창틀의 굵은 입체부를 함께 넣었습니다. 정합은 추정 기준점 기반이며 실측 깊이·가림 아래 기단·옥상 설비는 제작하지 않았습니다.';

@@ -32,7 +32,6 @@ import {collectSourceFacadeObstacles} from './namba-facade-collisions.mjs';
 import {createLiveUpdate} from './namba-live-update.mjs';
 import {indexStaticSceneAsync,opaqueRayBlocked} from './namba-instance-raycast.mjs';
 import {projectedSignMatrix} from './namba-dom-signs.mjs';
-import {assignRetroShopNames} from './namba-shop-names.mjs';
 import {createFacadeUpgrade} from './namba-global-facade.mjs';
 import {createRoofTextures} from './assets/namba-map/roof-textures/index.mjs';
 import {SignDisplay} from './namba-sign-display.mjs';
@@ -257,13 +256,12 @@ console.time('boot:glico100');
   return null;
  })();
  console.time('boot:frontages');
- const authoredBuildings=[...recognizablePlaces.userData.decoratedBuildingIds,...dedicatedExteriorIds];
- const storeSigns=nambaStoreSignage?.children.filter(o=>o.userData.osmId)??[];
- const frontages=await createPublicFrontages(data,walkableHeight,{excludedBuildingIds:authoredBuildings,surfaceMaterials:materials,
-  fullNambaSigns:true,storeSigns,protectedSignBuildingIds:glico100m?protectedFacadeFinishIds:new Set()});scene.add(frontages);
- const citySignboards=frontages.getObjectByName('namba-city-signboards');
- const signedBuildings=new Set([...authoredBuildings,...storeSigns.map(o=>o.userData.buildingGmlId),...citySignboards.userData.records.map(r=>r.buildingId)]);
- signDisplay.signDefinitions=signDisplay.signDefinitions.filter(s=>s.evidenceGrade!=='retro-fallback'||!signedBuildings.has(s.gmlId));
+  const storeSigns=nambaStoreSignage?.children.filter(o=>o.userData.osmId)??[];
+  const authoredBuildings=[...recognizablePlaces.userData.decoratedBuildingIds,...dedicatedExteriorIds,
+   ...storeSigns.filter(o=>o.userData.frontageStyle&&o.userData.evidence==='photo-front').map(o=>o.userData.buildingGmlId)];
+  const frontages=await createPublicFrontages(data,walkableHeight,{excludedBuildingIds:authoredBuildings,surfaceMaterials:materials,
+   fullNambaSigns:true,namedOnly:true,storeSigns,protectedSignBuildingIds:glico100m?protectedFacadeFinishIds:new Set()});scene.add(frontages);
+  signDisplay.signDefinitions=signDisplay.signDefinitions.filter(s=>s.evidenceGrade!=='retro-fallback');
 console.timeEnd('boot:frontages');
 const districtFacades=createDistrictFacades();scene.add(districtFacades);
 (async()=>{try{const facadeCells=await readData('assets/namba-map/facade-atlas/facade-cells.json');
@@ -290,7 +288,8 @@ const copy={
 };
 const get=id=>document.getElementById(id);
 console.time('boot:retronames');
-  const streetLabels=assignRetroShopNames([...frontages.userData.labels,...riverCruise.userData.labels,...(glico100m?.userData.labels??[]),...recognizablePlaces.userData.labels.map(l=>({...l,recognizable:true}))]);
+  const streetLabels=[...frontages.userData.labels,...riverCruise.userData.labels,...(glico100m?.userData.labels??[]),...recognizablePlaces.userData.labels.map(l=>({...l,recognizable:true}))]
+   .filter(l=>!l.fictional||l.id?.startsWith('namba-plaque-')||l.id?.startsWith('west-river-billboard-'));
  mountNambaSignLettering(frontages,streetLabels);
 console.timeEnd('boot:retronames');
  const labelNodes=streetLabels.filter(l=>!l.renderedWithAtlas&&!l.coveredByStoreSign&&!/(?:推定|未確認|未考証|架空|미확인|추정|미고증|가상)/.test(l.ko+' '+l.ja)).map(l=>{const el=document.createElement('div');el.className='public-sign';if(l.vertical)el.style.writingMode='vertical-rl';if(l.color)el.style.color=l.color;if(l.serif)el.style.fontFamily='Georgia,serif';el.id=l.id;get('labels').append(el);return{...l,el,point:new THREE.Vector3(...l.point),normal:new THREE.Vector3(...l.normal)};});

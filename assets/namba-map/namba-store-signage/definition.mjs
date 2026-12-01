@@ -15,29 +15,20 @@ export const signage = {
   "license": "ODbL-1.0",
   "attribution": "© OpenStreetMap contributors"
  },
- "evidence": "OSM 실명 점포 데이터(장부 후보)와 관찰 색계 추정 팔레트만 사용. 사진 픽셀·상표 로고 도형은 쓰지 않았고 간판 설치층·치수는 추정이야.",
+ "evidence": "OSM 상호와 건물 연결. 실제 점포의 벽면·치수·운영 상태를 확인한 자료와 구분해.",
+ "audit": {
+  "rawPoiCount": 879,
+  "mapLinkedCount": 425,
+  "reviewedCount": 2,
+  "withheld": {
+   "building_unresolved": 15,
+   "indoor_or_other_level": 76,
+   "outside_selection": 325,
+   "overlapping_frontage": 10,
+   "street_wall_unresolved": 28
+  }
+ },
  "signs": [
-  {
-   "osmId": "node/1738362658",
-   "name": "スターバックス",
-   "brand": "スターバックス",
-   "palette": {
-    "fascia": "#006241",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "cafe",
-   "x": 9.835,
-   "z": 65.791,
-   "normal": [
-    -0.0064,
-    1.0
-   ],
-   "frontageMeters": 22.22,
-   "buildingGmlId": "bldg_081a1c94-4b22-4245-b41d-bce24cdd94d1",
-   "poiDistanceMeters": 6.82
-  },
   {
    "osmId": "node/10613162771",
    "name": "ツルハドラッグ",
@@ -57,7 +48,14 @@ export const signage = {
    ],
    "frontageMeters": 15.89,
    "buildingGmlId": "bldg_c657204f-1a56-4972-aba9-70ac9edc3226",
-   "poiDistanceMeters": 1.88
+   "poiDistanceMeters": 1.88,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683636,
+    135.5013786
+   ]
   },
   {
    "osmId": "node/14112212029",
@@ -78,23 +76,37 @@ export const signage = {
    ],
    "frontageMeters": 14.61,
    "buildingGmlId": "bldg_2260a3a1-9ab2-48bf-80c9-09d3a718b74f",
-   "poiDistanceMeters": 2.38
+   "poiDistanceMeters": 2.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6684424,
+    135.5011819
+   ]
   },
   {
-   "osmId": "node/2345131917",
-   "name": "帽子屋Flava",
+   "osmId": "node/14112212028",
+   "name": "BEYOND #OSAKA",
    "brand": null,
    "palette": null,
    "category": "clothes",
-   "x": -7.147,
-   "z": 59.524,
+   "x": -7.957,
+   "z": 59.533,
    "normal": [
-    -0.0113,
-    -0.9999
+    0.0113,
+    0.9999
    ],
    "frontageMeters": 9.5,
-   "buildingGmlId": "bldg_67ee9dba-9301-4e9d-9fd9-25e33057186f",
-   "poiDistanceMeters": 1.29
+   "buildingGmlId": "bldg_e9a16744-1518-44eb-a8ad-55525ed6ac48",
+   "poiDistanceMeters": 1.57,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685445,
+    135.5012129
+   ]
   },
   {
    "osmId": "node/13991719769",
@@ -110,7 +122,14 @@ export const signage = {
    ],
    "frontageMeters": 15.41,
    "buildingGmlId": "bldg_2c11479f-a3a5-4ac2-87ac-cdbf0b7e5278",
-   "poiDistanceMeters": 2.01
+   "poiDistanceMeters": 2.01,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683022,
+    135.5012297
+   ]
   },
   {
    "osmId": "node/6571344585",
@@ -118,31 +137,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "watches",
-   "x": -12.249,
-   "z": 54.108,
+   "x": -6.206,
+   "z": 53.947,
    "normal": [
     -0.0267,
     -0.9996
    ],
    "frontageMeters": 9.2,
-   "buildingGmlId": "bldg_740f4b5a-00b3-43d4-83d6-c45e82f2e494",
-   "poiDistanceMeters": 0.74
-  },
-  {
-   "osmId": "node/1738366670",
-   "name": "COSMETICS",
-   "brand": null,
-   "palette": null,
-   "category": "cosmetics",
-   "x": 19.654,
-   "z": 67.744,
-   "normal": [
-    -0.0049,
-    -1.0
-   ],
-   "frontageMeters": 19.7,
-   "buildingGmlId": "bldg_c657204f-1a56-4972-aba9-70ac9edc3226",
-   "poiDistanceMeters": 7.17
+   "buildingGmlId": "bldg_d1c14616-11d6-420f-a194-b00d109cd088",
+   "poiDistanceMeters": 0.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685742,
+    135.5012381
+   ]
   },
   {
    "osmId": "node/6895585686",
@@ -158,23 +168,14 @@ export const signage = {
    ],
    "frontageMeters": 9.48,
    "buildingGmlId": "bldg_20542333-f1db-4f98-be51-35536efa796d",
-   "poiDistanceMeters": 4.15
-  },
-  {
-   "osmId": "node/5705058821",
-   "name": "アットコスメストア",
-   "brand": null,
-   "palette": null,
-   "category": "pharmacy",
-   "x": 7.421,
-   "z": 43.167,
-   "normal": [
-    0.0039,
-    -1.0
-   ],
-   "frontageMeters": 20.43,
-   "buildingGmlId": "bldg_081a1c94-4b22-4245-b41d-bce24cdd94d1",
-   "poiDistanceMeters": 3.64
+   "poiDistanceMeters": 4.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6682249,
+    135.5013762
+   ]
   },
   {
    "osmId": "node/2345132033",
@@ -190,7 +191,14 @@ export const signage = {
    ],
    "frontageMeters": 22.32,
    "buildingGmlId": "bldg_fee60d6a-ed22-4cb1-863e-d4aa94a1d2e1",
-   "poiDistanceMeters": 2.38
+   "poiDistanceMeters": 2.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668622,
+    135.501117
+   ]
   },
   {
    "osmId": "node/13991704288",
@@ -206,28 +214,37 @@ export const signage = {
    ],
    "frontageMeters": 4.59,
    "buildingGmlId": "bldg_8d0439b0-eade-43ad-9f25-0131fbaccf15",
-   "poiDistanceMeters": 3.45
+   "poiDistanceMeters": 3.45,
+   "signWidth": 3.08,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6682246,
+    135.5012185
+   ]
   },
   {
-   "osmId": "node/1738362659",
-   "name": "ファミリーマート",
-   "brand": "FamilyMart",
-   "palette": {
-    "fascia": "#f2efe4",
-    "stripeA": "#33a95c",
-    "stripeB": "#008548",
-    "text": "#005740"
-   },
-   "category": "convenience",
-   "x": -10.399,
-   "z": 43.255,
+   "osmId": "node/14156515155",
+   "name": "zetteria",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": -10.753,
+   "z": 43.267,
    "normal": [
     -0.0339,
     -0.9994
    ],
    "frontageMeters": 12.43,
    "buildingGmlId": "bldg_fee60d6a-ed22-4cb1-863e-d4aa94a1d2e1",
-   "poiDistanceMeters": 4.8
+   "poiDistanceMeters": 4.18,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686393,
+    135.5011841
+   ]
   },
   {
    "osmId": "node/7577448041",
@@ -243,7 +260,14 @@ export const signage = {
    ],
    "frontageMeters": 20.43,
    "buildingGmlId": "bldg_081a1c94-4b22-4245-b41d-bce24cdd94d1",
-   "poiDistanceMeters": 5.76
+   "poiDistanceMeters": 5.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686256,
+    135.5015033
+   ]
   },
   {
    "osmId": "node/14205952702",
@@ -259,7 +283,14 @@ export const signage = {
    ],
    "frontageMeters": 12.69,
    "buildingGmlId": "bldg_7c7a12bf-9536-4d6a-9cee-28da013b28cc",
-   "poiDistanceMeters": 1.02
+   "poiDistanceMeters": 1.02,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681154,
+    135.5013727
+   ]
   },
   {
    "osmId": "node/10613162772",
@@ -267,31 +298,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "clothes",
-   "x": 13.698,
-   "z": 106.304,
+   "x": 6.804,
+   "z": 106.589,
    "normal": [
-    0.0413,
-    0.9991
+    -0.0413,
+    -0.9991
    ],
    "frontageMeters": 12.69,
-   "buildingGmlId": "bldg_7c7a12bf-9536-4d6a-9cee-28da013b28cc",
-   "poiDistanceMeters": 2.19
-  },
-  {
-   "osmId": "node/14112212018",
-   "name": "D.KELLY",
-   "brand": null,
-   "palette": null,
-   "category": "bag",
-   "x": -9.568,
-   "z": 108.831,
-   "normal": [
-    0.0272,
-    0.9996
-   ],
-   "frontageMeters": 11.1,
-   "buildingGmlId": "bldg_85324a96-208c-4e4a-be00-b28664dfe729",
-   "poiDistanceMeters": 1.65
+   "buildingGmlId": "bldg_1a9111f4-5f7c-4e30-bdb9-af2090c32126",
+   "poiDistanceMeters": 2.19,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680865,
+    135.5013753
+   ]
   },
   {
    "osmId": "node/2326897691",
@@ -299,31 +321,68 @@ export const signage = {
    "brand": "天下一品",
    "palette": null,
    "category": "restaurant",
-   "x": 20.883,
-   "z": 107.236,
+   "x": 20.866,
+   "z": 106.724,
    "normal": [
     0.9995,
     -0.0331
    ],
    "frontageMeters": 4.6,
    "buildingGmlId": "bldg_188af060-0e80-485a-85f0-a943c25cf98a",
-   "poiDistanceMeters": 1.96
+   "poiDistanceMeters": 2.03,
+   "signWidth": 3.08,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680998,
+    135.5015067
+   ]
   },
   {
-   "osmId": "node/14112212031",
-   "name": "LUNA EARTH",
+   "osmId": "node/2345131072",
+   "name": "月光仮面",
    "brand": null,
    "palette": null,
-   "category": "clothes",
-   "x": -3.8,
-   "z": 114.447,
+   "category": "restaurant",
+   "x": -14.451,
+   "z": 111.192,
    "normal": [
-    0.0482,
-    0.9988
+    1.0,
+    -0.0051
    ],
-   "frontageMeters": 11.57,
-   "buildingGmlId": "bldg_f8f078bc-fda1-45ac-bd07-f98ee37824f8",
-   "poiDistanceMeters": 2.55
+   "frontageMeters": 6.0,
+   "buildingGmlId": "bldg_545c1db1-e6a3-4104-8003-4c05ac6268e6",
+   "poiDistanceMeters": 1.03,
+   "signWidth": 4.02,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668066,
+    135.501131
+   ]
+  },
+  {
+   "osmId": "node/11046323477",
+   "name": "占いの館 ジュピター",
+   "brand": null,
+   "palette": null,
+   "category": "psychic",
+   "x": 26.213,
+   "z": 106.991,
+   "normal": [
+    -0.9995,
+    0.0331
+   ],
+   "frontageMeters": 10.57,
+   "buildingGmlId": "bldg_23c4b04c-ce4e-4428-a1ff-96e75fd35bd2",
+   "poiDistanceMeters": 1.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681031,
+    135.5016049
+   ]
   },
   {
    "osmId": "node/13138007401",
@@ -331,15 +390,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -26.774,
-   "z": 106.815,
+   "x": -26.771,
+   "z": 106.928,
    "normal": [
     0.9996,
     -0.0294
    ],
    "frontageMeters": 16.2,
    "buildingGmlId": "bldg_5817627d-5b1d-49c0-b0e7-690952ac1142",
-   "poiDistanceMeters": 2.21
+   "poiDistanceMeters": 2.22,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681036,
+    135.5009834
+   ]
+  },
+  {
+   "osmId": "node/14112212031",
+   "name": "LUNA EARTH",
+   "brand": null,
+   "palette": null,
+   "category": "clothes",
+   "x": -8.923,
+   "z": 114.694,
+   "normal": [
+    0.0482,
+    0.9988
+   ],
+   "frontageMeters": 11.57,
+   "buildingGmlId": "bldg_f8f078bc-fda1-45ac-bd07-f98ee37824f8",
+   "poiDistanceMeters": 2.55,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680561,
+    135.5012012
+   ]
   },
   {
    "osmId": "node/2354656387",
@@ -355,23 +444,37 @@ export const signage = {
    ],
    "frontageMeters": 12.1,
    "buildingGmlId": "bldg_43bab219-7a29-43ff-a038-4b1d78ccb0bb",
-   "poiDistanceMeters": 2.3
+   "poiDistanceMeters": 2.3,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668044,
+    135.5013819
+   ]
   },
   {
-   "osmId": "node/2345131072",
-   "name": "月光仮面",
+   "osmId": "node/2345130990",
+   "name": "味乃家",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -14.434,
-   "z": 114.48,
+   "x": -25.295,
+   "z": 109.391,
    "normal": [
     -1.0,
-    0.0051
+    0.0087
    ],
-   "frontageMeters": 6.0,
-   "buildingGmlId": "bldg_545c1db1-e6a3-4104-8003-4c05ac6268e6",
-   "poiDistanceMeters": 1.02
+   "frontageMeters": 12.88,
+   "buildingGmlId": "bldg_cfc7cced-fbfa-445d-b9db-fdd4c002d0a3",
+   "poiDistanceMeters": 0.48,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668081,
+    135.501029
+   ]
   },
   {
    "osmId": "node/2345133002",
@@ -387,23 +490,14 @@ export const signage = {
    ],
    "frontageMeters": 10.74,
    "buildingGmlId": "bldg_8c47976a-840f-413d-9bd8-fd1dfbcaed85",
-   "poiDistanceMeters": 2.32
-  },
-  {
-   "osmId": "node/1738362672",
-   "name": "ゼッテリア",
-   "brand": "ロッテリア",
-   "palette": null,
-   "category": "fast_food",
-   "x": -10.438,
-   "z": 21.13,
-   "normal": [
-    1.0,
-    -0.0013
-   ],
-   "frontageMeters": 10.22,
-   "buildingGmlId": "bldg_7bf89cd8-a58a-4891-a357-3162812dde2d",
-   "poiDistanceMeters": 2.86
+   "poiDistanceMeters": 2.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688037,
+    135.5009636
+   ]
   },
   {
    "osmId": "node/12807863656",
@@ -424,23 +518,14 @@ export const signage = {
    ],
    "frontageMeters": 26.84,
    "buildingGmlId": "bldg_94780c64-d2d7-4e0b-b465-93a3429e6533",
-   "poiDistanceMeters": 5.25
-  },
-  {
-   "osmId": "node/11046323477",
-   "name": "占いの館 ジュピター",
-   "brand": null,
-   "palette": null,
-   "category": "psychic",
-   "x": 26.395,
-   "z": 112.487,
-   "normal": [
-    -0.9995,
-    0.0331
-   ],
-   "frontageMeters": 10.57,
-   "buildingGmlId": "bldg_23c4b04c-ce4e-4428-a1ff-96e75fd35bd2",
-   "poiDistanceMeters": 1.7
+   "poiDistanceMeters": 5.25,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686216,
+    135.5017857
+   ]
   },
   {
    "osmId": "node/10613162777",
@@ -448,31 +533,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "food",
-   "x": 15.041,
-   "z": 119.68,
+   "x": 8.157,
+   "z": 120.152,
    "normal": [
-    0.0684,
-    0.9977
+    -0.0684,
+    -0.9977
    ],
    "frontageMeters": 11.66,
-   "buildingGmlId": "bldg_a2444298-d1f0-4ffc-a5d7-510923493985",
-   "poiDistanceMeters": 0.41
-  },
-  {
-   "osmId": "node/2345130990",
-   "name": "味乃家",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -25.236,
-   "z": 116.171,
-   "normal": [
-    -1.0,
-    0.0087
-   ],
-   "frontageMeters": 12.88,
-   "buildingGmlId": "bldg_cfc7cced-fbfa-445d-b9db-fdd4c002d0a3",
-   "poiDistanceMeters": 0.48
+   "buildingGmlId": "bldg_64f68c4b-11f6-45e2-9ea8-364c77d1aaa0",
+   "poiDistanceMeters": 0.41,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679803,
+    135.5013894
+   ]
   },
   {
    "osmId": "node/9582432365",
@@ -488,7 +564,14 @@ export const signage = {
    ],
    "frontageMeters": 13.83,
    "buildingGmlId": "bldg_855dffaa-1263-4a5f-bd07-8ed04eded429",
-   "poiDistanceMeters": 4.38
+   "poiDistanceMeters": 4.38,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688768,
+    135.5016244
+   ]
   },
   {
    "osmId": "node/1671341600",
@@ -504,7 +587,14 @@ export const signage = {
    ],
    "frontageMeters": 11.74,
    "buildingGmlId": "bldg_bc4a46b3-c8b8-4921-b928-b880430f9d0a",
-   "poiDistanceMeters": 4.65
+   "poiDistanceMeters": 4.65,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688634,
+    135.5015017
+   ]
   },
   {
    "osmId": "node/2345132959",
@@ -520,7 +610,14 @@ export const signage = {
    ],
    "frontageMeters": 29.28,
    "buildingGmlId": "bldg_83ec56aa-2338-4b9e-b1e3-c0dd4a1d1ca3",
-   "poiDistanceMeters": 4.09
+   "poiDistanceMeters": 4.09,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668593,
+    135.500678
+   ]
   },
   {
    "osmId": "node/2345132061",
@@ -536,7 +633,14 @@ export const signage = {
    ],
    "frontageMeters": 16.01,
    "buildingGmlId": "bldg_8c47976a-840f-413d-9bd8-fd1dfbcaed85",
-   "poiDistanceMeters": 2.72
+   "poiDistanceMeters": 2.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688089,
+    135.5009127
+   ]
   },
   {
    "osmId": "node/2345130975",
@@ -552,7 +656,14 @@ export const signage = {
    ],
    "frontageMeters": 16.11,
    "buildingGmlId": "bldg_5817627d-5b1d-49c0-b0e7-690952ac1142",
-   "poiDistanceMeters": 3.71
+   "poiDistanceMeters": 3.71,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668058,
+    135.500963
+   ]
   },
   {
    "osmId": "node/14112212032",
@@ -568,23 +679,37 @@ export const signage = {
    ],
    "frontageMeters": 8.41,
    "buildingGmlId": "bldg_9b78b630-ea4d-43cc-b405-32aadf1a1e31",
-   "poiDistanceMeters": 2.63
+   "poiDistanceMeters": 2.63,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679273,
+    135.5012274
+   ]
   },
   {
-   "osmId": "node/2125087226",
-   "name": "薬ヒグチ",
+   "osmId": "node/2345132461",
+   "name": "8b DOLCE",
    "brand": null,
    "palette": null,
-   "category": "medical_supply",
-   "x": -56.366,
-   "z": 73.701,
+   "category": "confectionery",
+   "x": -42.564,
+   "z": 31.588,
    "normal": [
-    -0.0005,
+    0.005,
     1.0
    ],
-   "frontageMeters": 13.82,
-   "buildingGmlId": "bldg_83ec56aa-2338-4b9e-b1e3-c0dd4a1d1ca3",
-   "poiDistanceMeters": 1.03
+   "frontageMeters": 9.74,
+   "buildingGmlId": "bldg_23f218a7-b6c5-4dfc-a904-9f53dac5f742",
+   "poiDistanceMeters": 3.62,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688149,
+    135.5008349
+   ]
   },
   {
    "osmId": "node/10613162778",
@@ -600,7 +725,37 @@ export const signage = {
    ],
    "frontageMeters": 11.5,
    "buildingGmlId": "bldg_64f68c4b-11f6-45e2-9ea8-364c77d1aaa0",
-   "poiDistanceMeters": 1.35
+   "poiDistanceMeters": 1.35,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679533,
+    135.50139
+   ]
+  },
+  {
+   "osmId": "way/222632001",
+   "name": "新世界日本一の串かつ横綱",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 30.995,
+   "z": 116.645,
+   "normal": [
+    -0.9995,
+    0.0304
+   ],
+   "frontageMeters": 25.84,
+   "buildingGmlId": "bldg_ae08b304-3b74-43e1-a5c0-5fec3da90932",
+   "poiDistanceMeters": 3.0,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680164,
+    135.5016713
+   ]
   },
   {
    "osmId": "node/2326904556",
@@ -616,23 +771,37 @@ export const signage = {
    ],
    "frontageMeters": 13.44,
    "buildingGmlId": "bldg_254e7036-424f-4af8-afc7-90c3e8d480a9",
-   "poiDistanceMeters": 3.96
+   "poiDistanceMeters": 3.96,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668087,
+    135.501825
+   ]
   },
   {
-   "osmId": "node/2345132461",
-   "name": "8b DOLCE",
-   "brand": null,
+   "osmId": "node/9582432367",
+   "name": "びっくりドンキー",
+   "brand": "びっくりドンキー",
    "palette": null,
-   "category": "confectionery",
-   "x": -47.282,
-   "z": 31.611,
+   "category": "restaurant",
+   "x": 29.752,
+   "z": 16.269,
    "normal": [
-    0.005,
-    1.0
+    0.0044,
+    -1.0
    ],
-   "frontageMeters": 9.74,
-   "buildingGmlId": "bldg_23f218a7-b6c5-4dfc-a904-9f53dac5f742",
-   "poiDistanceMeters": 3.62
+   "frontageMeters": 26.72,
+   "buildingGmlId": "bldg_855dffaa-1263-4a5f-bd07-8ed04eded429",
+   "poiDistanceMeters": 3.33,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688903,
+    135.5016248
+   ]
   },
   {
    "osmId": "node/2312819520",
@@ -648,7 +817,83 @@ export const signage = {
    ],
    "frontageMeters": 21.77,
    "buildingGmlId": "bldg_ac7ed49d-f313-4ee4-b507-4ad452ea89c1",
-   "poiDistanceMeters": 2.32
+   "poiDistanceMeters": 2.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667938,
+    135.50156
+   ]
+  },
+  {
+   "osmId": "node/2326902971",
+   "name": "割烹かわせ",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 41.248,
+   "z": 113.601,
+   "normal": [
+    0.9991,
+    -0.0414
+   ],
+   "frontageMeters": 13.08,
+   "buildingGmlId": "bldg_7f93e98b-4cd0-4c34-a485-56100f976269",
+   "poiDistanceMeters": 0.05,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668043,
+    135.50175
+   ]
+  },
+  {
+   "osmId": "node/14112212067",
+   "name": "串かつにしき",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 21.503,
+   "z": 125.904,
+   "normal": [
+    0.9995,
+    -0.0332
+   ],
+   "frontageMeters": 21.77,
+   "buildingGmlId": "bldg_188af060-0e80-485a-85f0-a943c25cf98a",
+   "poiDistanceMeters": 1.73,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679316,
+    135.501516
+   ]
+  },
+  {
+   "osmId": "node/10613162779",
+   "name": "無",
+   "brand": null,
+   "palette": null,
+   "category": "clothes",
+   "x": 8.78,
+   "z": 130.035,
+   "normal": [
+    0.0277,
+    0.9996
+   ],
+   "frontageMeters": 10.91,
+   "buildingGmlId": "bldg_822ed09d-01d1-41ba-b986-958e07ebc72b",
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679098,
+    135.5013954
+   ]
   },
   {
    "osmId": "node/4468105395",
@@ -664,39 +909,37 @@ export const signage = {
    ],
    "frontageMeters": 6.24,
    "buildingGmlId": "bldg_9b78b630-ea4d-43cc-b405-32aadf1a1e31",
-   "poiDistanceMeters": 1.72
+   "poiDistanceMeters": 1.72,
+   "signWidth": 4.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679046,
+    135.5012295
+   ]
   },
   {
-   "osmId": "way/222632001",
-   "name": "新世界日本一の串かつ横綱",
+   "osmId": "node/2767176186",
+   "name": "Lord Stow's Bakery",
    "brand": null,
    "palette": null,
-   "category": "restaurant",
-   "x": 31.205,
-   "z": 123.54,
+   "category": "bakery",
+   "x": -48.075,
+   "z": 28.741,
    "normal": [
-    -0.9995,
-    0.0304
+    1.0,
+    -0.0049
    ],
-   "frontageMeters": 25.84,
-   "buildingGmlId": "bldg_ae08b304-3b74-43e1-a5c0-5fec3da90932",
-   "poiDistanceMeters": 3.0
-  },
-  {
-   "osmId": "node/10613162779",
-   "name": "無",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": 15.678,
-   "z": 129.844,
-   "normal": [
-    0.0277,
-    0.9996
-   ],
-   "frontageMeters": 10.91,
-   "buildingGmlId": "bldg_822ed09d-01d1-41ba-b986-958e07ebc72b",
-   "poiDistanceMeters": 1.66
+   "frontageMeters": 4.75,
+   "buildingGmlId": "bldg_1f987142-0572-4544-9529-9a21c0c24447",
+   "poiDistanceMeters": 0.76,
+   "signWidth": 3.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688079,
+    135.5007666
+   ]
   },
   {
    "osmId": "node/2125086879",
@@ -717,7 +960,37 @@ export const signage = {
    ],
    "frontageMeters": 13.96,
    "buildingGmlId": "bldg_77df5e65-77a7-41f2-8c15-5e3793bf149d",
-   "poiDistanceMeters": 2.47
+   "poiDistanceMeters": 2.47,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66838,
+    135.50062
+   ]
+  },
+  {
+   "osmId": "node/2125087226",
+   "name": "薬ヒグチ",
+   "brand": null,
+   "palette": null,
+   "category": "medical_supply",
+   "x": -63.265,
+   "z": 73.697,
+   "normal": [
+    -0.0005,
+    1.0
+   ],
+   "frontageMeters": 13.82,
+   "buildingGmlId": "bldg_83ec56aa-2338-4b9e-b1e3-c0dd4a1d1ca3",
+   "poiDistanceMeters": 1.03,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668412,
+    135.500609
+   ]
   },
   {
    "osmId": "node/1738362660",
@@ -733,23 +1006,37 @@ export const signage = {
    ],
    "frontageMeters": 25.25,
    "buildingGmlId": "bldg_c2481bab-de3d-4885-ac93-4a4468dac9fa",
-   "poiDistanceMeters": 2.7
+   "poiDistanceMeters": 2.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685903,
+    135.5019452
+   ]
   },
   {
-   "osmId": "node/9582432367",
-   "name": "びっくりドンキー",
-   "brand": "びっくりドンキー",
+   "osmId": "node/4682694791",
+   "name": "磯丸水産",
+   "brand": null,
    "palette": null,
-   "category": "restaurant",
-   "x": 36.655,
-   "z": 16.299,
+   "category": "bar",
+   "x": -63.581,
+   "z": 78.829,
    "normal": [
-    0.0044,
+    -0.006,
     -1.0
    ],
-   "frontageMeters": 26.72,
-   "buildingGmlId": "bldg_855dffaa-1263-4a5f-bd07-8ed04eded429",
-   "poiDistanceMeters": 3.33
+   "frontageMeters": 14.79,
+   "buildingGmlId": "bldg_b9fc7be2-2a9a-4a61-a0ef-528fa05f3e0e",
+   "poiDistanceMeters": 2.36,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683352,
+    135.5006057
+   ]
   },
   {
    "osmId": "node/2125085204",
@@ -765,7 +1052,14 @@ export const signage = {
    ],
    "frontageMeters": 9.1,
    "buildingGmlId": "bldg_e935263f-4a82-475d-b230-0909faa5c018",
-   "poiDistanceMeters": 0.44
+   "poiDistanceMeters": 0.44,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668286,
+    135.500614
+   ]
   },
   {
    "osmId": "node/13875865181",
@@ -781,7 +1075,14 @@ export const signage = {
    ],
    "frontageMeters": 12.78,
    "buildingGmlId": "bldg_254e7036-424f-4af8-afc7-90c3e8d480a9",
-   "poiDistanceMeters": 3.08
+   "poiDistanceMeters": 3.08,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680978,
+    135.5018467
+   ]
   },
   {
    "osmId": "node/2546536817",
@@ -797,7 +1098,14 @@ export const signage = {
    ],
    "frontageMeters": 29.28,
    "buildingGmlId": "bldg_83ec56aa-2338-4b9e-b1e3-c0dd4a1d1ca3",
-   "poiDistanceMeters": 3.7
+   "poiDistanceMeters": 3.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668558,
+    135.500612
+   ]
   },
   {
    "osmId": "node/2345130383",
@@ -808,12 +1116,19 @@ export const signage = {
    "x": -54.987,
    "z": 110.833,
    "normal": [
-    0.9996,
-    -0.0265
+    -0.9996,
+    0.0265
    ],
    "frontageMeters": 13.53,
-   "buildingGmlId": "bldg_c8b5b57a-fde5-4c86-9b6a-e8026aba5b72",
-   "poiDistanceMeters": 0.15
+   "buildingGmlId": "bldg_342ddf69-82ee-46a1-ac17-1e1ba1263949",
+   "poiDistanceMeters": 0.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668068,
+    135.500701
+   ]
   },
   {
    "osmId": "node/2361418971",
@@ -829,7 +1144,14 @@ export const signage = {
    ],
    "frontageMeters": 12.38,
    "buildingGmlId": "bldg_85fb03fe-d5f4-4f0d-b662-5f1c0b80ec94",
-   "poiDistanceMeters": 2.94
+   "poiDistanceMeters": 2.94,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667969,
+    135.501758
+   ]
   },
   {
    "osmId": "node/2345132435",
@@ -840,28 +1162,19 @@ export const signage = {
    "x": -57.192,
    "z": 28.334,
    "normal": [
-    0.9998,
-    -0.0202
+    -0.9998,
+    0.0202
    ],
    "frontageMeters": 15.63,
-   "buildingGmlId": "bldg_b64bf000-9dcd-42bc-af79-2acb3651aaeb",
-   "poiDistanceMeters": 2.17
-  },
-  {
-   "osmId": "node/14156768644",
-   "name": "室内烹煮",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 47.087,
-   "z": 16.345,
-   "normal": [
-    0.0044,
-    -1.0
-   ],
-   "frontageMeters": 26.72,
-   "buildingGmlId": "bldg_855dffaa-1263-4a5f-bd07-8ed04eded429",
-   "poiDistanceMeters": 2.06
+   "buildingGmlId": "bldg_e5544ca4-cb61-4b2e-a70d-8aee283a67f5",
+   "poiDistanceMeters": 2.17,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668812,
+    135.500699
+   ]
   },
   {
    "osmId": "node/2326929399",
@@ -877,7 +1190,14 @@ export const signage = {
    ],
    "frontageMeters": 39.82,
    "buildingGmlId": "bldg_21552a83-46b7-4eea-a049-9fe29dbd3cb9",
-   "poiDistanceMeters": 5.54
+   "poiDistanceMeters": 5.54,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686145,
+    135.5021173
+   ]
   },
   {
    "osmId": "node/2312810497",
@@ -893,7 +1213,14 @@ export const signage = {
    ],
    "frontageMeters": 10.75,
    "buildingGmlId": "bldg_66adf2a0-a016-4ca7-aa3a-35d7304f31af",
-   "poiDistanceMeters": 2.74
+   "poiDistanceMeters": 2.74,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678055,
+    135.5012197
+   ]
   },
   {
    "osmId": "node/2326907963",
@@ -909,7 +1236,14 @@ export const signage = {
    ],
    "frontageMeters": 12.22,
    "buildingGmlId": "bldg_14aa9f41-55d3-4370-8370-2b6d02523b41",
-   "poiDistanceMeters": 2.89
+   "poiDistanceMeters": 2.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668083,
+    135.502018
+   ]
   },
   {
    "osmId": "node/2546529779",
@@ -925,7 +1259,14 @@ export const signage = {
    ],
    "frontageMeters": 12.01,
    "buildingGmlId": "bldg_05c2a2e7-e8a0-44ef-8063-6fdf631a8008",
-   "poiDistanceMeters": 0.97
+   "poiDistanceMeters": 0.97,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667955,
+    135.500752
+   ]
   },
   {
    "osmId": "node/2125083243",
@@ -936,12 +1277,19 @@ export const signage = {
    "x": -63.407,
    "z": 110.268,
    "normal": [
-    -1.0,
-    0.0052
+    1.0,
+    -0.0052
    ],
    "frontageMeters": 13.34,
-   "buildingGmlId": "bldg_0c3daf12-6fe9-42a7-85c5-64778854eff8",
-   "poiDistanceMeters": 1.23
+   "buildingGmlId": "bldg_7d118f12-572d-4f9f-ba26-537196e02a53",
+   "poiDistanceMeters": 1.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668073,
+    135.500594
+   ]
   },
   {
    "osmId": "node/2326940021",
@@ -962,7 +1310,14 @@ export const signage = {
    ],
    "frontageMeters": 16.5,
    "buildingGmlId": "bldg_f3e79f73-b62f-48c0-a3f3-dd4849d1a867",
-   "poiDistanceMeters": 1.58
+   "poiDistanceMeters": 1.58,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688406,
+    135.5019977
+   ]
   },
   {
    "osmId": "node/4686240595",
@@ -970,15 +1325,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": -57.394,
-   "z": 18.338,
+   "x": -57.389,
+   "z": 18.569,
    "normal": [
-    0.9998,
-    -0.0202
+    -0.9998,
+    0.0202
    ],
    "frontageMeters": 15.63,
-   "buildingGmlId": "bldg_b64bf000-9dcd-42bc-af79-2acb3651aaeb",
-   "poiDistanceMeters": 2.19
+   "buildingGmlId": "bldg_e5544ca4-cb61-4b2e-a70d-8aee283a67f5",
+   "poiDistanceMeters": 2.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6689021,
+    135.500697
+   ]
   },
   {
    "osmId": "node/12283565901",
@@ -994,39 +1356,37 @@ export const signage = {
    ],
    "frontageMeters": 6.54,
    "buildingGmlId": "bldg_dcea63e3-8116-4f62-bb13-590c3e235894",
-   "poiDistanceMeters": 1.65
+   "poiDistanceMeters": 1.65,
+   "signWidth": 4.38,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678117,
+    135.5009308
+   ]
   },
   {
-   "osmId": "node/2326909849",
-   "name": "たこ八",
-   "brand": null,
+   "osmId": "node/13991531230",
+   "name": "Reebok",
+   "brand": "Reebok",
    "palette": null,
-   "category": "fast_food",
-   "x": 74.658,
-   "z": 91.367,
+   "category": "clothes",
+   "x": -4.921,
+   "z": 146.744,
    "normal": [
-    -0.0009,
-    1.0
+    0.0256,
+    0.9997
    ],
-   "frontageMeters": 3.42,
-   "buildingGmlId": "bldg_daa20e0d-60da-4ee4-8b4f-0f5fcc9ee436",
-   "poiDistanceMeters": 1.26
-  },
-  {
-   "osmId": "node/4682694790",
-   "name": "STEP",
-   "brand": null,
-   "palette": null,
-   "category": "shoes",
-   "x": -66.247,
-   "z": 23.826,
-   "normal": [
-    -0.9999,
-    0.0107
-   ],
-   "frontageMeters": 7.59,
-   "buildingGmlId": "bldg_1910ceab-f4fe-4995-ba10-79dcf616cf77",
-   "poiDistanceMeters": 1.11
+   "frontageMeters": 12.13,
+   "buildingGmlId": "bldg_f68f9153-52ff-45db-8113-bfdaaefa176e",
+   "poiDistanceMeters": 0.19,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667746,
+    135.5012462
+   ]
   },
   {
    "osmId": "node/2326889608",
@@ -1034,15 +1394,91 @@ export const signage = {
    "brand": "眼鏡市場",
    "palette": null,
    "category": "optician",
-   "x": -11.69,
-   "z": 148.252,
+   "x": -4.983,
+   "z": 147.9,
    "normal": [
     -0.0523,
     -0.9986
    ],
    "frontageMeters": 11.81,
    "buildingGmlId": "bldg_6671c52f-3350-4e75-a8a3-2af9c9e56f0e",
-   "poiDistanceMeters": 3.89
+   "poiDistanceMeters": 3.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676988,
+    135.5012478
+   ]
+  },
+  {
+   "osmId": "node/2326909849",
+   "name": "たこ八",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 76.024,
+   "z": 91.368,
+   "normal": [
+    0.0009,
+    -1.0
+   ],
+   "frontageMeters": 3.42,
+   "buildingGmlId": "bldg_daa20e0d-60da-4ee4-8b4f-0f5fcc9ee436",
+   "poiDistanceMeters": 2.19,
+   "signWidth": 2.29,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668233,
+    135.50211
+   ]
+  },
+  {
+   "osmId": "node/2326911192",
+   "name": "割烹錦水",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 68.741,
+   "z": 108.954,
+   "normal": [
+    -1.0,
+    0.0049
+   ],
+   "frontageMeters": 12.04,
+   "buildingGmlId": "bldg_1d3af897-f86b-479c-8504-fa7d91e8fe1c",
+   "poiDistanceMeters": 2.21,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668085,
+    135.502075
+   ]
+  },
+  {
+   "osmId": "node/4682694790",
+   "name": "STEP",
+   "brand": null,
+   "palette": null,
+   "category": "shoes",
+   "x": -66.273,
+   "z": 21.406,
+   "normal": [
+    -0.9999,
+    0.0107
+   ],
+   "frontageMeters": 7.59,
+   "buildingGmlId": "bldg_1910ceab-f4fe-4995-ba10-79dcf616cf77",
+   "poiDistanceMeters": 2.67,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688523,
+    135.5005886
+   ]
   },
   {
    "osmId": "node/10752774805",
@@ -1058,7 +1494,14 @@ export const signage = {
    ],
    "frontageMeters": 7.73,
    "buildingGmlId": "bldg_8cee6021-11a5-4653-8418-f12e6173b4cc",
-   "poiDistanceMeters": 1.8
+   "poiDistanceMeters": 1.8,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687924,
+    135.5021028
+   ]
   },
   {
    "osmId": "node/2312812734",
@@ -1069,60 +1512,19 @@ export const signage = {
    "x": -57.576,
    "z": 127.482,
    "normal": [
-    1.0,
-    -0.005
+    -1.0,
+    0.005
    ],
    "frontageMeters": 12.25,
-   "buildingGmlId": "bldg_97f5b194-54e7-4bb0-b869-83e23abeb0c7",
-   "poiDistanceMeters": 2.46
-  },
-  {
-   "osmId": "node/2326911192",
-   "name": "割烹錦水",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 68.768,
-   "z": 114.331,
-   "normal": [
-    -1.0,
-    0.0049
-   ],
-   "frontageMeters": 12.04,
-   "buildingGmlId": "bldg_1d3af897-f86b-479c-8504-fa7d91e8fe1c",
-   "poiDistanceMeters": 2.21
-  },
-  {
-   "osmId": "node/2312817310",
-   "name": "ブックオフ",
-   "brand": "ブックオフ",
-   "palette": null,
-   "category": "books",
-   "x": 18.164,
-   "z": 151.59,
-   "normal": [
-    -0.0203,
-    -0.9998
-   ],
-   "frontageMeters": 8.62,
-   "buildingGmlId": "bldg_6376bbbe-ffd4-4bce-b524-b2fbc7f2b00c",
-   "poiDistanceMeters": 6.31
-  },
-  {
-   "osmId": "node/14103205570",
-   "name": "たこ焼 十八番",
-   "brand": null,
-   "palette": null,
-   "category": "fast_food",
-   "x": 81.779,
-   "z": 45.542,
-   "normal": [
-    -0.0038,
-    -1.0
-   ],
-   "frontageMeters": 3.48,
-   "buildingGmlId": "bldg_21552a83-46b7-4eea-a049-9fe29dbd3cb9",
-   "poiDistanceMeters": 0.36
+   "buildingGmlId": "bldg_f7238f30-303f-435e-b340-d63ad0a465e1",
+   "poiDistanceMeters": 2.46,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667918,
+    135.500698
+   ]
   },
   {
    "osmId": "node/2326915123",
@@ -1130,15 +1532,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": 82.954,
-   "z": 96.55,
+   "x": 82.543,
+   "z": 96.552,
    "normal": [
     0.0041,
     1.0
    ],
    "frontageMeters": 4.84,
    "buildingGmlId": "bldg_a2fab4b3-1974-41be-ba54-a8422c5180dd",
-   "poiDistanceMeters": 1.25
+   "poiDistanceMeters": 1.32,
+   "signWidth": 3.24,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668208,
+    135.502206
+   ]
   },
   {
    "osmId": "node/2312822735",
@@ -1149,12 +1558,19 @@ export const signage = {
    "x": 42.188,
    "z": 146.449,
    "normal": [
-    0.9996,
-    -0.0291
+    -0.9996,
+    0.0291
    ],
    "frontageMeters": 19.94,
-   "buildingGmlId": "bldg_fd19b2d6-e1ca-410f-be6b-1875af8716f0",
-   "poiDistanceMeters": 0.29
+   "buildingGmlId": "bldg_f55054f6-e539-4144-9452-85e247d87ca9",
+   "poiDistanceMeters": 0.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667747,
+    135.501764
+   ]
   },
   {
    "osmId": "node/2326941132",
@@ -1170,7 +1586,14 @@ export const signage = {
    ],
    "frontageMeters": 16.5,
    "buildingGmlId": "bldg_c0304451-3e37-4be2-b8c2-54f6163e4235",
-   "poiDistanceMeters": 1.54
+   "poiDistanceMeters": 1.54,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688243,
+    135.5021691
+   ]
   },
   {
    "osmId": "node/2326917074",
@@ -1186,7 +1609,14 @@ export const signage = {
    ],
    "frontageMeters": 11.57,
    "buildingGmlId": "bldg_ac0e44c6-946e-4b01-b0be-28435a0311a6",
-   "poiDistanceMeters": 1.99
+   "poiDistanceMeters": 1.99,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668089,
+    135.502192
+   ]
   },
   {
    "osmId": "node/6678259885",
@@ -1202,7 +1632,14 @@ export const signage = {
    ],
    "frontageMeters": 38.85,
    "buildingGmlId": "bldg_cc426d3c-863a-46bc-a89f-43ddb6cfb41b",
-   "poiDistanceMeters": 2.15
+   "poiDistanceMeters": 2.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685079,
+    135.502294
+   ]
   },
   {
    "osmId": "node/2326892734",
@@ -1213,12 +1650,19 @@ export const signage = {
    "x": 11.097,
    "z": 157.333,
    "normal": [
-    -0.0578,
-    -0.9983
+    0.0578,
+    0.9983
    ],
    "frontageMeters": 9.65,
-   "buildingGmlId": "bldg_93723200-0557-4cb0-b0f6-23330705b449",
-   "poiDistanceMeters": 1.91
+   "buildingGmlId": "bldg_6c7a8ed5-ef45-468c-a291-e244496b7e09",
+   "poiDistanceMeters": 1.91,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667666,
+    135.50142
+   ]
   },
   {
    "osmId": "node/1738366672",
@@ -1239,39 +1683,14 @@ export const signage = {
    ],
    "frontageMeters": 13.29,
    "buildingGmlId": "bldg_5bacce63-8b3e-42c0-be9d-91651ff45dc6",
-   "poiDistanceMeters": 1.75
-  },
-  {
-   "osmId": "node/8137176401",
-   "name": "ドトールコーヒーショップ",
-   "brand": "ドトール",
-   "palette": null,
-   "category": "cafe",
-   "x": -4.441,
-   "z": 160.634,
-   "normal": [
-    0.0523,
-    0.9986
-   ],
-   "frontageMeters": 10.7,
-   "buildingGmlId": "bldg_6671c52f-3350-4e75-a8a3-2af9c9e56f0e",
-   "poiDistanceMeters": 2.79
-  },
-  {
-   "osmId": "node/12810810644",
-   "name": "とりすけ",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 70.061,
-   "z": 128.543,
-   "normal": [
-    0.0049,
-    1.0
-   ],
-   "frontageMeters": 8.49,
-   "buildingGmlId": "bldg_d562649a-c881-4bb6-9dbc-b8512b4f511a",
-   "poiDistanceMeters": 2.53
+   "poiDistanceMeters": 1.75,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679086,
+    135.5005857
+   ]
   },
   {
    "osmId": "node/2312809265",
@@ -1284,15 +1703,68 @@ export const signage = {
     "text": "#d8121c"
    },
    "category": "variety_store",
-   "x": 33.251,
-   "z": 156.849,
+   "x": 33.202,
+   "z": 154.429,
    "normal": [
-    0.0203,
-    0.9998
+    0.9998,
+    -0.0202
    ],
-   "frontageMeters": 12.67,
+   "frontageMeters": 18.55,
    "buildingGmlId": "bldg_6376bbbe-ffd4-4bce-b524-b2fbc7f2b00c",
-   "poiDistanceMeters": 2.68
+   "poiDistanceMeters": 4.69,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676362,
+    135.5016423
+   ]
+  },
+  {
+   "osmId": "node/2312825237",
+   "name": "フェローズ",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 45.634,
+   "z": 150.91,
+   "normal": [
+    -0.9988,
+    0.0491
+   ],
+   "frontageMeters": 15.65,
+   "buildingGmlId": "bldg_b3f380da-6498-4794-b5b1-e74f2da266b4",
+   "poiDistanceMeters": 2.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667708,
+    135.50183
+   ]
+  },
+  {
+   "osmId": "node/2326885936",
+   "name": "Sanrio Gift Gate",
+   "brand": null,
+   "palette": null,
+   "category": "variety_store",
+   "x": 0.027,
+   "z": 164.302,
+   "normal": [
+    0.9986,
+    -0.0521
+   ],
+   "frontageMeters": 7.91,
+   "buildingGmlId": "bldg_53667908-2a62-43e5-8c6b-e526e6abf83a",
+   "poiDistanceMeters": 2.98,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675846,
+    135.5012678
+   ]
   },
   {
    "osmId": "node/2312809592",
@@ -1300,15 +1772,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "cafe",
-   "x": 7.34,
-   "z": 164.318,
+   "x": 11.874,
+   "z": 164.062,
    "normal": [
     0.0562,
     0.9984
    ],
    "frontageMeters": 9.63,
    "buildingGmlId": "bldg_93723200-0557-4cb0-b0f6-23330705b449",
-   "poiDistanceMeters": 2.76
+   "poiDistanceMeters": 2.76,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667613,
+    135.501428
+   ]
   },
   {
    "osmId": "node/2326942642",
@@ -1324,7 +1803,14 @@ export const signage = {
    ],
    "frontageMeters": 14.66,
    "buildingGmlId": "bldg_3ccfd314-bb56-4bc6-94b7-c34c092cf84e",
-   "poiDistanceMeters": 2.11
+   "poiDistanceMeters": 2.11,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668847,
+    135.5022648
+   ]
   },
   {
    "osmId": "node/2312835780",
@@ -1340,23 +1826,14 @@ export const signage = {
    ],
    "frontageMeters": 6.05,
    "buildingGmlId": "bldg_cc40b5c0-4dd0-4007-b070-300bfa35d6f9",
-   "poiDistanceMeters": 2.75
-  },
-  {
-   "osmId": "node/9861611012",
-   "name": "サンドラッグ",
-   "brand": "サンドラッグ",
-   "palette": null,
-   "category": "chemist",
-   "x": 11.382,
-   "z": -28.675,
-   "normal": [
-    -1.0,
-    0.0075
-   ],
-   "frontageMeters": 17.33,
-   "buildingGmlId": "bldg_20d649b2-8ed9-4907-8d04-ad66a6952df4",
-   "poiDistanceMeters": 4.78
+   "poiDistanceMeters": 2.75,
+   "signWidth": 4.05,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667934,
+    135.502144
+   ]
   },
   {
    "osmId": "way/221298148",
@@ -1372,44 +1849,14 @@ export const signage = {
    ],
    "frontageMeters": 22.91,
    "buildingGmlId": "bldg_1941a0a6-cc0f-4ca4-944e-0acb31c83ee0",
-   "poiDistanceMeters": 2.9
-  },
-  {
-   "osmId": "node/2326927902",
-   "name": "ファミリーマート",
-   "brand": "FamilyMart",
-   "palette": {
-    "fascia": "#f2efe4",
-    "stripeA": "#33a95c",
-    "stripeB": "#008548",
-    "text": "#005740"
-   },
-   "category": "convenience",
-   "x": 95.523,
-   "z": 43.888,
-   "normal": [
-    -0.0024,
-    -1.0
-   ],
-   "frontageMeters": 35.94,
-   "buildingGmlId": "bldg_cc426d3c-863a-46bc-a89f-43ddb6cfb41b",
-   "poiDistanceMeters": 6.1
-  },
-  {
-   "osmId": "node/2326885936",
-   "name": "Sanrio Gift Gate",
-   "brand": null,
-   "palette": null,
-   "category": "variety_store",
-   "x": 0.204,
-   "z": 167.682,
-   "normal": [
-    0.9986,
-    -0.0521
-   ],
-   "frontageMeters": 7.91,
-   "buildingGmlId": "bldg_53667908-2a62-43e5-8c6b-e526e6abf83a",
-   "poiDistanceMeters": 2.98
+   "poiDistanceMeters": 2.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6677424,
+    135.5019249
+   ]
   },
   {
    "osmId": "way/222632038",
@@ -1425,7 +1872,83 @@ export const signage = {
    ],
    "frontageMeters": 7.39,
    "buildingGmlId": "bldg_96f2193e-3d8f-48eb-9f2e-79f4d359b5db",
-   "poiDistanceMeters": 3.41
+   "poiDistanceMeters": 3.41,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681377,
+    135.5023283
+   ]
+  },
+  {
+   "osmId": "node/10611556394",
+   "name": "PANDORA",
+   "brand": null,
+   "palette": null,
+   "category": "jewelry",
+   "x": 9.31,
+   "z": 168.217,
+   "normal": [
+    -0.0573,
+    -0.9984
+   ],
+   "frontageMeters": 9.64,
+   "buildingGmlId": "bldg_06aba360-3ac9-49e5-9f17-c1900c3ef266",
+   "poiDistanceMeters": 1.78,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675347,
+    135.5014028
+   ]
+  },
+  {
+   "osmId": "node/14112212062",
+   "name": "RESCUE",
+   "brand": null,
+   "palette": null,
+   "category": "repair",
+   "x": 11.746,
+   "z": 168.077,
+   "normal": [
+    0.0573,
+    0.9984
+   ],
+   "frontageMeters": 9.64,
+   "buildingGmlId": "bldg_7b5a96ab-da8d-418c-933d-5724e2657987",
+   "poiDistanceMeters": 1.27,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675634,
+    135.5014275
+   ]
+  },
+  {
+   "osmId": "node/10611556392",
+   "name": "ヴィヴィアンコレクション",
+   "brand": null,
+   "palette": null,
+   "category": "shoes",
+   "x": -2.698,
+   "z": 168.792,
+   "normal": [
+    -0.0533,
+    -0.9986
+   ],
+   "frontageMeters": 10.97,
+   "buildingGmlId": "bldg_5964a37e-2c4e-4363-837d-2e985c52d806",
+   "poiDistanceMeters": 1.33,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675336,
+    135.5012713
+   ]
   },
   {
    "osmId": "way/222588137",
@@ -1441,39 +1964,14 @@ export const signage = {
    ],
    "frontageMeters": 11.66,
    "buildingGmlId": "bldg_689e149e-c88c-465b-8194-879c35c431e9",
-   "poiDistanceMeters": 3.87
-  },
-  {
-   "osmId": "node/10611556394",
-   "name": "PANDORA",
-   "brand": null,
-   "palette": null,
-   "category": "jewelry",
-   "x": 15.608,
-   "z": 167.855,
-   "normal": [
-    -0.0573,
-    -0.9984
-   ],
-   "frontageMeters": 9.64,
-   "buildingGmlId": "bldg_06aba360-3ac9-49e5-9f17-c1900c3ef266",
-   "poiDistanceMeters": 1.78
-  },
-  {
-   "osmId": "node/10611556392",
-   "name": "ヴィヴィアンコレクション",
-   "brand": null,
-   "palette": null,
-   "category": "shoes",
-   "x": -9.587,
-   "z": 169.159,
-   "normal": [
-    -0.0533,
-    -0.9986
-   ],
-   "frontageMeters": 10.97,
-   "buildingGmlId": "bldg_5964a37e-2c4e-4363-837d-2e985c52d806",
-   "poiDistanceMeters": 1.33
+   "poiDistanceMeters": 3.87,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6682434,
+    135.5023235
+   ]
   },
   {
    "osmId": "node/2361419122",
@@ -1489,7 +1987,37 @@ export const signage = {
    ],
    "frontageMeters": 21.15,
    "buildingGmlId": "bldg_bde6b002-162c-4b16-b4b7-38224c0e9771",
-   "poiDistanceMeters": 2.8
+   "poiDistanceMeters": 2.8,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66777,
+    135.502073
+   ]
+  },
+  {
+   "osmId": "node/2312830933",
+   "name": "ひろの一本釣り",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 66.947,
+   "z": 145.87,
+   "normal": [
+    0.9992,
+    -0.0395
+   ],
+   "frontageMeters": 22.91,
+   "buildingGmlId": "bldg_6661c397-41d4-4b45-96f9-3ab453c71791",
+   "poiDistanceMeters": 3.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667751,
+    135.501996
+   ]
   },
   {
    "osmId": "node/2345133348",
@@ -1510,7 +2038,14 @@ export const signage = {
    ],
    "frontageMeters": 19.6,
    "buildingGmlId": "bldg_8a1583f8-f560-4137-9938-b49420c3515f",
-   "poiDistanceMeters": 3.89
+   "poiDistanceMeters": 3.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669321,
+    135.501697
+   ]
   },
   {
    "osmId": "node/2332908730",
@@ -1518,52 +2053,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 98.127,
-   "z": 105.845,
+   "x": 98.042,
+   "z": 103.126,
    "normal": [
     -0.9995,
     0.031
    ],
    "frontageMeters": 6.68,
    "buildingGmlId": "bldg_73a9ac6f-7f36-4a29-9011-dd811b29bc70",
-   "poiDistanceMeters": 2.03
-  },
-  {
-   "osmId": "node/1863997919",
-   "name": "ローソン",
-   "brand": "LAWSON",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#7cc5ea",
-    "stripeB": "#0072bc",
-    "text": "#0072bc"
-   },
-   "category": "convenience",
-   "x": -53.125,
-   "z": -21.775,
-   "normal": [
-    0.9999,
-    -0.0124
-   ],
-   "frontageMeters": 20.81,
-   "buildingGmlId": "bldg_e95a0f5f-11e1-46f8-b5da-37619d297fc4",
-   "poiDistanceMeters": 6.07
-  },
-  {
-   "osmId": "node/2326883004",
-   "name": "晴屋",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -18.889,
-   "z": 172.907,
-   "normal": [
-    0.9998,
-    -0.0185
-   ],
-   "frontageMeters": 5.96,
-   "buildingGmlId": "bldg_d54ff01e-4688-4250-bb00-cd874bf6a2d3",
-   "poiDistanceMeters": 2.63
+   "poiDistanceMeters": 2.03,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668138,
+    135.502393
+   ]
   },
   {
    "osmId": "node/12111667212",
@@ -1579,7 +2084,14 @@ export const signage = {
    ],
    "frontageMeters": 35.94,
    "buildingGmlId": "bldg_cc426d3c-863a-46bc-a89f-43ddb6cfb41b",
-   "poiDistanceMeters": 4.91
+   "poiDistanceMeters": 4.91,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686273,
+    135.5024235
+   ]
   },
   {
    "osmId": "node/5292260122",
@@ -1595,23 +2107,14 @@ export const signage = {
    ],
    "frontageMeters": 21.82,
    "buildingGmlId": "bldg_6b39f217-6938-46f4-be4f-b63dadaf6e73",
-   "poiDistanceMeters": 5.66
-  },
-  {
-   "osmId": "node/4014274291",
-   "name": "松坂牛焼肉",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 77.036,
-   "z": 142.268,
-   "normal": [
-    -0.9989,
-    0.0468
-   ],
-   "frontageMeters": 14.66,
-   "buildingGmlId": "bldg_19f35767-af32-4343-bce9-bbfca8a303c3",
-   "poiDistanceMeters": 3.77
+   "poiDistanceMeters": 5.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693379,
+    135.5010977
+   ]
   },
   {
    "osmId": "node/5667263621",
@@ -1627,39 +2130,65 @@ export const signage = {
    ],
    "frontageMeters": 20.73,
    "buildingGmlId": "bldg_90585470-1c85-41a2-b1d1-08c7e7456fc0",
-   "poiDistanceMeters": 3.71
+   "poiDistanceMeters": 3.71,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692994,
+    135.501879
+   ]
   },
   {
-   "osmId": "node/2312830933",
-   "name": "ひろの一本釣り",
+   "osmId": "node/2326883004",
+   "name": "晴屋",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 67.22,
-   "z": 152.763,
+   "x": -18.874,
+   "z": 173.746,
    "normal": [
-    0.9992,
-    -0.0395
+    0.9998,
+    -0.0185
    ],
-   "frontageMeters": 22.91,
-   "buildingGmlId": "bldg_6661c397-41d4-4b45-96f9-3ab453c71791",
-   "poiDistanceMeters": 3.23
+   "frontageMeters": 5.96,
+   "buildingGmlId": "bldg_d54ff01e-4688-4250-bb00-cd874bf6a2d3",
+   "poiDistanceMeters": 2.76,
+   "signWidth": 3.99,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667508,
+    135.501065
+   ]
   },
   {
-   "osmId": "node/10611556393",
-   "name": "リラ",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": -2.926,
-   "z": 177.181,
+   "osmId": "node/14112212080",
+   "name": "ダイコクドラッグ",
+   "brand": "ダイコクドラッグ",
+   "palette": {
+    "fascia": "#ffffff",
+    "stripeA": "#0058a8",
+    "stripeB": "#e60012",
+    "text": "#0058a8"
+   },
+   "category": "chemist",
+   "x": -5.517,
+   "z": 177.273,
    "normal": [
     0.0354,
     0.9994
    ],
    "frontageMeters": 9.7,
    "buildingGmlId": "bldg_5964a37e-2c4e-4363-837d-2e985c52d806",
-   "poiDistanceMeters": 1.93
+   "poiDistanceMeters": 1.4,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6674817,
+    135.5012392
+   ]
   },
   {
    "osmId": "node/12283565702",
@@ -1675,7 +2204,14 @@ export const signage = {
    ],
    "frontageMeters": 21.03,
    "buildingGmlId": "bldg_e95a0f5f-11e1-46f8-b5da-37619d297fc4",
-   "poiDistanceMeters": 3.76
+   "poiDistanceMeters": 3.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692361,
+    135.5006215
+   ]
   },
   {
    "osmId": "node/14156913607",
@@ -1691,7 +2227,14 @@ export const signage = {
    ],
    "frontageMeters": 17.76,
    "buildingGmlId": "bldg_6f1f6562-51c7-4291-98c1-e664ae0b8dc5",
-   "poiDistanceMeters": 1.54
+   "poiDistanceMeters": 1.54,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667531,
+    135.5018285
+   ]
   },
   {
    "osmId": "node/14156492773",
@@ -1707,7 +2250,14 @@ export const signage = {
    ],
    "frontageMeters": 35.94,
    "buildingGmlId": "bldg_cc426d3c-863a-46bc-a89f-43ddb6cfb41b",
-   "poiDistanceMeters": 3.81
+   "poiDistanceMeters": 3.81,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686374,
+    135.5025098
+   ]
   },
   {
    "osmId": "node/1738357010",
@@ -1728,7 +2278,14 @@ export const signage = {
    ],
    "frontageMeters": 28.81,
    "buildingGmlId": "bldg_ee83e0d9-4ba0-4a72-bec8-c77447ef2a8e",
-   "poiDistanceMeters": 4.48
+   "poiDistanceMeters": 4.48,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695143,
+    135.5011574
+   ]
   },
   {
    "osmId": "way/222632009",
@@ -1744,7 +2301,14 @@ export const signage = {
    ],
    "frontageMeters": 8.23,
    "buildingGmlId": "bldg_73a9ac6f-7f36-4a29-9011-dd811b29bc70",
-   "poiDistanceMeters": 2.1
+   "poiDistanceMeters": 2.1,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681386,
+    135.5024734
+   ]
   },
   {
    "osmId": "node/5044592551",
@@ -1765,28 +2329,14 @@ export const signage = {
    ],
    "frontageMeters": 11.03,
    "buildingGmlId": "bldg_1fdc3839-d998-4821-a562-45728b47b225",
-   "poiDistanceMeters": 2.34
-  },
-  {
-   "osmId": "node/14112212025",
-   "name": "ダイコクドラッグ",
-   "brand": "ダイコクドラッグ",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#0058a8",
-    "stripeB": "#e60012",
-    "text": "#0058a8"
-   },
-   "category": "chemist",
-   "x": 11.519,
-   "z": -45.722,
-   "normal": [
-    0.0225,
-    0.9997
-   ],
-   "frontageMeters": 13.92,
-   "buildingGmlId": "bldg_992fac86-aa37-4398-a10e-6850c9cac9f9",
-   "poiDistanceMeters": 1.67
+   "poiDistanceMeters": 2.34,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6684225,
+    135.5000465
+   ]
   },
   {
    "osmId": "node/2332906633",
@@ -1802,23 +2352,14 @@ export const signage = {
    ],
    "frontageMeters": 9.42,
    "buildingGmlId": "bldg_19f35767-af32-4343-bce9-bbfca8a303c3",
-   "poiDistanceMeters": 3.17
-  },
-  {
-   "osmId": "node/10613162769",
-   "name": "WEGO",
-   "brand": "WEGO",
-   "palette": null,
-   "category": "clothes",
-   "x": -21.877,
-   "z": -45.286,
-   "normal": [
-    -0.0157,
-    0.9999
-   ],
-   "frontageMeters": 28.81,
-   "buildingGmlId": "bldg_ee83e0d9-4ba0-4a72-bec8-c77447ef2a8e",
-   "poiDistanceMeters": 6.09
+   "poiDistanceMeters": 3.17,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667731,
+    135.502184
+   ]
   },
   {
    "osmId": "node/6817354606",
@@ -1834,7 +2375,14 @@ export const signage = {
    ],
    "frontageMeters": 7.81,
    "buildingGmlId": "bldg_5d3053f7-588c-4b92-882e-25f073cdc5cc",
-   "poiDistanceMeters": 1.46
+   "poiDistanceMeters": 1.46,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686399,
+    135.500055
+   ]
   },
   {
    "osmId": "node/10611556396",
@@ -1842,15 +2390,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bag",
-   "x": -1.338,
-   "z": 185.1,
+   "x": -1.535,
+   "z": 185.101,
    "normal": [
     -0.0014,
     -1.0
    ],
    "frontageMeters": 11.63,
    "buildingGmlId": "bldg_8490ff2f-c6c1-4ae1-936d-4ba71bf44d87",
-   "poiDistanceMeters": 1.22
+   "poiDistanceMeters": 1.24,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673875,
+    135.5012854
+   ]
   },
   {
    "osmId": "node/5688385421",
@@ -1858,15 +2413,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "cosmetics",
-   "x": -110.353,
-   "z": 31.748,
+   "x": -110.354,
+   "z": 31.508,
    "normal": [
     1.0,
     -0.0039
    ],
    "frontageMeters": 6.42,
    "buildingGmlId": "bldg_1243bae6-8822-4bb0-8089-f5ac870bc74d",
-   "poiDistanceMeters": 0.8
+   "poiDistanceMeters": 0.84,
+   "signWidth": 4.3,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687808,
+    135.5000859
+   ]
   },
   {
    "osmId": "node/4853437322",
@@ -1882,23 +2444,37 @@ export const signage = {
    ],
    "frontageMeters": 7.67,
    "buildingGmlId": "bldg_69381567-48c9-40b7-a6d3-478623f7e2f6",
-   "poiDistanceMeters": 1.74
+   "poiDistanceMeters": 1.74,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6694965,
+    135.5015898
+   ]
   },
   {
-   "osmId": "node/6718124090",
-   "name": "Aburiya, Dotonbori Midosuji AUCE Yakiniku",
+   "osmId": "node/2332908861",
+   "name": "松坂牛焼肉",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -65.819,
-   "z": -28.982,
+   "x": 112.218,
+   "z": 105.315,
    "normal": [
-    -1.0,
-    -0.006
+    -0.9999,
+    0.0169
    ],
-   "frontageMeters": 21.03,
-   "buildingGmlId": "bldg_e95a0f5f-11e1-46f8-b5da-37619d297fc4",
-   "poiDistanceMeters": 6.67
+   "frontageMeters": 10.0,
+   "buildingGmlId": "bldg_de1cd4fb-59d1-4706-a1ad-365d199064d2",
+   "poiDistanceMeters": 1.95,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668118,
+    135.502547
+   ]
   },
   {
    "osmId": "node/5585814921",
@@ -1906,15 +2482,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 112.278,
-   "z": 31.433,
+   "x": 113.511,
+   "z": 32.606,
    "normal": [
-    1.0,
-    -0.0049
+    -0.0283,
+    0.9996
    ],
-   "frontageMeters": 16.75,
-   "buildingGmlId": "bldg_be4312ff-a1b3-4980-90ad-586c19f7ee5f",
-   "poiDistanceMeters": 0.81
+   "frontageMeters": 3.01,
+   "buildingGmlId": "bldg_7bf9b698-3d4c-4fb0-9e5e-08acc5a4a734",
+   "poiDistanceMeters": 1.25,
+   "signWidth": 2.02,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687837,
+    135.5025352
+   ]
   },
   {
    "osmId": "node/4686240596",
@@ -1930,76 +2513,37 @@ export const signage = {
    ],
    "frontageMeters": 12.49,
    "buildingGmlId": "bldg_e95a0f5f-11e1-46f8-b5da-37619d297fc4",
-   "poiDistanceMeters": 2.55
+   "poiDistanceMeters": 2.55,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693604,
+    135.5006324
+   ]
   },
   {
-   "osmId": "node/5359091981",
-   "name": "無印良品",
-   "brand": "無印良品",
-   "palette": null,
-   "category": "variety_store",
-   "x": 5.549,
-   "z": 190.621,
-   "normal": [
-    0.005,
-    1.0
-   ],
-   "frontageMeters": 5.08,
-   "buildingGmlId": "bldg_f7b27726-11e9-4848-92a2-7879b0483bbc",
-   "poiDistanceMeters": 9.06
-  },
-  {
-   "osmId": "node/2345134760",
-   "name": "サイゼリヤ",
-   "brand": "サイゼリヤ",
-   "palette": {
-    "fascia": "#a6192e",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "restaurant",
-   "x": -3.466,
-   "z": -54.002,
-   "normal": [
-    0.9989,
-    0.0466
-   ],
-   "frontageMeters": 17.86,
-   "buildingGmlId": "bldg_ee83e0d9-4ba0-4a72-bec8-c77447ef2a8e",
-   "poiDistanceMeters": 5.3
-  },
-  {
-   "osmId": "node/14112212058",
-   "name": "LIB",
-   "brand": null,
-   "palette": null,
-   "category": "bag",
-   "x": -8.767,
-   "z": 191.325,
-   "normal": [
-    -0.015,
-    0.9999
-   ],
-   "frontageMeters": 11.7,
-   "buildingGmlId": "bldg_8490ff2f-c6c1-4ae1-936d-4ba71bf44d87",
-   "poiDistanceMeters": 10.59
-  },
-  {
-   "osmId": "node/5015497825",
-   "name": "わさび",
+   "osmId": "node/2326950078",
+   "name": "廻る元禄寿司",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 119.32,
-   "z": 99.045,
+   "x": 115.257,
+   "z": 26.4,
    "normal": [
-    -0.0049,
-    -1.0
+    1.0,
+    -0.0055
    ],
-   "frontageMeters": 4.99,
-   "buildingGmlId": "bldg_5cbb3233-2334-4f4e-8a79-eba02d917090",
-   "poiDistanceMeters": 0.99
+   "frontageMeters": 16.85,
+   "buildingGmlId": "bldg_7bf9b698-3d4c-4fb0-9e5e-08acc5a4a734",
+   "poiDistanceMeters": 0.63,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668829,
+    135.502552
+   ]
   },
   {
    "osmId": "node/2332909994",
@@ -2015,71 +2559,14 @@ export const signage = {
    ],
    "frontageMeters": 10.0,
    "buildingGmlId": "bldg_5cbb3233-2334-4f4e-8a79-eba02d917090",
-   "poiDistanceMeters": 2.15
-  },
-  {
-   "osmId": "node/2312808498",
-   "name": "チュチュアンナ",
-   "brand": "チュチュアンナ",
-   "palette": null,
-   "category": "clothes",
-   "x": 14.971,
-   "z": 191.488,
-   "normal": [
-    -0.0193,
-    0.9998
-   ],
-   "frontageMeters": 15.57,
-   "buildingGmlId": "bldg_72b70cb9-5cc8-40fe-be25-d34ca9767181",
-   "poiDistanceMeters": 2.26
-  },
-  {
-   "osmId": "node/14112212019",
-   "name": "THE SECOND BASE",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": -16.977,
-   "z": 191.365,
-   "normal": [
-    -0.0255,
-    0.9997
-   ],
-   "frontageMeters": 8.22,
-   "buildingGmlId": "bldg_2be9bfba-d072-4274-a9f2-e5a732e18268",
-   "poiDistanceMeters": 11.26
-  },
-  {
-   "osmId": "node/14112212056",
-   "name": "久世福商店",
-   "brand": null,
-   "palette": null,
-   "category": "supermarket",
-   "x": -24.529,
-   "z": 191.173,
-   "normal": [
-    -0.0255,
-    0.9997
-   ],
-   "frontageMeters": 8.22,
-   "buildingGmlId": "bldg_2be9bfba-d072-4274-a9f2-e5a732e18268",
-   "poiDistanceMeters": 10.97
-  },
-  {
-   "osmId": "node/2326950078",
-   "name": "廻る元禄寿司",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 115.219,
-   "z": 19.501,
-   "normal": [
-    1.0,
-    -0.0055
-   ],
-   "frontageMeters": 16.85,
-   "buildingGmlId": "bldg_7bf9b698-3d4c-4fb0-9e5e-08acc5a4a734",
-   "poiDistanceMeters": 0.63
+   "poiDistanceMeters": 2.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668119,
+    135.502613
+   ]
   },
   {
    "osmId": "node/2350958937",
@@ -2095,7 +2582,14 @@ export const signage = {
    ],
    "frontageMeters": 37.51,
    "buildingGmlId": "bldg_d589d364-22d5-4c9c-85c3-4416c222ec92",
-   "poiDistanceMeters": 2.2
+   "poiDistanceMeters": 2.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669528,
+    135.501686
+   ]
   },
   {
    "osmId": "node/2345133965",
@@ -2111,23 +2605,37 @@ export const signage = {
    ],
    "frontageMeters": 13.67,
    "buildingGmlId": "bldg_eff919e5-aa90-4f6c-aa5f-09d49d9aafcc",
-   "poiDistanceMeters": 1.8
+   "poiDistanceMeters": 1.8,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695942,
+    135.5014043
+   ]
   },
   {
-   "osmId": "node/14112212053",
-   "name": "Lattice",
-   "brand": null,
+   "osmId": "node/10891521473",
+   "name": "焼肉ライク",
+   "brand": "焼肉ライク",
    "palette": null,
-   "category": "fashion_accessories",
-   "x": -30.447,
-   "z": 190.988,
+   "category": "restaurant",
+   "x": -110.711,
+   "z": 130.895,
    "normal": [
-    0.005,
-    1.0
+    1.0,
+    0.0095
    ],
-   "frontageMeters": 5.24,
-   "buildingGmlId": "bldg_1506a462-756d-43d3-ab12-f12648876307",
-   "poiDistanceMeters": 11.92
+   "frontageMeters": 9.11,
+   "buildingGmlId": "bldg_43eb0c13-cdb5-4865-ae3b-4da7e351c66a",
+   "poiDistanceMeters": 1.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678763,
+    135.5000881
+   ]
   },
   {
    "osmId": "node/2326947232",
@@ -2143,7 +2651,14 @@ export const signage = {
    ],
    "frontageMeters": 6.0,
    "buildingGmlId": "bldg_403dcb8c-61f9-4943-b2d3-337d6f026b98",
-   "poiDistanceMeters": 1.8
+   "poiDistanceMeters": 1.8,
+   "signWidth": 4.02,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687886,
+    135.5026345
+   ]
   },
   {
    "osmId": "node/2326944930",
@@ -2159,23 +2674,14 @@ export const signage = {
    ],
    "frontageMeters": 26.29,
    "buildingGmlId": "bldg_cc426d3c-863a-46bc-a89f-43ddb6cfb41b",
-   "poiDistanceMeters": 4.05
-  },
-  {
-   "osmId": "node/10891521473",
-   "name": "焼肉ライク",
-   "brand": "焼肉ライク",
-   "palette": null,
-   "category": "restaurant",
-   "x": -110.722,
-   "z": 132.098,
-   "normal": [
-    1.0,
-    0.0095
-   ],
-   "frontageMeters": 9.11,
-   "buildingGmlId": "bldg_43eb0c13-cdb5-4865-ae3b-4da7e351c66a",
-   "poiDistanceMeters": 0.23
+   "poiDistanceMeters": 4.05,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668621,
+    135.502631
+   ]
   },
   {
    "osmId": "node/2332905902",
@@ -2183,47 +2689,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 77.79,
-   "z": 170.248,
+   "x": 77.835,
+   "z": 171.411,
    "normal": [
     0.9993,
     -0.0382
    ],
    "frontageMeters": 6.5,
    "buildingGmlId": "bldg_1aa093bf-0e1e-4dd0-9398-99070b0911b4",
-   "poiDistanceMeters": 4.09
-  },
-  {
-   "osmId": "node/2312836108",
-   "name": "夫婦善哉",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 106.341,
-   "z": 142.009,
-   "normal": [
-    0.9993,
-    -0.0371
-   ],
-   "frontageMeters": 7.75,
-   "buildingGmlId": "bldg_c4d4a538-2228-4938-8fa9-e4f6f938cac6",
-   "poiDistanceMeters": 5.82
-  },
-  {
-   "osmId": "node/14112212052",
-   "name": "宝くじ",
-   "brand": "宝くじ",
-   "palette": null,
-   "category": "lottery",
-   "x": -44.932,
-   "z": 190.708,
-   "normal": [
-    -1.0,
-    0.006
-   ],
-   "frontageMeters": 5.77,
-   "buildingGmlId": "bldg_549f907b-2904-4e84-a970-13b766574af7",
-   "poiDistanceMeters": 12.29
+   "poiDistanceMeters": 4.25,
+   "signWidth": 4.36,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667531,
+    135.502105
+   ]
   },
   {
    "osmId": "node/2332911579",
@@ -2239,7 +2720,60 @@ export const signage = {
    ],
    "frontageMeters": 34.34,
    "buildingGmlId": "bldg_35bcd1a2-e25c-4f8b-a7de-c32ccd7da633",
-   "poiDistanceMeters": 3.0
+   "poiDistanceMeters": 3.0,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66823,
+    135.502693
+   ]
+  },
+  {
+   "osmId": "node/2332907281",
+   "name": "割烹浅草",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 108.47,
+   "z": 141.517,
+   "normal": [
+    0.0484,
+    0.9988
+   ],
+   "frontageMeters": 5.75,
+   "buildingGmlId": "bldg_c4d4a538-2228-4938-8fa9-e4f6f938cac6",
+   "poiDistanceMeters": 3.04,
+   "signWidth": 3.85,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667817,
+    135.502473
+   ]
+  },
+  {
+   "osmId": "node/2345134445",
+   "name": "Lush",
+   "brand": "Lush",
+   "palette": null,
+   "category": "cosmetics",
+   "x": 9.969,
+   "z": -61.603,
+   "normal": [
+    -0.008,
+    1.0
+   ],
+   "frontageMeters": 19.23,
+   "buildingGmlId": "bldg_91ce1b36-b134-4def-bdf5-ed78a1e948cb",
+   "poiDistanceMeters": 1.3,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669634,
+    135.501409
+   ]
   },
   {
    "osmId": "node/3523016537",
@@ -2255,23 +2789,14 @@ export const signage = {
    ],
    "frontageMeters": 5.73,
    "buildingGmlId": "bldg_26aea7d1-9827-4bf8-b74f-a482b8139da7",
-   "poiDistanceMeters": 2.06
-  },
-  {
-   "osmId": "node/2345134445",
-   "name": "Lush",
-   "brand": "Lush",
-   "palette": null,
-   "category": "cosmetics",
-   "x": 16.868,
-   "z": -61.548,
-   "normal": [
-    -0.008,
-    1.0
-   ],
-   "frontageMeters": 19.23,
-   "buildingGmlId": "bldg_91ce1b36-b134-4def-bdf5-ed78a1e948cb",
-   "poiDistanceMeters": 1.3
+   "poiDistanceMeters": 2.06,
+   "signWidth": 3.84,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686511,
+    135.5027098
+   ]
   },
   {
    "osmId": "node/2332899152",
@@ -2287,7 +2812,14 @@ export const signage = {
    ],
    "frontageMeters": 16.21,
    "buildingGmlId": "bldg_2d63b5d5-3e09-45b0-aa48-0978218ac100",
-   "poiDistanceMeters": 4.72
+   "poiDistanceMeters": 4.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673756,
+    135.5020209
+   ]
   },
   {
    "osmId": "node/2326949122",
@@ -2303,7 +2835,14 @@ export const signage = {
    ],
    "frontageMeters": 3.25,
    "buildingGmlId": "bldg_685b3c9f-0506-4aa4-ae36-2b233053ed5c",
-   "poiDistanceMeters": 1.46
+   "poiDistanceMeters": 1.46,
+   "signWidth": 2.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668785,
+    135.502689
+   ]
   },
   {
    "osmId": "way/222964052",
@@ -2319,7 +2858,14 @@ export const signage = {
    ],
    "frontageMeters": 25.45,
    "buildingGmlId": "bldg_26aea7d1-9827-4bf8-b74f-a482b8139da7",
-   "poiDistanceMeters": 2.92
+   "poiDistanceMeters": 2.92,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685571,
+    135.5027123
+   ]
   },
   {
    "osmId": "node/2332910684",
@@ -2335,28 +2881,14 @@ export const signage = {
    ],
    "frontageMeters": 10.0,
    "buildingGmlId": "bldg_5b90f310-4c23-4e3c-a08d-801ee24f676e",
-   "poiDistanceMeters": 0.42
-  },
-  {
-   "osmId": "node/1738357006",
-   "name": "マクドナルド",
-   "brand": "マクドナルド",
-   "palette": {
-    "fascia": "#d8232a",
-    "stripeA": "#ffc72c",
-    "stripeB": "#ffc72c",
-    "text": "#ffc72c"
-   },
-   "category": "fast_food",
-   "x": -18.789,
-   "z": -63.891,
-   "normal": [
-    -0.0077,
-    1.0
-   ],
-   "frontageMeters": 27.2,
-   "buildingGmlId": "bldg_fa021df6-6040-4cd5-8773-63d12e3ccf27",
-   "poiDistanceMeters": 2.59
+   "poiDistanceMeters": 0.42,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668123,
+    135.502702
+   ]
   },
   {
    "osmId": "node/6349122686",
@@ -2372,7 +2904,14 @@ export const signage = {
    ],
    "frontageMeters": 13.31,
    "buildingGmlId": "bldg_7d353fa3-c5b0-4867-a331-a8b083dec58e",
-   "poiDistanceMeters": 1.23
+   "poiDistanceMeters": 1.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681964,
+    135.4998539
+   ]
   },
   {
    "osmId": "node/2345134763",
@@ -2393,7 +2932,37 @@ export const signage = {
    ],
    "frontageMeters": 19.43,
    "buildingGmlId": "bldg_711d3b15-de26-4d47-a8a3-5d0e1f7e5d8d",
-   "poiDistanceMeters": 2.52
+   "poiDistanceMeters": 2.52,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669679,
+    135.501396
+   ]
+  },
+  {
+   "osmId": "node/2332906425",
+   "name": "ふじい",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 97.233,
+   "z": 163.365,
+   "normal": [
+    0.0536,
+    0.9986
+   ],
+   "frontageMeters": 5.87,
+   "buildingGmlId": "bldg_37d62b24-3603-446a-9233-ed791fb0462b",
+   "poiDistanceMeters": 0.96,
+   "signWidth": 3.94,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667597,
+    135.502372
+   ]
   },
   {
    "osmId": "node/6349122188",
@@ -2409,7 +2978,14 @@ export const signage = {
    ],
    "frontageMeters": 8.38,
    "buildingGmlId": "bldg_b36fb1fe-d0a4-4131-abcc-5569661c01e4",
-   "poiDistanceMeters": 2.12
+   "poiDistanceMeters": 2.12,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675642,
+    135.5023475
+   ]
   },
   {
    "osmId": "node/9237761341",
@@ -2425,23 +3001,37 @@ export const signage = {
    ],
    "frontageMeters": 21.26,
    "buildingGmlId": "bldg_b3f857b4-f864-4e55-a437-fcd044793a73",
-   "poiDistanceMeters": 1.46
+   "poiDistanceMeters": 1.46,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693762,
+    135.5022946
+   ]
   },
   {
-   "osmId": "node/2332906425",
-   "name": "ふじい",
+   "osmId": "node/2332911726",
+   "name": "コスコス",
    "brand": null,
    "palette": null,
-   "category": "fast_food",
-   "x": 98.949,
-   "z": 163.272,
+   "category": "restaurant",
+   "x": 133.123,
+   "z": 105.513,
    "normal": [
-    -0.0536,
-    -0.9986
+    -1.0,
+    0.0049
    ],
-   "frontageMeters": 5.87,
-   "buildingGmlId": "bldg_b36fb1fe-d0a4-4131-abcc-5569661c01e4",
-   "poiDistanceMeters": 0.23
+   "frontageMeters": 10.0,
+   "buildingGmlId": "bldg_34a31f54-ff37-4003-b124-3024a5a3bc04",
+   "poiDistanceMeters": 1.92,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668116,
+    135.502775
+   ]
   },
   {
    "osmId": "node/4230170692",
@@ -2457,7 +3047,14 @@ export const signage = {
    ],
    "frontageMeters": 23.29,
    "buildingGmlId": "bldg_85c14406-5eae-4678-a80b-fa9cc1f14dcc",
-   "poiDistanceMeters": 3.21
+   "poiDistanceMeters": 3.21,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695434,
+    135.5019865
+   ]
   },
   {
    "osmId": "node/13075181902",
@@ -2465,15 +3062,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "jewelry",
-   "x": 13.993,
-   "z": -70.582,
+   "x": 7.093,
+   "z": -70.635,
    "normal": [
     0.0077,
     -1.0
    ],
    "frontageMeters": 19.64,
    "buildingGmlId": "bldg_711d3b15-de26-4d47-a8a3-5d0e1f7e5d8d",
-   "poiDistanceMeters": 2.0
+   "poiDistanceMeters": 2.0,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6696857,
+    135.5013773
+   ]
+  },
+  {
+   "osmId": "node/14124476797",
+   "name": "ligicä",
+   "brand": null,
+   "palette": null,
+   "category": "jewelry",
+   "x": 7.286,
+   "z": -70.633,
+   "normal": [
+    -0.0077,
+    1.0
+   ],
+   "frontageMeters": 19.64,
+   "buildingGmlId": "bldg_05785215-b10c-434c-99b8-a700f76f8adc",
+   "poiDistanceMeters": 1.4,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697163,
+    135.5013797
+   ]
   },
   {
    "osmId": "way/222964053",
@@ -2489,7 +3116,14 @@ export const signage = {
    ],
    "frontageMeters": 17.73,
    "buildingGmlId": "bldg_d504669e-4b1d-438e-9c44-5a521f3cdea3",
-   "poiDistanceMeters": 4.2
+   "poiDistanceMeters": 4.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685641,
+    135.5028856
+   ]
   },
   {
    "osmId": "node/2332912003",
@@ -2505,7 +3139,14 @@ export const signage = {
    ],
    "frontageMeters": 31.15,
    "buildingGmlId": "bldg_32a102c8-9e8a-4379-84b4-c8ea2fed4edf",
-   "poiDistanceMeters": 2.36
+   "poiDistanceMeters": 2.36,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66822,
+    135.502817
+   ]
   },
   {
    "osmId": "node/2332905196",
@@ -2521,7 +3162,37 @@ export const signage = {
    ],
    "frontageMeters": 4.69,
    "buildingGmlId": "bldg_fd9174c8-71c1-489e-a602-92accadfe76e",
-   "poiDistanceMeters": 2.24
+   "poiDistanceMeters": 2.24,
+   "signWidth": 3.15,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667398,
+    135.50224
+   ]
+  },
+  {
+   "osmId": "node/2345134863",
+   "name": "心斎橋ミツヤ",
+   "brand": null,
+   "palette": null,
+   "category": "cafe",
+   "x": 10.744,
+   "z": -74.07,
+   "normal": [
+    -0.0132,
+    0.9999
+   ],
+   "frontageMeters": 27.46,
+   "buildingGmlId": "bldg_fc4e8d81-ae3d-4f37-9d4f-37c39142094b",
+   "poiDistanceMeters": 1.76,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697505,
+    135.5014176
+   ]
   },
   {
    "osmId": "node/14156492774",
@@ -2537,23 +3208,14 @@ export const signage = {
    ],
    "frontageMeters": 15.98,
    "buildingGmlId": "bldg_c4e9b249-ba75-46c2-97ee-a5e058b1fdbc",
-   "poiDistanceMeters": 3.09
-  },
-  {
-   "osmId": "node/2345134863",
-   "name": "心斎橋ミツヤ",
-   "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": 24.543,
-   "z": -73.888,
-   "normal": [
-    0.0132,
-    -0.9999
-   ],
-   "frontageMeters": 27.46,
-   "buildingGmlId": "bldg_2de00e94-da2b-43f6-851e-31ccd3170afa",
-   "poiDistanceMeters": 1.76
+   "poiDistanceMeters": 3.09,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688009,
+    135.5028285
+   ]
   },
   {
    "osmId": "node/12808938247",
@@ -2564,12 +3226,19 @@ export const signage = {
    "x": -145.858,
    "z": 52.829,
    "normal": [
-    -1.0,
-    0.005
+    1.0,
+    -0.005
    ],
    "frontageMeters": 38.0,
-   "buildingGmlId": "bldg_313bbb85-7368-4ae9-b756-632c7a069c06",
-   "poiDistanceMeters": 2.32
+   "buildingGmlId": "bldg_0aa7b0cb-f1f9-44a6-a892-61cb82e50903",
+   "poiDistanceMeters": 2.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685907,
+    135.4996815
+   ]
   },
   {
    "osmId": "node/5601009000",
@@ -2585,7 +3254,14 @@ export const signage = {
    ],
    "frontageMeters": 22.1,
    "buildingGmlId": "bldg_f07ef40b-a17e-41ab-9175-1153fad4fdbf",
-   "poiDistanceMeters": 2.9
+   "poiDistanceMeters": 2.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693453,
+    135.5025085
+   ]
   },
   {
    "osmId": "node/4460308290",
@@ -2601,7 +3277,14 @@ export const signage = {
    ],
    "frontageMeters": 22.16,
    "buildingGmlId": "bldg_d504669e-4b1d-438e-9c44-5a521f3cdea3",
-   "poiDistanceMeters": 2.09
+   "poiDistanceMeters": 2.09,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685343,
+    135.5029149
+   ]
   },
   {
    "osmId": "node/2312836336",
@@ -2617,7 +3300,14 @@ export const signage = {
    ],
    "frontageMeters": 8.83,
    "buildingGmlId": "bldg_fd9174c8-71c1-489e-a602-92accadfe76e",
-   "poiDistanceMeters": 3.07
+   "poiDistanceMeters": 3.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673609,
+    135.5022497
+   ]
   },
   {
    "osmId": "node/2345136155",
@@ -2633,23 +3323,14 @@ export const signage = {
    ],
    "frontageMeters": 21.26,
    "buildingGmlId": "bldg_97ff7748-df43-4444-9eb0-23cc6f494ee3",
-   "poiDistanceMeters": 2.7
-  },
-  {
-   "osmId": "node/2125093560",
-   "name": "エクセルシオール カフェ",
-   "brand": "エクセルシオール カフェ",
-   "palette": null,
-   "category": "cafe",
-   "x": 11.456,
-   "z": -83.696,
-   "normal": [
-    0.005,
-    1.0
-   ],
-   "frontageMeters": 27.47,
-   "buildingGmlId": "bldg_5b57a30b-ae12-422b-813f-b71032866bc6",
-   "poiDistanceMeters": 2.28
+   "poiDistanceMeters": 2.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697828,
+    135.501209
+   ]
   },
   {
    "osmId": "node/2332913807",
@@ -2665,7 +3346,14 @@ export const signage = {
    ],
    "frontageMeters": 10.17,
    "buildingGmlId": "bldg_5c53f8ae-420a-4eea-9a11-cf6c41f3be35",
-   "poiDistanceMeters": 1.74
+   "poiDistanceMeters": 1.74,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668126,
+    135.50292
+   ]
   },
   {
    "osmId": "node/2332915406",
@@ -2681,7 +3369,14 @@ export const signage = {
    ],
    "frontageMeters": 31.15,
    "buildingGmlId": "bldg_32a102c8-9e8a-4379-84b4-c8ea2fed4edf",
-   "poiDistanceMeters": 3.56
+   "poiDistanceMeters": 3.56,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668234,
+    135.502961
+   ]
   },
   {
    "osmId": "node/2332915107",
@@ -2689,31 +3384,68 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 150.454,
-   "z": 112.114,
+   "x": 150.376,
+   "z": 105.215,
    "normal": [
     -0.9999,
     0.0113
    ],
    "frontageMeters": 20.32,
    "buildingGmlId": "bldg_c146830d-b921-40f9-b501-57d527f4a191",
-   "poiDistanceMeters": 3.9
+   "poiDistanceMeters": 3.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668119,
+    135.502985
+   ]
   },
   {
-   "osmId": "node/2326962162",
-   "name": "四天王",
+   "osmId": "node/4494343891",
+   "name": "本家大たこ",
    "brand": null,
    "palette": null,
-   "category": "fast_food",
-   "x": 155.637,
-   "z": 49.85,
+   "category": "restaurant",
+   "x": 150.135,
+   "z": 111.314,
    "normal": [
-    -0.0335,
-    -0.9994
+    1.0,
+    -0.0049
    ],
-   "frontageMeters": 8.46,
-   "buildingGmlId": "bldg_7b0ca2d1-8aa3-4d94-8e77-401372959202",
-   "poiDistanceMeters": 1.16
+   "frontageMeters": 10.25,
+   "buildingGmlId": "bldg_706007bb-3aeb-45c4-83d7-1e45882d7de3",
+   "poiDistanceMeters": 0.34,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680665,
+    135.5029384
+   ]
+  },
+  {
+   "osmId": "node/2332917926",
+   "name": "美加佐",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 150.451,
+   "z": 111.893,
+   "normal": [
+    -0.9999,
+    0.0113
+   ],
+   "frontageMeters": 20.32,
+   "buildingGmlId": "bldg_c146830d-b921-40f9-b501-57d527f4a191",
+   "poiDistanceMeters": 5.74,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668059,
+    135.503006
+   ]
   },
   {
    "osmId": "node/3050282774",
@@ -2721,15 +3453,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 156.806,
-   "z": 66.574,
+   "x": 157.828,
+   "z": 66.54,
    "normal": [
-    0.0327,
-    0.9995
+    -0.0327,
+    -0.9995
    ],
    "frontageMeters": 8.87,
-   "buildingGmlId": "bldg_2c775e72-8dc8-42c0-ac96-78ff5ebc2458",
-   "poiDistanceMeters": 1.43
+   "buildingGmlId": "bldg_63190f19-1dbd-4a18-894b-029362ac0785",
+   "poiDistanceMeters": 1.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668454,
+    135.5030132
+   ]
   },
   {
    "osmId": "node/2326954906",
@@ -2745,7 +3484,14 @@ export const signage = {
    ],
    "frontageMeters": 10.99,
    "buildingGmlId": "bldg_94d93aed-803c-4903-b5e0-9367262409e6",
-   "poiDistanceMeters": 2.92
+   "poiDistanceMeters": 2.92,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687986,
+    135.5029827
+   ]
   },
   {
    "osmId": "node/10613162768",
@@ -2753,15 +3499,22 @@ export const signage = {
    "brand": "Zara",
    "palette": null,
    "category": "clothes",
-   "x": 17.751,
-   "z": -88.994,
+   "x": 10.854,
+   "z": -89.082,
    "normal": [
-    0.0128,
-    -0.9999
+    -0.0128,
+    0.9999
    ],
    "frontageMeters": 27.98,
-   "buildingGmlId": "bldg_5b57a30b-ae12-422b-813f-b71032866bc6",
-   "poiDistanceMeters": 2.49
+   "buildingGmlId": "bldg_4d3ca1d5-457c-4dc9-bac4-2c462f9d6954",
+   "poiDistanceMeters": 2.49,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698924,
+    135.5014189
+   ]
   },
   {
    "osmId": "node/6718147085",
@@ -2777,7 +3530,14 @@ export const signage = {
    ],
    "frontageMeters": 34.7,
    "buildingGmlId": "bldg_4d6aec82-d908-4065-b902-efa25091025d",
-   "poiDistanceMeters": 5.81
+   "poiDistanceMeters": 5.81,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693086,
+    135.4999549
+   ]
   },
   {
    "osmId": "node/2326966962",
@@ -2793,7 +3553,14 @@ export const signage = {
    ],
    "frontageMeters": 8.7,
    "buildingGmlId": "bldg_2c775e72-8dc8-42c0-ac96-78ff5ebc2458",
-   "poiDistanceMeters": 0.24
+   "poiDistanceMeters": 0.24,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668529,
+    135.503053
+   ]
   },
   {
    "osmId": "node/5589980622",
@@ -2804,12 +3571,19 @@ export const signage = {
    "x": 103.887,
    "z": 191.681,
    "normal": [
-    0.0701,
-    0.9975
+    -0.0701,
+    -0.9975
    ],
    "frontageMeters": 15.94,
-   "buildingGmlId": "bldg_3477cd09-eb0e-4799-bdb3-ac9aef8ce941",
-   "poiDistanceMeters": 0.66
+   "buildingGmlId": "bldg_9286fd21-1346-46eb-842d-c960eb4a0a7e",
+   "poiDistanceMeters": 0.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673333,
+    135.5024352
+   ]
   },
   {
    "osmId": "way/222964062",
@@ -2825,7 +3599,60 @@ export const signage = {
    ],
    "frontageMeters": 8.31,
    "buildingGmlId": "bldg_f69a1c58-1722-49b3-b47b-254e12d42c86",
-   "poiDistanceMeters": 2.91
+   "poiDistanceMeters": 2.91,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686482,
+    135.5030383
+   ]
+  },
+  {
+   "osmId": "node/2326969286",
+   "name": "純喫茶アメリカン",
+   "brand": null,
+   "palette": null,
+   "category": "cafe",
+   "x": 161.215,
+   "z": 70.56,
+   "normal": [
+    -0.0305,
+    -0.9995
+   ],
+   "frontageMeters": 14.67,
+   "buildingGmlId": "bldg_96980f75-e06a-4f17-8b14-25255c94a6f6",
+   "poiDistanceMeters": 3.44,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6684,
+    135.503062
+   ]
+  },
+  {
+   "osmId": "node/2326962162",
+   "name": "四天王",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 160.997,
+   "z": 49.67,
+   "normal": [
+    -0.0335,
+    -0.9994
+   ],
+   "frontageMeters": 8.46,
+   "buildingGmlId": "bldg_7b0ca2d1-8aa3-4d94-8e77-401372959202",
+   "poiDistanceMeters": 1.33,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668609,
+    135.503066
+   ]
   },
   {
    "osmId": "node/4237467993",
@@ -2846,7 +3673,37 @@ export const signage = {
    ],
    "frontageMeters": 19.89,
    "buildingGmlId": "bldg_d93312f3-779f-460f-ac15-cfb0956955b1",
-   "poiDistanceMeters": 4.8
+   "poiDistanceMeters": 4.8,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698714,
+    135.5012052
+   ]
+  },
+  {
+   "osmId": "node/6718145985",
+   "name": "Aburiya Dotonbori Midosuji, Namba Yakiniku",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": -128.411,
+   "z": -32.33,
+   "normal": [
+    -0.0555,
+    -0.9985
+   ],
+   "frontageMeters": 34.7,
+   "buildingGmlId": "bldg_4d6aec82-d908-4065-b902-efa25091025d",
+   "poiDistanceMeters": 2.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693398,
+    135.4998987
+   ]
   },
   {
    "osmId": "node/2326978438",
@@ -2854,15 +3711,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "fast_food",
-   "x": 163.365,
-   "z": 95.672,
+   "x": 163.042,
+   "z": 95.681,
    "normal": [
     0.0266,
     0.9996
    ],
    "frontageMeters": 31.15,
    "buildingGmlId": "bldg_32a102c8-9e8a-4379-84b4-c8ea2fed4edf",
-   "poiDistanceMeters": 1.15
+   "poiDistanceMeters": 1.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668215,
+    135.503084
+   ]
   },
   {
    "osmId": "node/2326975744",
@@ -2870,36 +3734,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 165.056,
-   "z": 82.792,
+   "x": 165.274,
+   "z": 89.689,
    "normal": [
     0.9995,
     -0.0316
    ],
    "frontageMeters": 18.09,
    "buildingGmlId": "bldg_32a102c8-9e8a-4379-84b4-c8ea2fed4edf",
-   "poiDistanceMeters": 1.94
-  },
-  {
-   "osmId": "way/161880871",
-   "name": "ドン・キホーテ",
-   "brand": "ドン・キホーテ",
-   "palette": {
-    "fascia": "#ffe600",
-    "stripeA": "#00a0e2",
-    "stripeB": "#e60012",
-    "text": "#0058a8"
-   },
-   "category": "variety_store",
-   "x": 130.973,
-   "z": -34.556,
-   "normal": [
-    0.0157,
-    -0.9999
-   ],
-   "frontageMeters": 32.6,
-   "buildingGmlId": "bldg_62a12ed7-ad07-4a43-8a33-c8720026bbaa",
-   "poiDistanceMeters": 9.52
+   "poiDistanceMeters": 1.94,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668258,
+    135.503084
+   ]
   },
   {
    "osmId": "node/2345136063",
@@ -2910,28 +3760,19 @@ export const signage = {
    "x": 10.479,
    "z": -99.84,
    "normal": [
-    0.013,
-    -0.9999
+    -0.013,
+    0.9999
    ],
    "frontageMeters": 27.98,
-   "buildingGmlId": "bldg_9bba870f-9b28-4c9b-8e3c-9377c03cc7a4",
-   "poiDistanceMeters": 4.54
-  },
-  {
-   "osmId": "node/8366254137",
-   "name": "魚串bar（さかなくしばる）",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 70.031,
-   "z": -85.613,
-   "normal": [
-    -0.026,
-    0.9997
-   ],
-   "frontageMeters": 15.89,
-   "buildingGmlId": "bldg_3d62b900-c6c0-4355-b275-3689384fce5c",
-   "poiDistanceMeters": 8.43
+   "buildingGmlId": "bldg_9b06a4e6-2710-4612-8787-b820d43932e8",
+   "poiDistanceMeters": 4.54,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700079,
+    135.5014151
+   ]
   },
   {
    "osmId": "node/2345135976",
@@ -2939,15 +3780,22 @@ export const signage = {
    "brand": "星乃珈琲店",
    "palette": null,
    "category": "cafe",
-   "x": 24.214,
-   "z": -99.661,
+   "x": 17.313,
+   "z": -99.751,
    "normal": [
     -0.013,
     0.9999
    ],
    "frontageMeters": 27.98,
    "buildingGmlId": "bldg_9b06a4e6-2710-4612-8787-b820d43932e8",
-   "poiDistanceMeters": 4.9
+   "poiDistanceMeters": 4.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700103,
+    135.5014898
+   ]
   },
   {
    "osmId": "node/2604103531",
@@ -2963,7 +3811,14 @@ export const signage = {
    ],
    "frontageMeters": 14.0,
    "buildingGmlId": "bldg_755653e1-f466-4765-bbae-1b43fb53da5b",
-   "poiDistanceMeters": 2.66
+   "poiDistanceMeters": 2.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668595,
+    135.499445
+   ]
   },
   {
    "osmId": "way/223928659",
@@ -2979,7 +3834,14 @@ export const signage = {
    ],
    "frontageMeters": 17.17,
    "buildingGmlId": "bldg_a964e6f0-ad9d-44a4-af90-5c6dad5d9ec4",
-   "poiDistanceMeters": 2.43
+   "poiDistanceMeters": 2.43,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688483,
+    135.5030746
+   ]
   },
   {
    "osmId": "node/2326979726",
@@ -2995,7 +3857,14 @@ export const signage = {
    ],
    "frontageMeters": 9.07,
    "buildingGmlId": "bldg_ff9598c0-4355-4453-ac73-5bbd6e66572e",
-   "poiDistanceMeters": 0.76
+   "poiDistanceMeters": 0.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667946,
+    135.503069
+   ]
   },
   {
    "osmId": "node/4460323797",
@@ -3011,28 +3880,60 @@ export const signage = {
    ],
    "frontageMeters": 10.67,
    "buildingGmlId": "bldg_c146830d-b921-40f9-b501-57d527f4a191",
-   "poiDistanceMeters": 2.96
+   "poiDistanceMeters": 2.96,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680904,
+    135.5030852
+   ]
   },
   {
-   "osmId": "node/5291247951",
-   "name": "MEGAドン・キホーテ",
-   "brand": "ドン・キホーテ",
-   "palette": {
-    "fascia": "#ffe600",
-    "stripeA": "#00a0e2",
-    "stripeB": "#e60012",
-    "text": "#0058a8"
-   },
-   "category": "supermarket",
-   "x": -144.666,
-   "z": -22.533,
+   "osmId": "node/5601008999",
+   "name": "Tommy Hilfiger",
+   "brand": "Tommy Hilfiger",
+   "palette": null,
+   "category": "clothes",
+   "x": -9.72,
+   "z": -102.626,
    "normal": [
-    -0.9979,
-    0.0649
+    -0.0175,
+    0.9998
    ],
-   "frontageMeters": 20.28,
-   "buildingGmlId": "bldg_4d6aec82-d908-4065-b902-efa25091025d",
-   "poiDistanceMeters": 7.85
+   "frontageMeters": 31.94,
+   "buildingGmlId": "bldg_745d1a6c-512b-4561-8d73-09a5f7f96724",
+   "poiDistanceMeters": 3.95,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700275,
+    135.5011982
+   ]
+  },
+  {
+   "osmId": "node/6349557886",
+   "name": "花丸軒 難波・法善寺店",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 162.034,
+   "z": 127.071,
+   "normal": [
+    -0.0537,
+    -0.9986
+   ],
+   "frontageMeters": 9.1,
+   "buildingGmlId": "bldg_ee08b247-5e3e-42fc-9650-afee1608d1cb",
+   "poiDistanceMeters": 2.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679015,
+    135.5030711
+   ]
   },
   {
    "osmId": "way/222477943",
@@ -3048,23 +3949,37 @@ export const signage = {
    ],
    "frontageMeters": 8.0,
    "buildingGmlId": "bldg_a62b29f7-c512-48a9-b27c-005a325a1c40",
-   "poiDistanceMeters": 2.7
+   "poiDistanceMeters": 2.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6677911,
+    135.5029774
+   ]
   },
   {
-   "osmId": "node/5601008999",
-   "name": "Tommy Hilfiger",
-   "brand": "Tommy Hilfiger",
+   "osmId": "node/2326956816",
+   "name": "かに道楽",
+   "brand": null,
    "palette": null,
-   "category": "clothes",
-   "x": -7.28,
-   "z": -103.679,
+   "category": "restaurant",
+   "x": 168.755,
+   "z": 32.632,
    "normal": [
-    0.0091,
+    -0.0063,
     1.0
    ],
-   "frontageMeters": 4.6,
-   "buildingGmlId": "bldg_745d1a6c-512b-4561-8d73-09a5f7f96724",
-   "poiDistanceMeters": 3.53
+   "frontageMeters": 6.23,
+   "buildingGmlId": "bldg_0a2b59e9-bd3d-411b-acd3-018782bf4680",
+   "poiDistanceMeters": 1.47,
+   "signWidth": 4.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687839,
+    135.503152
+   ]
   },
   {
    "osmId": "node/4460229514",
@@ -3080,23 +3995,14 @@ export const signage = {
    ],
    "frontageMeters": 8.9,
    "buildingGmlId": "bldg_64ac9042-6e64-4231-b3d6-334dd3548e13",
-   "poiDistanceMeters": 1.25
-  },
-  {
-   "osmId": "node/2326956816",
-   "name": "かに道楽",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 169.553,
-   "z": 32.637,
-   "normal": [
-    -0.0063,
-    1.0
-   ],
-   "frontageMeters": 6.23,
-   "buildingGmlId": "bldg_0a2b59e9-bd3d-411b-acd3-018782bf4680",
-   "poiDistanceMeters": 1.23
+   "poiDistanceMeters": 1.25,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686458,
+    135.5031867
+   ]
   },
   {
    "osmId": "node/2326964146",
@@ -3112,7 +4018,37 @@ export const signage = {
    ],
    "frontageMeters": 14.92,
    "buildingGmlId": "bldg_12b4f527-ce25-4acf-9ac7-338a315e8117",
-   "poiDistanceMeters": 3.11
+   "poiDistanceMeters": 3.11,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6685612,
+    135.5032053
+   ]
+  },
+  {
+   "osmId": "node/4488318892",
+   "name": "一蘭 道頓堀店別館",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 175.141,
+   "z": 65.442,
+   "normal": [
+    -0.0306,
+    -0.9995
+   ],
+   "frontageMeters": 14.83,
+   "buildingGmlId": "bldg_57ff9169-1cee-4f2e-bc87-6207532caf46",
+   "poiDistanceMeters": 3.12,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668449,
+    135.503214
+   ]
   },
   {
    "osmId": "node/14124480894",
@@ -3128,7 +4064,14 @@ export const signage = {
    ],
    "frontageMeters": 29.35,
    "buildingGmlId": "bldg_f7b7d534-49ca-4a79-b03a-08128ff697c0",
-   "poiDistanceMeters": 5.38
+   "poiDistanceMeters": 5.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698818,
+    135.5006355
+   ]
   },
   {
    "osmId": "node/2326974477",
@@ -3144,7 +4087,14 @@ export const signage = {
    ],
    "frontageMeters": 14.74,
    "buildingGmlId": "bldg_d1c6401e-474d-46bd-87df-9af64f612ceb",
-   "poiDistanceMeters": 2.37
+   "poiDistanceMeters": 2.37,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668397,
+    135.50322
+   ]
   },
   {
    "osmId": "node/2604102595",
@@ -3160,7 +4110,14 @@ export const signage = {
    ],
    "frontageMeters": 9.0,
    "buildingGmlId": "bldg_406b2388-94c0-485f-bf13-a067146fa4e5",
-   "poiDistanceMeters": 1.73
+   "poiDistanceMeters": 1.73,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667894,
+    135.499516
+   ]
   },
   {
    "osmId": "node/3050282773",
@@ -3171,49 +4128,19 @@ export const signage = {
    "x": 175.861,
    "z": 79.239,
    "normal": [
-    -0.022,
-    -0.9998
+    0.022,
+    0.9998
    ],
    "frontageMeters": 14.62,
-   "buildingGmlId": "bldg_22724952-4607-44bf-b48f-120152ab5f85",
-   "poiDistanceMeters": 2.15
-  },
-  {
-   "osmId": "node/13077809727",
-   "name": "ラー麺ずんどう屋",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 147.888,
-   "z": -29.578,
-   "normal": [
-    -1.0,
-    -0.0064
-   ],
-   "frontageMeters": 21.35,
-   "buildingGmlId": "bldg_4d871ecc-f462-41fa-be40-cc3d790a8beb",
-   "poiDistanceMeters": 1.89
-  },
-  {
-   "osmId": "node/11990197743",
-   "name": "マツモトキヨシ",
-   "brand": "マツモトキヨシ",
-   "palette": {
-    "fascia": "#009a44",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "pharmacy",
-   "x": 174.214,
-   "z": 103.746,
-   "normal": [
-    -0.9986,
-    0.0533
-   ],
-   "frontageMeters": 24.95,
-   "buildingGmlId": "bldg_9a375c42-66d4-4856-8a62-3fc4fb093650",
-   "poiDistanceMeters": 6.57
+   "buildingGmlId": "bldg_d1c6401e-474d-46bd-87df-9af64f612ceb",
+   "poiDistanceMeters": 2.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683721,
+    135.5032203
+   ]
   },
   {
    "osmId": "node/2312837460",
@@ -3229,23 +4156,37 @@ export const signage = {
    ],
    "frontageMeters": 9.91,
    "buildingGmlId": "bldg_f9ab8e5a-b85e-4a22-892f-84c1e5ddc3e6",
-   "poiDistanceMeters": 1.8
+   "poiDistanceMeters": 1.8,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667839,
+    135.50309
+   ]
   },
   {
-   "osmId": "node/13077809728",
-   "name": "肉八",
+   "osmId": "node/2326973585",
+   "name": "きりん寺 千日前店",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 152.806,
-   "z": -23.407,
+   "x": 177.537,
+   "z": 82.802,
    "normal": [
-    -1.0,
-    -0.0068
+    0.0478,
+    0.9989
    ],
-   "frontageMeters": 19.99,
-   "buildingGmlId": "bldg_feda8e85-0859-483b-acb7-8b2ff171e7d8",
-   "poiDistanceMeters": 3.12
+   "frontageMeters": 12.38,
+   "buildingGmlId": "bldg_22724952-4607-44bf-b48f-120152ab5f85",
+   "poiDistanceMeters": 1.64,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683351,
+    135.5032356
+   ]
   },
   {
    "osmId": "node/2345136177",
@@ -3253,15 +4194,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "clothes",
-   "x": 4.929,
-   "z": -111.312,
+   "x": 10.359,
+   "z": -109.999,
    "normal": [
-    -1.0,
-    0.005
+    -0.031,
+    0.9995
    ],
-   "frontageMeters": 3.25,
+   "frontageMeters": 41.74,
    "buildingGmlId": "bldg_b460760f-0fff-4cd3-91ae-ad52a4c58258",
-   "poiDistanceMeters": 5.47
+   "poiDistanceMeters": 1.34,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700706,
+    135.5014136
+   ]
   },
   {
    "osmId": "node/2332926706",
@@ -3277,7 +4225,37 @@ export const signage = {
    ],
    "frontageMeters": 14.23,
    "buildingGmlId": "bldg_0a2b59e9-bd3d-411b-acd3-018782bf4680",
-   "poiDistanceMeters": 0.44
+   "poiDistanceMeters": 0.44,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668883,
+    135.503193
+   ]
+  },
+  {
+   "osmId": "node/4237470095",
+   "name": "アサイクリニック",
+   "brand": null,
+   "palette": null,
+   "category": "clinic",
+   "x": 28.547,
+   "z": -109.435,
+   "normal": [
+    0.031,
+    -0.9995
+   ],
+   "frontageMeters": 41.74,
+   "buildingGmlId": "bldg_9b06a4e6-2710-4612-8787-b820d43932e8",
+   "poiDistanceMeters": 2.06,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700349,
+    135.5016111
+   ]
   },
   {
    "osmId": "node/2546559085",
@@ -3293,23 +4271,14 @@ export const signage = {
    ],
    "frontageMeters": 21.22,
    "buildingGmlId": "bldg_c64584fe-e3a6-411b-8926-1e3ac2430cf0",
-   "poiDistanceMeters": 2.67
-  },
-  {
-   "osmId": "node/4488318892",
-   "name": "一蘭 道頓堀店別館",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 182.038,
-   "z": 65.231,
-   "normal": [
-    0.0306,
-    0.9995
-   ],
-   "frontageMeters": 14.83,
-   "buildingGmlId": "bldg_c903d27e-fab4-40dd-9fde-395f009c72c8",
-   "poiDistanceMeters": 3.12
+   "poiDistanceMeters": 2.67,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692398,
+    135.5030675
+   ]
   },
   {
    "osmId": "node/14124462800",
@@ -3325,7 +4294,60 @@ export const signage = {
    ],
    "frontageMeters": 15.93,
    "buildingGmlId": "bldg_c366198a-ead7-4d86-bc80-0cc31b6a0611",
-   "poiDistanceMeters": 2.57
+   "poiDistanceMeters": 2.57,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700269,
+    135.5007876
+   ]
+  },
+  {
+   "osmId": "node/13077809728",
+   "name": "肉八",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 152.853,
+   "z": -30.308,
+   "normal": [
+    -1.0,
+    -0.0068
+   ],
+   "frontageMeters": 19.99,
+   "buildingGmlId": "bldg_feda8e85-0859-483b-acb7-8b2ff171e7d8",
+   "poiDistanceMeters": 3.12,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66934,
+    135.5030036
+   ]
+  },
+  {
+   "osmId": "node/2345136395",
+   "name": "Zara",
+   "brand": "Zara",
+   "palette": null,
+   "category": "clothes",
+   "x": 10.585,
+   "z": -113.31,
+   "normal": [
+    -0.019,
+    0.9998
+   ],
+   "frontageMeters": 41.72,
+   "buildingGmlId": "bldg_6b011baa-7502-4a3a-8595-858633869f66",
+   "poiDistanceMeters": 4.74,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6701311,
+    135.5014166
+   ]
   },
   {
    "osmId": "node/14124424431",
@@ -3341,7 +4363,14 @@ export const signage = {
    ],
    "frontageMeters": 20.65,
    "buildingGmlId": "bldg_c366198a-ead7-4d86-bc80-0cc31b6a0611",
-   "poiDistanceMeters": 3.79
+   "poiDistanceMeters": 3.79,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700532,
+    135.5008125
+   ]
   },
   {
    "osmId": "node/2604106968",
@@ -3357,7 +4386,14 @@ export const signage = {
    ],
    "frontageMeters": 17.85,
    "buildingGmlId": "bldg_7e64ba71-3213-4ef6-9cdc-bfb864ea9596",
-   "poiDistanceMeters": 2.52
+   "poiDistanceMeters": 2.52,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669469,
+    135.499758
+   ]
   },
   {
    "osmId": "node/2604106705",
@@ -3373,23 +4409,14 @@ export const signage = {
    ],
    "frontageMeters": 11.49,
    "buildingGmlId": "bldg_45108d6a-0581-4884-a5d2-50488fea977e",
-   "poiDistanceMeters": 4.09
-  },
-  {
-   "osmId": "node/2326973585",
-   "name": "きりん寺 千日前店",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 184.184,
-   "z": 82.484,
-   "normal": [
-    0.0478,
-    0.9989
-   ],
-   "frontageMeters": 12.38,
-   "buildingGmlId": "bldg_22724952-4607-44bf-b48f-120152ab5f85",
-   "poiDistanceMeters": 1.62
+   "poiDistanceMeters": 4.09,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669198,
+    135.499493
+   ]
   },
   {
    "osmId": "node/4460229610",
@@ -3405,7 +4432,14 @@ export const signage = {
    ],
    "frontageMeters": 14.57,
    "buildingGmlId": "bldg_64ac9042-6e64-4231-b3d6-334dd3548e13",
-   "poiDistanceMeters": 1.66
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686585,
+    135.5033026
+   ]
   },
   {
    "osmId": "node/2345136394",
@@ -3421,7 +4455,14 @@ export const signage = {
    ],
    "frontageMeters": 22.96,
    "buildingGmlId": "bldg_f5bbc778-1bff-489c-8206-fe6b8c417357",
-   "poiDistanceMeters": 2.29
+   "poiDistanceMeters": 2.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700956,
+    135.5012208
+   ]
   },
   {
    "osmId": "node/5589980621",
@@ -3437,7 +4478,14 @@ export const signage = {
    ],
    "frontageMeters": 14.01,
    "buildingGmlId": "bldg_e35f42f6-72b3-44b1-a2ed-120817629566",
-   "poiDistanceMeters": 0.49
+   "poiDistanceMeters": 0.49,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678777,
+    135.5032142
+   ]
   },
   {
    "osmId": "node/2326881910",
@@ -3458,23 +4506,14 @@ export const signage = {
    ],
    "frontageMeters": 39.72,
    "buildingGmlId": "bldg_1aabd019-51ac-485e-ab60-8a6d0d8f951d",
-   "poiDistanceMeters": 5.7
-  },
-  {
-   "osmId": "node/2345136395",
-   "name": "Zara",
-   "brand": "Zara",
-   "palette": null,
-   "category": "clothes",
-   "x": 4.998,
-   "z": -118.146,
-   "normal": [
-    -0.9999,
-    -0.0168
-   ],
-   "frontageMeters": 11.5,
-   "buildingGmlId": "bldg_6b011baa-7502-4a3a-8595-858633869f66",
-   "poiDistanceMeters": 5.68
+   "poiDistanceMeters": 5.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667498,
+    135.4996631
+   ]
   },
   {
    "osmId": "node/2604103035",
@@ -3490,7 +4529,14 @@ export const signage = {
    ],
    "frontageMeters": 11.63,
    "buildingGmlId": "bldg_0e72a6ec-14da-4c16-86f8-190d5673e5fb",
-   "poiDistanceMeters": 1.72
+   "poiDistanceMeters": 1.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668052,
+    135.499305
+   ]
   },
   {
    "osmId": "node/2604108498",
@@ -3501,28 +4547,19 @@ export const signage = {
    "x": -130.65,
    "z": -68.243,
    "normal": [
-    0.005,
-    1.0
+    -0.005,
+    -1.0
    ],
    "frontageMeters": 10.61,
-   "buildingGmlId": "bldg_89399a60-533b-4f50-bb0d-35874809e9ba",
-   "poiDistanceMeters": 0.13
-  },
-  {
-   "osmId": "node/2312838593",
-   "name": "市場ずし",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 175.244,
-   "z": 141.058,
-   "normal": [
-    0.0321,
-    -0.9995
-   ],
-   "frontageMeters": 6.53,
-   "buildingGmlId": "bldg_6ee82ab6-9443-4966-9760-96b6719eb05a",
-   "poiDistanceMeters": 1.97
+   "buildingGmlId": "bldg_4bd34857-62b0-4522-806e-1b29c5af4643",
+   "poiDistanceMeters": 0.13,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669681,
+    135.499873
+   ]
   },
   {
    "osmId": "node/6349122685",
@@ -3533,12 +4570,19 @@ export const signage = {
    "x": 181.365,
    "z": 126.895,
    "normal": [
-    -1.0,
-    -0.0082
+    1.0,
+    0.0082
    ],
    "frontageMeters": 16.79,
-   "buildingGmlId": "bldg_4427201f-7ec2-4d88-83fe-f965de14ee3a",
-   "poiDistanceMeters": 1.55
+   "buildingGmlId": "bldg_e35f42f6-72b3-44b1-a2ed-120817629566",
+   "poiDistanceMeters": 1.55,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679233,
+    135.503264
+   ]
   },
   {
    "osmId": "node/5604173673",
@@ -3554,23 +4598,83 @@ export const signage = {
    ],
    "frontageMeters": 14.93,
    "buildingGmlId": "bldg_901a46df-1621-40a6-bbcc-f5fd208a13a8",
-   "poiDistanceMeters": 3.31
+   "poiDistanceMeters": 3.31,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688087,
+    135.5033698
+   ]
   },
   {
-   "osmId": "node/14124480895",
-   "name": "Audemars Piguet",
+   "osmId": "node/5585813323",
+   "name": "たこ八",
    "brand": null,
    "palette": null,
-   "category": "watches",
-   "x": -66.251,
-   "z": -110.972,
+   "category": "fast_food",
+   "x": 186.187,
+   "z": 27.871,
+   "normal": [
+    1.0,
+    -0.0049
+   ],
+   "frontageMeters": 14.93,
+   "buildingGmlId": "bldg_5e10b957-d736-4b8e-8d73-cf83f16ca01d",
+   "poiDistanceMeters": 1.6,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688157,
+    135.5033161
+   ]
+  },
+  {
+   "osmId": "node/2326980340",
+   "name": "大阪ステーキ",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 181.337,
+   "z": 130.322,
    "normal": [
     -1.0,
-    -0.0034
+    -0.0082
    ],
-   "frontageMeters": 18.83,
-   "buildingGmlId": "bldg_f4a6d0d9-b534-4a85-80de-191704d229e6",
-   "poiDistanceMeters": 6.15
+   "frontageMeters": 16.79,
+   "buildingGmlId": "bldg_4427201f-7ec2-4d88-83fe-f965de14ee3a",
+   "poiDistanceMeters": 2.59,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678921,
+    135.5033089
+   ]
+  },
+  {
+   "osmId": "node/2332940421",
+   "name": "ぼんくら家",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 186.166,
+   "z": 23.536,
+   "normal": [
+    -1.0,
+    0.0049
+   ],
+   "frontageMeters": 14.93,
+   "buildingGmlId": "bldg_901a46df-1621-40a6-bbcc-f5fd208a13a8",
+   "poiDistanceMeters": 3.45,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668855,
+    135.503371
+   ]
   },
   {
    "osmId": "node/2345136515",
@@ -3581,28 +4685,42 @@ export const signage = {
    "x": -13.449,
    "z": -122.828,
    "normal": [
-    -0.005,
-    -1.0
+    0.005,
+    1.0
    ],
    "frontageMeters": 25.47,
-   "buildingGmlId": "bldg_115b6d33-2225-4f31-9f67-10536ba7bbe2",
-   "poiDistanceMeters": 3.72
+   "buildingGmlId": "bldg_2cae692d-9fb2-4a8c-be07-f34f7a61c322",
+   "poiDistanceMeters": 3.72,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702077,
+    135.5011529
+   ]
   },
   {
-   "osmId": "node/5585813323",
-   "name": "たこ八",
+   "osmId": "node/2312838593",
+   "name": "市場ずし",
    "brand": null,
    "palette": null,
-   "category": "fast_food",
-   "x": 186.153,
-   "z": 20.97,
+   "category": "restaurant",
+   "x": 177.955,
+   "z": 141.145,
    "normal": [
-    -1.0,
-    0.0049
+    0.0321,
+    -0.9995
    ],
-   "frontageMeters": 14.93,
-   "buildingGmlId": "bldg_901a46df-1621-40a6-bbcc-f5fd208a13a8",
-   "poiDistanceMeters": 1.6
+   "frontageMeters": 6.53,
+   "buildingGmlId": "bldg_6ee82ab6-9443-4966-9760-96b6719eb05a",
+   "poiDistanceMeters": 1.97,
+   "signWidth": 4.38,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667777,
+    135.503243
+   ]
   },
   {
    "osmId": "node/2332931286",
@@ -3618,55 +4736,14 @@ export const signage = {
    ],
    "frontageMeters": 22.19,
    "buildingGmlId": "bldg_28a6698e-d3b4-495f-885f-eeb37b529151",
-   "poiDistanceMeters": 2.0
-  },
-  {
-   "osmId": "node/2326980340",
-   "name": "大阪ステーキ",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 181.281,
-   "z": 137.223,
-   "normal": [
-    -1.0,
-    -0.0082
-   ],
-   "frontageMeters": 16.79,
-   "buildingGmlId": "bldg_4427201f-7ec2-4d88-83fe-f965de14ee3a",
-   "poiDistanceMeters": 2.59
-  },
-  {
-   "osmId": "node/13991613795",
-   "name": "くら寿司",
-   "brand": "くら寿司",
-   "palette": null,
-   "category": "fast_food",
-   "x": 194.792,
-   "z": 70.46,
-   "normal": [
-    0.9998,
-    -0.019
-   ],
-   "frontageMeters": 9.28,
-   "buildingGmlId": "bldg_62653de6-4833-4d64-a77f-64f3e3c5ccd6",
-   "poiDistanceMeters": 8.27
-  },
-  {
-   "osmId": "node/4236889591",
-   "name": "中座くいだおれビル",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 175.02,
-   "z": 155.052,
-   "normal": [
-    -0.6882,
-    0.7255
-   ],
-   "frontageMeters": 3.07,
-   "buildingGmlId": "bldg_5097be0b-49a0-4c99-b8d2-dbe22c4bb167",
-   "poiDistanceMeters": 0.78
+   "poiDistanceMeters": 2.0,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669234,
+    135.503202
+   ]
   },
   {
    "osmId": "node/13991663418",
@@ -3674,15 +4751,68 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "fast_food",
-   "x": 172.143,
-   "z": -26.524,
+   "x": 172.096,
+   "z": -19.625,
    "normal": [
     1.0,
     0.0068
    ],
    "frontageMeters": 20.96,
    "buildingGmlId": "bldg_2e89ffcd-f06e-4d6e-9cb6-e5a1f7e55910",
-   "poiDistanceMeters": 3.28
+   "poiDistanceMeters": 3.28,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692441,
+    135.5031439
+   ]
+  },
+  {
+   "osmId": "node/2345136522",
+   "name": "ナカヌキヤ",
+   "brand": null,
+   "palette": null,
+   "category": "beauty",
+   "x": 12.898,
+   "z": -124.772,
+   "normal": [
+    -0.019,
+    0.9998
+   ],
+   "frontageMeters": 41.47,
+   "buildingGmlId": "bldg_177b9768-0af1-4116-b499-05a5c5ef650d",
+   "poiDistanceMeters": 0.59,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670197,
+    135.501441
+   ]
+  },
+  {
+   "osmId": "node/4236889591",
+   "name": "中座くいだおれビル",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 174.853,
+   "z": 154.894,
+   "normal": [
+    0.6882,
+    -0.7255
+   ],
+   "frontageMeters": 3.07,
+   "buildingGmlId": "bldg_5097be0b-49a0-4c99-b8d2-dbe22c4bb167",
+   "poiDistanceMeters": 0.81,
+   "signWidth": 2.06,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676643,
+    135.5032058
+   ]
   },
   {
    "osmId": "node/4068505247",
@@ -3690,15 +4820,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": 67.126,
-   "z": -116.97,
+   "x": 68.124,
+   "z": -116.946,
    "normal": [
     0.0234,
     -0.9997
    ],
    "frontageMeters": 10.25,
    "buildingGmlId": "bldg_741acffd-c4af-46f3-b6eb-bfa0c3e3925c",
-   "poiDistanceMeters": 3.04
+   "poiDistanceMeters": 3.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670094,
+    135.5020324
+   ]
   },
   {
    "osmId": "node/3921509557",
@@ -3714,12 +4851,65 @@ export const signage = {
    "x": -165.154,
    "z": -42.675,
    "normal": [
-    -0.9997,
-    0.0243
+    0.9997,
+    -0.0243
    ],
    "frontageMeters": 7.66,
-   "buildingGmlId": "bldg_484ea582-204f-4e42-8969-140f9b5ea355",
-   "poiDistanceMeters": 3.03
+   "buildingGmlId": "bldg_dde93fc0-afe8-4a67-b9db-a04fdd808b98",
+   "poiDistanceMeters": 3.03,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669451,
+    135.499463
+   ]
+  },
+  {
+   "osmId": "node/2349194341",
+   "name": "びん蛸",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 172.259,
+   "z": -31.851,
+   "normal": [
+    -1.0,
+    -0.0088
+   ],
+   "frontageMeters": 22.19,
+   "buildingGmlId": "bldg_28a6698e-d3b4-495f-885f-eeb37b529151",
+   "poiDistanceMeters": 1.24,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669354,
+    135.503195
+   ]
+  },
+  {
+   "osmId": "node/2604108650",
+   "name": "マリブ食堂",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": -149.642,
+   "z": -64.374,
+   "normal": [
+    0.0291,
+    0.9996
+   ],
+   "frontageMeters": 5.97,
+   "buildingGmlId": "bldg_36d239ef-43a4-43b0-9ca7-127be8534746",
+   "poiDistanceMeters": 4.52,
+   "signWidth": 4.0,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669685,
+    135.499647
+   ]
   },
   {
    "osmId": "node/2349191951",
@@ -3735,23 +4925,14 @@ export const signage = {
    ],
    "frontageMeters": 11.75,
    "buildingGmlId": "bldg_3f47bf58-a609-4950-99a5-bc55b960f6fc",
-   "poiDistanceMeters": 4.61
-  },
-  {
-   "osmId": "node/2345136522",
-   "name": "ナカヌキヤ",
-   "brand": null,
-   "palette": null,
-   "category": "beauty",
-   "x": 13.056,
-   "z": -131.437,
-   "normal": [
-    -0.0242,
-    0.9997
-   ],
-   "frontageMeters": 10.45,
-   "buildingGmlId": "bldg_8e331deb-152f-49a9-af8f-f2902a99354b",
-   "poiDistanceMeters": 6.08
+   "poiDistanceMeters": 4.61,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667546,
+    135.503249
+   ]
   },
   {
    "osmId": "node/14124500492",
@@ -3772,23 +4953,14 @@ export const signage = {
    ],
    "frontageMeters": 13.24,
    "buildingGmlId": "bldg_535092e3-8267-4ecc-ba4f-450b224fd4c4",
-   "poiDistanceMeters": 4.03
-  },
-  {
-   "osmId": "node/2604108650",
-   "name": "マリブ食堂",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -151.218,
-   "z": -64.328,
-   "normal": [
-    0.0291,
-    0.9996
-   ],
-   "frontageMeters": 5.97,
-   "buildingGmlId": "bldg_36d239ef-43a4-43b0-9ca7-127be8534746",
-   "poiDistanceMeters": 4.23
+   "poiDistanceMeters": 4.03,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702084,
+    135.5006203
+   ]
   },
   {
    "osmId": "node/13991663419",
@@ -3804,7 +4976,14 @@ export const signage = {
    ],
    "frontageMeters": 8.74,
    "buildingGmlId": "bldg_c1970ec9-58e2-4e03-920a-895abfe6aedb",
-   "poiDistanceMeters": 2.58
+   "poiDistanceMeters": 2.58,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695135,
+    135.5031201
+   ]
   },
   {
    "osmId": "node/2332942780",
@@ -3820,12 +4999,19 @@ export const signage = {
    "x": 199.107,
    "z": 27.656,
    "normal": [
-    0.9998,
-    -0.0209
+    -0.9998,
+    0.0209
    ],
    "frontageMeters": 15.63,
-   "buildingGmlId": "bldg_f30bf47e-350c-4482-8d5f-2d9a2f8accee",
-   "poiDistanceMeters": 3.65
+   "buildingGmlId": "bldg_7553b657-cc07-4c69-a2a9-7e14ef45efdf",
+   "poiDistanceMeters": 3.65,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688184,
+    135.5035146
+   ]
   },
   {
    "osmId": "node/2326981936",
@@ -3841,7 +5027,37 @@ export const signage = {
    ],
    "frontageMeters": 17.32,
    "buildingGmlId": "bldg_98643582-d83d-4cfd-b41c-360650535a99",
-   "poiDistanceMeters": 3.73
+   "poiDistanceMeters": 3.73,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667876,
+    135.503383
+   ]
+  },
+  {
+   "osmId": "node/2332943316",
+   "name": "みつる",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 198.967,
+   "z": 20.926,
+   "normal": [
+    -0.9998,
+    0.0209
+   ],
+   "frontageMeters": 15.63,
+   "buildingGmlId": "bldg_7553b657-cc07-4c69-a2a9-7e14ef45efdf",
+   "poiDistanceMeters": 3.86,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688791,
+    135.5035153
+   ]
   },
   {
    "osmId": "node/2326981813",
@@ -3857,7 +5073,14 @@ export const signage = {
    ],
    "frontageMeters": 13.75,
    "buildingGmlId": "bldg_314455a0-114e-4f00-89aa-25caaa52ada3",
-   "poiDistanceMeters": 1.62
+   "poiDistanceMeters": 1.62,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668029,
+    135.503487
+   ]
   },
   {
    "osmId": "node/13438209801",
@@ -3873,23 +5096,14 @@ export const signage = {
    ],
    "frontageMeters": 8.25,
    "buildingGmlId": "bldg_313dcb20-2877-44a4-9f3f-4d7f713f9fac",
-   "poiDistanceMeters": 2.92
-  },
-  {
-   "osmId": "node/10613213299",
-   "name": "Momo's",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 26.659,
-   "z": -136.565,
-   "normal": [
-    -0.999,
-    -0.0455
-   ],
-   "frontageMeters": 9.23,
-   "buildingGmlId": "bldg_3115bf82-291b-4868-a10d-8489a7196557",
-   "poiDistanceMeters": 0.68
+   "poiDistanceMeters": 2.92,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6674318,
+    135.5032279
+   ]
   },
   {
    "osmId": "node/2345137731",
@@ -3905,7 +5119,14 @@ export const signage = {
    ],
    "frontageMeters": 13.18,
    "buildingGmlId": "bldg_3eef7e87-fb3d-4ba7-a916-9e4924de747c",
-   "poiDistanceMeters": 3.49
+   "poiDistanceMeters": 3.49,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670294,
+    135.500935
+   ]
   },
   {
    "osmId": "node/2345137972",
@@ -3921,7 +5142,14 @@ export const signage = {
    ],
    "frontageMeters": 10.63,
    "buildingGmlId": "bldg_cbb83632-e49f-4b44-add2-21e80bc81006",
-   "poiDistanceMeters": 1.68
+   "poiDistanceMeters": 1.68,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670288,
+    135.500817
+   ]
   },
   {
    "osmId": "node/2345136788",
@@ -3937,7 +5165,14 @@ export const signage = {
    ],
    "frontageMeters": 13.74,
    "buildingGmlId": "bldg_a8af4dbc-77d9-488b-b50f-6e5d23e092bd",
-   "poiDistanceMeters": 1.45
+   "poiDistanceMeters": 1.45,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.67032,
+    135.501215
+   ]
   },
   {
    "osmId": "node/2345136845",
@@ -3945,15 +5180,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "pet",
-   "x": 8.164,
-   "z": -140.841,
+   "x": 9.022,
+   "z": -140.83,
    "normal": [
     0.0124,
     -0.9999
    ],
    "frontageMeters": 11.35,
    "buildingGmlId": "bldg_0e851ae4-a4fe-4888-b7dd-dcd0b7632f02",
-   "poiDistanceMeters": 1.28
+   "poiDistanceMeters": 1.54,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670325,
+    135.501389
+   ]
+  },
+  {
+   "osmId": "node/2345138766",
+   "name": "珈琲カミン",
+   "brand": null,
+   "palette": null,
+   "category": "cafe",
+   "x": -41.153,
+   "z": -137.006,
+   "normal": [
+    -1.0,
+    0.005
+   ],
+   "frontageMeters": 10.5,
+   "buildingGmlId": "bldg_f76cf7a3-550e-4fc2-9bbf-511dd2fff618",
+   "poiDistanceMeters": 0.96,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670302,
+    135.500861
+   ]
   },
   {
    "osmId": "way/224034933",
@@ -3964,12 +5229,19 @@ export const signage = {
    "x": 187.66,
    "z": -25.815,
    "normal": [
-    0.9999,
-    0.0115
+    -0.9999,
+    -0.0115
    ],
    "frontageMeters": 14.2,
-   "buildingGmlId": "bldg_36e96e3c-bcb2-49ae-a5f4-6e43d59c764e",
-   "poiDistanceMeters": 2.78
+   "buildingGmlId": "bldg_b5ea80ab-c442-4796-9fb6-09006118eb70",
+   "poiDistanceMeters": 2.78,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692994,
+    135.5033801
+   ]
   },
   {
    "osmId": "way/223928632",
@@ -3985,7 +5257,14 @@ export const signage = {
    ],
    "frontageMeters": 6.16,
    "buildingGmlId": "bldg_a89f71e8-c3ac-481a-8569-6bae06138145",
-   "poiDistanceMeters": 1.76
+   "poiDistanceMeters": 1.76,
+   "signWidth": 4.13,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678771,
+    135.4991267
+   ]
   },
   {
    "osmId": "node/2312840681",
@@ -4001,7 +5280,14 @@ export const signage = {
    ],
    "frontageMeters": 10.5,
    "buildingGmlId": "bldg_d447a677-91f5-4527-b1ef-a616b41c7fba",
-   "poiDistanceMeters": 2.92
+   "poiDistanceMeters": 2.92,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667725,
+    135.503469
+   ]
   },
   {
    "osmId": "node/2332945244",
@@ -4017,7 +5303,14 @@ export const signage = {
    ],
    "frontageMeters": 15.25,
    "buildingGmlId": "bldg_b34c68dc-f05f-4c4b-917d-ad8edc7bba3d",
-   "poiDistanceMeters": 1.71
+   "poiDistanceMeters": 1.71,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688268,
+    135.5035859
+   ]
   },
   {
    "osmId": "node/4327966489",
@@ -4033,23 +5326,37 @@ export const signage = {
    ],
    "frontageMeters": 8.79,
    "buildingGmlId": "bldg_71b2fb2d-92fb-4585-9988-7567166cb944",
-   "poiDistanceMeters": 0.29
+   "poiDistanceMeters": 0.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6694491,
+    135.4993118
+   ]
   },
   {
-   "osmId": "node/13991613794",
-   "name": "左近焼肉",
+   "osmId": "node/2246263677",
+   "name": "鶴橋アジヨシ",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 213.57,
-   "z": 62.197,
+   "x": 178.345,
+   "z": 185.765,
    "normal": [
-    -0.9996,
-    0.0282
+    0.0049,
+    1.0
    ],
-   "frontageMeters": 3.86,
-   "buildingGmlId": "bldg_c3031fca-170c-4308-ae81-123583e2f7a1",
-   "poiDistanceMeters": 5.37
+   "frontageMeters": 16.23,
+   "buildingGmlId": "bldg_313dcb20-2877-44a4-9f3f-4d7f713f9fac",
+   "poiDistanceMeters": 2.67,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6674166,
+    135.5032478
+   ]
   },
   {
    "osmId": "node/11345870169",
@@ -4057,15 +5364,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -66.434,
-   "z": -136.093,
+   "x": -66.435,
+   "z": -135.121,
    "normal": [
     -1.0,
     -0.0011
    ],
    "frontageMeters": 13.23,
    "buildingGmlId": "bldg_535092e3-8267-4ecc-ba4f-450b224fd4c4",
-   "poiDistanceMeters": 2.69
+   "poiDistanceMeters": 2.86,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702937,
+    135.5006038
+   ]
+  },
+  {
+   "osmId": "node/2332945882",
+   "name": "昌慶苑",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 212.069,
+   "z": 26.022,
+   "normal": [
+    -0.9998,
+    0.0221
+   ],
+   "frontageMeters": 15.1,
+   "buildingGmlId": "bldg_04afe9a0-b530-493e-9df3-13ae3b2b52a8",
+   "poiDistanceMeters": 4.82,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688334,
+    135.5036689
+   ]
   },
   {
    "osmId": "node/4317109595",
@@ -4081,7 +5418,14 @@ export const signage = {
    ],
    "frontageMeters": 11.3,
    "buildingGmlId": "bldg_535092e3-8267-4ecc-ba4f-450b224fd4c4",
-   "poiDistanceMeters": 3.17
+   "poiDistanceMeters": 3.17,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6703081,
+    135.5006972
+   ]
   },
   {
    "osmId": "node/11795061432",
@@ -4097,23 +5441,37 @@ export const signage = {
    ],
    "frontageMeters": 12.23,
    "buildingGmlId": "bldg_71f5f827-85ac-49c3-b2ba-2e09d76c963c",
-   "poiDistanceMeters": 1.86
+   "poiDistanceMeters": 1.86,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669736,
+    135.4995373
+   ]
   },
   {
-   "osmId": "node/2345140155",
-   "name": "CI soul",
+   "osmId": "node/11795061431",
+   "name": "十方",
    "brand": null,
    "palette": null,
-   "category": "clothes",
-   "x": 11.912,
-   "z": -148.048,
+   "category": "restaurant",
+   "x": -166.065,
+   "z": -71.154,
    "normal": [
-    -0.0243,
-    0.9997
+    -0.0318,
+    -0.9995
    ],
-   "frontageMeters": 10.92,
-   "buildingGmlId": "bldg_bccde638-e863-4d4e-ab31-bb9efeb7686a",
-   "poiDistanceMeters": 0.39
+   "frontageMeters": 14.3,
+   "buildingGmlId": "bldg_1bc8a2bd-7773-4ca8-a26e-94f537926d65",
+   "poiDistanceMeters": 1.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6696973,
+    135.4994866
+   ]
   },
   {
    "osmId": "node/2604104537",
@@ -4124,44 +5482,65 @@ export const signage = {
    "x": -214.292,
    "z": 32.685,
    "normal": [
-    -0.9993,
-    0.0373
+    0.9993,
+    -0.0373
    ],
    "frontageMeters": 15.01,
-   "buildingGmlId": "bldg_c50c00e0-079b-4d77-b6f2-0fd2d1cb282a",
-   "poiDistanceMeters": 1.14
+   "buildingGmlId": "bldg_cc2e6c09-b588-4f01-8c48-41b734dc302c",
+   "poiDistanceMeters": 1.14,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668772,
+    135.498947
+   ]
   },
   {
-   "osmId": "node/14112212024",
-   "name": "DISTANCE",
+   "osmId": "node/2345137195",
+   "name": "pure paradice",
    "brand": null,
    "palette": null,
-   "category": "shoes",
-   "x": -7.751,
-   "z": -148.46,
+   "category": "clothes",
+   "x": -13.481,
+   "z": -148.535,
    "normal": [
     -0.0132,
     0.9999
    ],
    "frontageMeters": 13.74,
    "buildingGmlId": "bldg_b8f7560f-a3db-4f6b-84d9-16b9776ee1e3",
-   "poiDistanceMeters": 2.46
+   "poiDistanceMeters": 1.68,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670421,
+    135.501153
+   ]
   },
   {
-   "osmId": "node/2332945882",
-   "name": "昌慶苑",
+   "osmId": "node/5232959123",
+   "name": "ビアードパパ",
    "brand": null,
    "palette": null,
-   "category": "restaurant",
-   "x": 211.917,
-   "z": 19.125,
+   "category": "pastry",
+   "x": -64.883,
+   "z": -139.116,
    "normal": [
-    0.9998,
-    -0.0221
+    -0.7129,
+    -0.7012
    ],
-   "frontageMeters": 15.1,
-   "buildingGmlId": "bldg_b34c68dc-f05f-4c4b-917d-ad8edc7bba3d",
-   "poiDistanceMeters": 4.82
+   "frontageMeters": 4.59,
+   "buildingGmlId": "bldg_535092e3-8267-4ecc-ba4f-450b224fd4c4",
+   "poiDistanceMeters": 2.73,
+   "signWidth": 3.07,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6703037,
+    135.5006126
+   ]
   },
   {
    "osmId": "node/12548075316",
@@ -4169,36 +5548,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "cafe",
-   "x": -189.45,
-   "z": -38.383,
+   "x": -189.456,
+   "z": -39.538,
    "normal": [
     -1.0,
     0.005
    ],
    "frontageMeters": 9.03,
    "buildingGmlId": "bldg_d7766876-75ce-4ecb-b413-91e1ffe01661",
-   "poiDistanceMeters": 0.54
-  },
-  {
-   "osmId": "node/13077809730",
-   "name": "ローソン",
-   "brand": "LAWSON",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#7cc5ea",
-    "stripeB": "#0072bc",
-    "text": "#0072bc"
-   },
-   "category": "convenience",
-   "x": 184.048,
-   "z": -48.649,
-   "normal": [
-    -1.0,
-    0.0029
-   ],
-   "frontageMeters": 12.66,
-   "buildingGmlId": "bldg_ebf832c7-f2f9-4c0e-b093-f29291b4d29c",
-   "poiDistanceMeters": 3.17
+   "poiDistanceMeters": 1.28,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669413,
+    135.4992367
+   ]
   },
   {
    "osmId": "node/2326982270",
@@ -4214,39 +5579,14 @@ export const signage = {
    ],
    "frontageMeters": 13.49,
    "buildingGmlId": "bldg_9c622f5c-6aea-4d55-bb55-71fdbd35ea0a",
-   "poiDistanceMeters": 2.91
-  },
-  {
-   "osmId": "node/2246263677",
-   "name": "鶴橋アジヨシ",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 185.247,
-   "z": 185.731,
-   "normal": [
-    -0.0049,
-    -1.0
-   ],
-   "frontageMeters": 16.23,
-   "buildingGmlId": "bldg_f6551f71-ef46-4b5c-88ae-be06cc202d78",
-   "poiDistanceMeters": 2.67
-  },
-  {
-   "osmId": "node/2345136930",
-   "name": "燒肉一丁",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -33.327,
-   "z": -147.739,
-   "normal": [
-    -0.0217,
-    0.9998
-   ],
-   "frontageMeters": 18.74,
-   "buildingGmlId": "bldg_2d282dbe-8bae-49d3-ba31-99848b78592b",
-   "poiDistanceMeters": 8.47
+   "poiDistanceMeters": 2.91,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66804,
+    135.503627
+   ]
   },
   {
    "osmId": "node/2374800733",
@@ -4262,7 +5602,42 @@ export const signage = {
    ],
    "frontageMeters": 34.62,
    "buildingGmlId": "bldg_b170b507-9622-4ffe-b06c-b1feeb3491e4",
-   "poiDistanceMeters": 3.75
+   "poiDistanceMeters": 3.75,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670286,
+    135.502067
+   ]
+  },
+  {
+   "osmId": "node/13077809730",
+   "name": "ローソン",
+   "brand": "LAWSON",
+   "palette": {
+    "fascia": "#ffffff",
+    "stripeA": "#7cc5ea",
+    "stripeB": "#0072bc",
+    "text": "#0072bc"
+   },
+   "category": "convenience",
+   "x": 187.667,
+   "z": -45.339,
+   "normal": [
+    0.0029,
+    1.0
+   ],
+   "frontageMeters": 7.85,
+   "buildingGmlId": "bldg_ebf832c7-f2f9-4c0e-b093-f29291b4d29c",
+   "poiDistanceMeters": 3.35,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695056,
+    135.5033449
+   ]
   },
   {
    "osmId": "node/4711638492",
@@ -4278,7 +5653,14 @@ export const signage = {
    ],
    "frontageMeters": 17.99,
    "buildingGmlId": "bldg_8aa9679c-ae5f-443b-b757-1b1f79d779ea",
-   "poiDistanceMeters": 2.27
+   "poiDistanceMeters": 2.27,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667565,
+    135.5034264
+   ]
   },
   {
    "osmId": "node/5283149822",
@@ -4294,7 +5676,37 @@ export const signage = {
    ],
    "frontageMeters": 10.43,
    "buildingGmlId": "bldg_b94c63bc-5220-4f5d-8429-c1bcf1469340",
-   "poiDistanceMeters": 4.31
+   "poiDistanceMeters": 4.31,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704335,
+    135.5017579
+   ]
+  },
+  {
+   "osmId": "node/11795061433",
+   "name": "ジーロンド",
+   "brand": null,
+   "palette": null,
+   "category": "jewelry",
+   "x": -170.096,
+   "z": -71.026,
+   "normal": [
+    0.0318,
+    0.9995
+   ],
+   "frontageMeters": 14.3,
+   "buildingGmlId": "bldg_71f5f827-85ac-49c3-b2ba-2e09d76c963c",
+   "poiDistanceMeters": 1.34,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697094,
+    135.4994278
+   ]
   },
   {
    "osmId": "node/12229610602",
@@ -4302,31 +5714,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -19.993,
-   "z": -150.851,
+   "x": -19.994,
+   "z": -151.219,
    "normal": [
     1.0,
     -0.0049
    ],
    "frontageMeters": 12.97,
    "buildingGmlId": "bldg_7ea4e75e-a7a7-4bc3-949f-957477babdf8",
-   "poiDistanceMeters": 1.27
-  },
-  {
-   "osmId": "node/11990197745",
-   "name": "串料理 いづも",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 203.911,
-   "z": 153.385,
-   "normal": [
-    0.0049,
-    1.0
-   ],
-   "frontageMeters": 8.74,
-   "buildingGmlId": "bldg_2cdd6ee0-6338-48e2-9282-bb7fc6b5345f",
-   "poiDistanceMeters": 1.57
+   "poiDistanceMeters": 1.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704267,
+    135.5010678
+   ]
   },
   {
    "osmId": "node/2349195809",
@@ -4342,23 +5745,14 @@ export const signage = {
    ],
    "frontageMeters": 20.64,
    "buildingGmlId": "bldg_9a718f40-09cb-43d8-b8bc-5ea2795f25cd",
-   "poiDistanceMeters": 2.3
-  },
-  {
-   "osmId": "node/11795061433",
-   "name": "ジーロンド",
-   "brand": null,
-   "palette": null,
-   "category": "jewelry",
-   "x": -171.401,
-   "z": -70.984,
-   "normal": [
-    -0.0318,
-    -0.9995
-   ],
-   "frontageMeters": 14.3,
-   "buildingGmlId": "bldg_1bc8a2bd-7773-4ca8-a26e-94f537926d65",
-   "poiDistanceMeters": 0.28
+   "poiDistanceMeters": 2.3,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669318,
+    135.503447
+   ]
   },
   {
    "osmId": "node/2350970960",
@@ -4369,12 +5763,19 @@ export const signage = {
    "x": 99.585,
    "z": -128.88,
    "normal": [
-    -0.0049,
-    -1.0
+    0.0049,
+    1.0
    ],
    "frontageMeters": 6.25,
-   "buildingGmlId": "bldg_722b3efa-b6ca-4134-bbb5-4b92cea01eb3",
-   "poiDistanceMeters": 0.14
+   "buildingGmlId": "bldg_28a570f2-ec45-4040-8aa0-77831e2fe6bb",
+   "poiDistanceMeters": 0.14,
+   "signWidth": 4.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.67023,
+    135.5023877
+   ]
   },
   {
    "osmId": "node/2326982406",
@@ -4390,7 +5791,88 @@ export const signage = {
    ],
    "frontageMeters": 22.35,
    "buildingGmlId": "bldg_64344250-ef6c-4bbe-aa4b-931923a9acd1",
-   "poiDistanceMeters": 3.38
+   "poiDistanceMeters": 3.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668058,
+    135.503718
+   ]
+  },
+  {
+   "osmId": "node/2345136936",
+   "name": "わら屋",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": -23.454,
+   "z": -152.875,
+   "normal": [
+    1.0,
+    0.0033
+   ],
+   "frontageMeters": 28.22,
+   "buildingGmlId": "bldg_2d282dbe-8bae-49d3-ba31-99848b78592b",
+   "poiDistanceMeters": 0.17,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670445,
+    135.501042
+   ]
+  },
+  {
+   "osmId": "node/2604104357",
+   "name": "ローソン",
+   "brand": "LAWSON",
+   "palette": {
+    "fascia": "#ffffff",
+    "stripeA": "#7cc5ea",
+    "stripeB": "#0072bc",
+    "text": "#0072bc"
+   },
+   "category": "convenience",
+   "x": -220.596,
+   "z": 33.904,
+   "normal": [
+    0.9996,
+    -0.0286
+   ],
+   "frontageMeters": 15.25,
+   "buildingGmlId": "bldg_460bd3cd-9d0b-41cf-9f9f-d3232802ae98",
+   "poiDistanceMeters": 1.52,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668761,
+    135.498874
+   ]
+  },
+  {
+   "osmId": "node/2345140589",
+   "name": "十字屋",
+   "brand": null,
+   "palette": null,
+   "category": "shoes",
+   "x": -6.31,
+   "z": -154.867,
+   "normal": [
+    0.005,
+    1.0
+   ],
+   "frontageMeters": 13.99,
+   "buildingGmlId": "bldg_14480047-1b4e-4c46-905b-648a05a10f1d",
+   "poiDistanceMeters": 1.56,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670477,
+    135.501231
+   ]
   },
   {
    "osmId": "node/10613162767",
@@ -4406,44 +5888,37 @@ export const signage = {
    ],
    "frontageMeters": 12.3,
    "buildingGmlId": "bldg_8c5d7e61-9fbf-4a71-9606-5aaf61992280",
-   "poiDistanceMeters": 2.13
+   "poiDistanceMeters": 2.13,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704389,
+    135.5016643
+   ]
   },
   {
-   "osmId": "node/2345140589",
-   "name": "十字屋",
+   "osmId": "node/11990197744",
+   "name": "中津川",
    "brand": null,
    "palette": null,
-   "category": "shoes",
-   "x": -13.207,
-   "z": -154.833,
+   "category": "restaurant",
+   "x": 207.198,
+   "z": 153.369,
    "normal": [
-    0.005,
+    0.0049,
     1.0
    ],
-   "frontageMeters": 13.99,
-   "buildingGmlId": "bldg_14480047-1b4e-4c46-905b-648a05a10f1d",
-   "poiDistanceMeters": 1.56
-  },
-  {
-   "osmId": "node/2604104357",
-   "name": "ローソン",
-   "brand": "LAWSON",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#7cc5ea",
-    "stripeB": "#0072bc",
-    "text": "#0072bc"
-   },
-   "category": "convenience",
-   "x": -220.792,
-   "z": 27.01,
-   "normal": [
-    -0.9996,
-    0.0286
-   ],
-   "frontageMeters": 15.25,
-   "buildingGmlId": "bldg_cc2e6c09-b588-4f01-8c48-41b734dc302c",
-   "poiDistanceMeters": 1.52
+   "frontageMeters": 8.74,
+   "buildingGmlId": "bldg_2cdd6ee0-6338-48e2-9282-bb7fc6b5345f",
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676995,
+    135.503563
+   ]
   },
   {
    "osmId": "node/14124482528",
@@ -4459,7 +5934,14 @@ export const signage = {
    ],
    "frontageMeters": 11.07,
    "buildingGmlId": "bldg_4a2c5583-439d-4300-985c-6a5c04f8e674",
-   "poiDistanceMeters": 2.2
+   "poiDistanceMeters": 2.2,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704212,
+    135.5006371
+   ]
   },
   {
    "osmId": "node/2345140282",
@@ -4475,7 +5957,14 @@ export const signage = {
    ],
    "frontageMeters": 10.99,
    "buildingGmlId": "bldg_8b816007-65ec-4f90-98c0-acf4dd23a7a3",
-   "poiDistanceMeters": 0.19
+   "poiDistanceMeters": 0.19,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670479,
+    135.50143
+   ]
   },
   {
    "osmId": "node/2332947592",
@@ -4491,7 +5980,14 @@ export const signage = {
    ],
    "frontageMeters": 14.87,
    "buildingGmlId": "bldg_b2b7a8ac-70fa-4cdc-bb4a-916a885c9cfe",
-   "poiDistanceMeters": 3.18
+   "poiDistanceMeters": 3.18,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688293,
+    135.5037611
+   ]
   },
   {
    "osmId": "node/4967159221",
@@ -4507,7 +6003,37 @@ export const signage = {
    ],
    "frontageMeters": 16.27,
    "buildingGmlId": "bldg_4e92d6bd-5320-4645-afa0-5e8e3315b493",
-   "poiDistanceMeters": 2.32
+   "poiDistanceMeters": 2.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704273,
+    135.5019298
+   ]
+  },
+  {
+   "osmId": "node/9438511817",
+   "name": "スタンドうみねこ",
+   "brand": null,
+   "palette": null,
+   "category": "bar",
+   "x": 60.477,
+   "z": -150.775,
+   "normal": [
+    -0.9999,
+    -0.0104
+   ],
+   "frontageMeters": 16.0,
+   "buildingGmlId": "bldg_8dcaafcc-68f3-4403-b449-f638647085b6",
+   "poiDistanceMeters": 2.85,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704258,
+    135.5019917
+   ]
   },
   {
    "osmId": "node/4975056923",
@@ -4523,7 +6049,14 @@ export const signage = {
    ],
    "frontageMeters": 6.24,
    "buildingGmlId": "bldg_23cc65d6-484d-442b-b471-43b6fc6fe061",
-   "poiDistanceMeters": 1.39
+   "poiDistanceMeters": 1.39,
+   "signWidth": 4.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6703044,
+    135.5023912
+   ]
   },
   {
    "osmId": "node/5603946009",
@@ -4539,7 +6072,14 @@ export const signage = {
    ],
    "frontageMeters": 15.27,
    "buildingGmlId": "bldg_038f1284-4762-499e-a4d3-cb437d330a7d",
-   "poiDistanceMeters": 1.76
+   "poiDistanceMeters": 1.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700781,
+    135.49976
+   ]
   },
   {
    "osmId": "node/6807910188",
@@ -4555,23 +6095,14 @@ export const signage = {
    ],
    "frontageMeters": 20.59,
    "buildingGmlId": "bldg_86221e0c-a147-495a-b8a2-91d125d5135a",
-   "poiDistanceMeters": 4.01
-  },
-  {
-   "osmId": "node/2345137223",
-   "name": "えびす",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -23.433,
-   "z": -159.314,
-   "normal": [
-    -1.0,
-    -0.0033
-   ],
-   "frontageMeters": 28.22,
-   "buildingGmlId": "bldg_41769b44-c1af-40ef-ac1d-6f733aca9cc5",
-   "poiDistanceMeters": 4.19
+   "poiDistanceMeters": 4.01,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704211,
+    135.5021513
+   ]
   },
   {
    "osmId": "node/2374801538",
@@ -4587,7 +6118,14 @@ export const signage = {
    ],
    "frontageMeters": 20.06,
    "buildingGmlId": "bldg_b94c63bc-5220-4f5d-8429-c1bcf1469340",
-   "poiDistanceMeters": 5.07
+   "poiDistanceMeters": 5.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704766,
+    135.501756
+   ]
   },
   {
    "osmId": "node/6412039689",
@@ -4608,23 +6146,14 @@ export const signage = {
    ],
    "frontageMeters": 13.0,
    "buildingGmlId": "bldg_986e13e2-1d28-41ed-8690-565f12bb4ceb",
-   "poiDistanceMeters": 3.69
-  },
-  {
-   "osmId": "node/12364347801",
-   "name": "K-Pop Shop",
-   "brand": null,
-   "palette": null,
-   "category": "variety_store",
-   "x": -1.991,
-   "z": -163.24,
-   "normal": [
-    0.999,
-    0.045
-   ],
-   "frontageMeters": 5.01,
-   "buildingGmlId": "bldg_04692d77-d509-4465-800e-ec66b2cdfc36",
-   "poiDistanceMeters": 0.91
+   "poiDistanceMeters": 3.69,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695093,
+    135.5034842
+   ]
   },
   {
    "osmId": "node/6385214387",
@@ -4635,28 +6164,65 @@ export const signage = {
    "x": 197.821,
    "z": 190.348,
    "normal": [
-    -0.9993,
-    0.0371
+    0.9993,
+    -0.0371
    ],
    "frontageMeters": 15.5,
-   "buildingGmlId": "bldg_269381b4-f977-40ba-84e4-0789b43e1046",
-   "poiDistanceMeters": 1.88
+   "buildingGmlId": "bldg_1379137f-190a-4705-a963-71f83b237f83",
+   "poiDistanceMeters": 1.88,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673506,
+    135.5034402
+   ]
   },
   {
-   "osmId": "node/9438511817",
-   "name": "スタンドうみねこ",
+   "osmId": "node/12364347801",
+   "name": "K-Pop Shop",
    "brand": null,
    "palette": null,
-   "category": "bar",
-   "x": 60.549,
-   "z": -157.674,
+   "category": "variety_store",
+   "x": -1.978,
+   "z": -163.535,
    "normal": [
-    0.9999,
-    0.0104
+    0.999,
+    0.045
    ],
-   "frontageMeters": 16.0,
-   "buildingGmlId": "bldg_4e92d6bd-5320-4645-afa0-5e8e3315b493",
-   "poiDistanceMeters": 2.85
+   "frontageMeters": 5.01,
+   "buildingGmlId": "bldg_04692d77-d509-4465-800e-ec66b2cdfc36",
+   "poiDistanceMeters": 0.96,
+   "signWidth": 3.35,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6705388,
+    135.5012683
+   ]
+  },
+  {
+   "osmId": "node/5015504521",
+   "name": "すし処 錦",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 234.47,
+   "z": 79.339,
+   "normal": [
+    0.0494,
+    0.9988
+   ],
+   "frontageMeters": 11.25,
+   "buildingGmlId": "bldg_d8d56dca-8d75-4562-8cf9-7d95a8cb9c05",
+   "poiDistanceMeters": 3.41,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683728,
+    135.5038882
+   ]
   },
   {
    "osmId": "node/2326982732",
@@ -4672,55 +6238,14 @@ export const signage = {
    ],
    "frontageMeters": 14.48,
    "buildingGmlId": "bldg_64344250-ef6c-4bbe-aa4b-931923a9acd1",
-   "poiDistanceMeters": 2.36
-  },
-  {
-   "osmId": "node/5142511623",
-   "name": "ATMOS",
-   "brand": null,
-   "palette": null,
-   "category": "shoes",
-   "x": -10.068,
-   "z": -166.8,
-   "normal": [
-    -0.0193,
-    0.9998
-   ],
-   "frontageMeters": 21.04,
-   "buildingGmlId": "bldg_41769b44-c1af-40ef-ac1d-6f733aca9cc5",
-   "poiDistanceMeters": 1.39
-  },
-  {
-   "osmId": "node/2345136936",
-   "name": "わら屋",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -23.409,
-   "z": -166.675,
-   "normal": [
-    1.0,
-    0.0033
-   ],
-   "frontageMeters": 28.22,
-   "buildingGmlId": "bldg_2d282dbe-8bae-49d3-ba31-99848b78592b",
-   "poiDistanceMeters": 0.17
-  },
-  {
-   "osmId": "node/5015504521",
-   "name": "すし処 錦",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 236.887,
-   "z": 79.219,
-   "normal": [
-    0.0494,
-    0.9988
-   ],
-   "frontageMeters": 11.25,
-   "buildingGmlId": "bldg_d8d56dca-8d75-4562-8cf9-7d95a8cb9c05",
-   "poiDistanceMeters": 2.21
+   "poiDistanceMeters": 2.36,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668034,
+    135.503811
+   ]
   },
   {
    "osmId": "node/2350973772",
@@ -4736,7 +6261,14 @@ export const signage = {
    ],
    "frontageMeters": 4.12,
    "buildingGmlId": "bldg_20592353-24cd-478e-bd7b-24ca427ea1ed",
-   "poiDistanceMeters": 2.66
+   "poiDistanceMeters": 2.66,
+   "signWidth": 2.76,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670411,
+    135.5023989
+   ]
   },
   {
    "osmId": "node/2604108994",
@@ -4752,7 +6284,14 @@ export const signage = {
    ],
    "frontageMeters": 13.05,
    "buildingGmlId": "bldg_c57e9e6a-29e9-4469-8fb6-c41a28461a6a",
-   "poiDistanceMeters": 1.82
+   "poiDistanceMeters": 1.82,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669988,
+    135.499471
+   ]
   },
   {
    "osmId": "node/2332951165",
@@ -4768,7 +6307,37 @@ export const signage = {
    ],
    "frontageMeters": 13.01,
    "buildingGmlId": "bldg_4627a63a-9a4b-4501-a552-cc62ec40519d",
-   "poiDistanceMeters": 3.8
+   "poiDistanceMeters": 3.8,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688364,
+    135.5039025
+   ]
+  },
+  {
+   "osmId": "node/2345140993",
+   "name": "BODY FOCUS",
+   "brand": null,
+   "palette": null,
+   "category": "erotic",
+   "x": -4.955,
+   "z": -170.665,
+   "normal": [
+    -0.0076,
+    1.0
+   ],
+   "frontageMeters": 19.98,
+   "buildingGmlId": "bldg_1fe6e9e2-c289-4850-b970-01f6d6e09808",
+   "poiDistanceMeters": 1.51,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670619,
+    135.501246
+   ]
   },
   {
    "osmId": "node/4686268492",
@@ -4784,7 +6353,14 @@ export const signage = {
    ],
    "frontageMeters": 16.49,
    "buildingGmlId": "bldg_e042e95d-6a9d-4b7f-9730-6445d364b27f",
-   "poiDistanceMeters": 5.75
+   "poiDistanceMeters": 5.75,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702842,
+    135.5000344
+   ]
   },
   {
    "osmId": "node/13903286808",
@@ -4800,7 +6376,14 @@ export const signage = {
    ],
    "frontageMeters": 15.26,
    "buildingGmlId": "bldg_2b7e2e41-2a6a-47da-b023-5cf2bf0c4c4c",
-   "poiDistanceMeters": 1.91
+   "poiDistanceMeters": 1.91,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667377,
+    135.503603
+   ]
   },
   {
    "osmId": "node/14124215852",
@@ -4816,7 +6399,14 @@ export const signage = {
    ],
    "frontageMeters": 8.5,
    "buildingGmlId": "bldg_8c12ee79-a976-4ebc-9d9d-d5a1fa663178",
-   "poiDistanceMeters": 2.78
+   "poiDistanceMeters": 2.78,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692867,
+    135.498882
+   ]
   },
   {
    "osmId": "node/4211727790",
@@ -4832,7 +6422,14 @@ export const signage = {
    ],
    "frontageMeters": 12.4,
    "buildingGmlId": "bldg_40e57152-29f2-4870-84a3-53445ac919ec",
-   "poiDistanceMeters": 4.07
+   "poiDistanceMeters": 4.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702404,
+    135.5027542
+   ]
   },
   {
    "osmId": "node/2604104644",
@@ -4848,7 +6445,14 @@ export const signage = {
    ],
    "frontageMeters": 17.36,
    "buildingGmlId": "bldg_aedf5c04-6df9-4eed-8fe2-82f06cc28059",
-   "poiDistanceMeters": 1.6
+   "poiDistanceMeters": 1.6,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66879,
+    135.49871
+   ]
   },
   {
    "osmId": "node/5040278660",
@@ -4859,12 +6463,19 @@ export const signage = {
    "x": 220.569,
    "z": 173.305,
    "normal": [
-    0.9998,
-    -0.0183
+    -0.9998,
+    0.0183
    ],
    "frontageMeters": 18.06,
-   "buildingGmlId": "bldg_49cd4bd5-a2c9-4763-95f0-540ba73608fb",
-   "poiDistanceMeters": 2.13
+   "buildingGmlId": "bldg_6561d3a8-813a-4957-8e91-cc555d502b84",
+   "poiDistanceMeters": 2.13,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6675052,
+    135.5037324
+   ]
   },
   {
    "osmId": "node/7324971756",
@@ -4872,15 +6483,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": 228.015,
-   "z": 161.804,
+   "x": 228.008,
+   "z": 163.444,
    "normal": [
     -1.0,
     -0.0042
    ],
    "frontageMeters": 27.5,
    "buildingGmlId": "bldg_0005b24d-1e40-4dc6-9901-f647e54b9e7c",
-   "poiDistanceMeters": 0.57
+   "poiDistanceMeters": 1.74,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676085,
+    135.5037967
+   ]
   },
   {
    "osmId": "node/2604110469",
@@ -4896,7 +6514,14 @@ export const signage = {
    ],
    "frontageMeters": 16.26,
    "buildingGmlId": "bldg_8484c623-d1eb-405c-9813-e0cefa953869",
-   "poiDistanceMeters": 3.06
+   "poiDistanceMeters": 3.06,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670229,
+    135.499639
+   ]
   },
   {
    "osmId": "node/2604109296",
@@ -4912,7 +6537,37 @@ export const signage = {
    ],
    "frontageMeters": 12.57,
    "buildingGmlId": "bldg_4bc4f865-5288-4fc1-9bb4-8d8f1801e392",
-   "poiDistanceMeters": 3.58
+   "poiDistanceMeters": 3.58,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670145,
+    135.499491
+   ]
+  },
+  {
+   "osmId": "node/5462701923",
+   "name": "Kennyasia",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": 247.267,
+   "z": 91.247,
+   "normal": [
+    -0.9998,
+    0.0199
+   ],
+   "frontageMeters": 7.87,
+   "buildingGmlId": "bldg_fbf334dd-bb94-4522-b208-dfc557dbc533",
+   "poiDistanceMeters": 5.88,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6682422,
+    135.5040649
+   ]
   },
   {
    "osmId": "node/2374804140",
@@ -4928,23 +6583,42 @@ export const signage = {
    ],
    "frontageMeters": 37.75,
    "buildingGmlId": "bldg_86221e0c-a147-495a-b8a2-91d125d5135a",
-   "poiDistanceMeters": 5.49
+   "poiDistanceMeters": 5.49,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670537,
+    135.502227
+   ]
   },
   {
-   "osmId": "node/2345141379",
-   "name": "EL RODEO",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": 12.975,
-   "z": -180.432,
+   "osmId": "node/2125099463",
+   "name": "ツルハドラッグ",
+   "brand": "ツルハドラッグ",
+   "palette": {
+    "fascia": "#ffd400",
+    "stripeA": "#0068b7",
+    "stripeB": "#00a94f",
+    "text": "#0068b7"
+   },
+   "category": "pharmacy",
+   "x": 18.864,
+   "z": -180.37,
    "normal": [
     0.0104,
     -0.9999
    ],
    "frontageMeters": 16.3,
    "buildingGmlId": "bldg_e5c0f119-396c-478e-92bc-899269dde8cb",
-   "poiDistanceMeters": 2.51
+   "poiDistanceMeters": 5.57,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6706426,
+    135.5015054
+   ]
   },
   {
    "osmId": "node/2604108805",
@@ -4965,97 +6639,37 @@ export const signage = {
    ],
    "frontageMeters": 19.65,
    "buildingGmlId": "bldg_0f58301a-59c6-4211-bcd6-3e077411371f",
-   "poiDistanceMeters": 1.96
+   "poiDistanceMeters": 1.96,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669988,
+    135.499275
+   ]
   },
   {
-   "osmId": "node/2345141281",
-   "name": "Adidas",
-   "brand": "Adidas",
-   "palette": null,
-   "category": "sports",
-   "x": 22.8,
-   "z": -185.238,
-   "normal": [
-    0.0104,
-    -0.9999
-   ],
-   "frontageMeters": 31.83,
-   "buildingGmlId": "bldg_e5c0f119-396c-478e-92bc-899269dde8cb",
-   "poiDistanceMeters": 7.33
-  },
-  {
-   "osmId": "node/5604173661",
-   "name": "エディオン",
-   "brand": "エディオン",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#00a0e2",
-    "stripeB": "#e60012",
-    "text": "#0068b7"
-   },
-   "category": "electronics",
-   "x": 254.547,
-   "z": 43.877,
-   "normal": [
-    -0.0348,
-    -0.9994
-   ],
-   "frontageMeters": 23.94,
-   "buildingGmlId": "bldg_3b3c6f23-ad2e-46b1-ace6-bb51c4c2f935",
-   "poiDistanceMeters": 10.67
-  },
-  {
-   "osmId": "node/6206933986",
-   "name": "ダイソー",
-   "brand": "ダイソー",
-   "palette": {
-    "fascia": "#fff2b0",
-    "stripeA": "#e60012",
-    "stripeB": "#e60012",
-    "text": "#d8121c"
-   },
-   "category": "variety_store",
-   "x": 30.786,
-   "z": -185.154,
-   "normal": [
-    0.0104,
-    -0.9999
-   ],
-   "frontageMeters": 31.83,
-   "buildingGmlId": "bldg_e5c0f119-396c-478e-92bc-899269dde8cb",
-   "poiDistanceMeters": 7.51
-  },
-  {
-   "osmId": "node/12644585278",
-   "name": "ファイナルファンタジー エオルゼアカフェ in OSAKA",
-   "brand": "ファイナルファンタジー エオルゼアカフェ",
-   "palette": null,
-   "category": "cafe",
-   "x": 256.65,
-   "z": 69.775,
-   "normal": [
-    0.9994,
-    -0.0346
-   ],
-   "frontageMeters": 5.12,
-   "buildingGmlId": "bldg_3b3c6f23-ad2e-46b1-ace6-bb51c4c2f935",
-   "poiDistanceMeters": 9.51
-  },
-  {
-   "osmId": "node/14190797054",
-   "name": "pillow by recovery",
+   "osmId": "node/10728725029",
+   "name": "Slices",
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": 90.525,
-   "z": -173.998,
+   "x": -148.525,
+   "z": -135.115,
    "normal": [
-    0.9999,
-    0.0149
+    -0.9994,
+    0.0347
    ],
-   "frontageMeters": 37.75,
-   "buildingGmlId": "bldg_86221e0c-a147-495a-b8a2-91d125d5135a",
-   "poiDistanceMeters": 5.96
+   "frontageMeters": 16.94,
+   "buildingGmlId": "bldg_f0262af4-b9ae-4069-9d02-e1a4c9f93ac1",
+   "poiDistanceMeters": 2.19,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702856,
+    135.4997017
+   ]
   },
   {
    "osmId": "node/11795005839",
@@ -5071,23 +6685,14 @@ export const signage = {
    ],
    "frontageMeters": 13.55,
    "buildingGmlId": "bldg_fd452dd9-d737-46bf-90dd-7f6b9387c04b",
-   "poiDistanceMeters": 2.21
-  },
-  {
-   "osmId": "node/5462701923",
-   "name": "Kennyasia",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 258.925,
-   "z": 91.475,
-   "normal": [
-    1.0,
-    -0.0049
-   ],
-   "frontageMeters": 6.9,
-   "buildingGmlId": "bldg_fbf334dd-bb94-4522-b208-dfc557dbc533",
-   "poiDistanceMeters": 5.78
+   "poiDistanceMeters": 2.21,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697015,
+    135.4988827
+   ]
   },
   {
    "osmId": "node/7296198666",
@@ -5103,7 +6708,14 @@ export const signage = {
    ],
    "frontageMeters": 15.77,
    "buildingGmlId": "bldg_a20dfe8e-3bef-43c0-a63a-3b61a5dee22e",
-   "poiDistanceMeters": 1.7
+   "poiDistanceMeters": 1.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704376,
+    135.5028322
+   ]
   },
   {
    "osmId": "node/13077809735",
@@ -5119,23 +6731,14 @@ export const signage = {
    ],
    "frontageMeters": 14.0,
    "buildingGmlId": "bldg_e14fe02f-a346-4bc6-84c2-0b9641d7329c",
-   "poiDistanceMeters": 2.88
-  },
-  {
-   "osmId": "node/2125102619",
-   "name": "Green bar",
-   "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": -6.063,
-   "z": -193.417,
-   "normal": [
-    0.0147,
-    -0.9999
-   ],
-   "frontageMeters": 37.3,
-   "buildingGmlId": "bldg_9cd93284-2979-4071-b399-4207535a00f8",
-   "poiDistanceMeters": 3.25
+   "poiDistanceMeters": 2.88,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688612,
+    135.5041476
+   ]
   },
   {
    "osmId": "node/2354665746",
@@ -5146,12 +6749,19 @@ export const signage = {
    "x": 255.538,
    "z": 129.785,
    "normal": [
-    1.0,
-    0.0064
+    -1.0,
+    -0.0064
    ],
    "frontageMeters": 8.61,
    "buildingGmlId": "bldg_2950ddbd-0670-4273-8578-eafaadb79dc8",
-   "poiDistanceMeters": 2.37
+   "poiDistanceMeters": 2.37,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667897,
+    135.504117
+   ]
   },
   {
    "osmId": "node/2604106245",
@@ -5167,28 +6777,14 @@ export const signage = {
    ],
    "frontageMeters": 19.3,
    "buildingGmlId": "bldg_6fc500d9-26d7-4a8d-896a-9443d5e20195",
-   "poiDistanceMeters": 1.66
-  },
-  {
-   "osmId": "way/223477618",
-   "name": "ファミリーマート",
-   "brand": "FamilyMart",
-   "palette": {
-    "fascia": "#f2efe4",
-    "stripeA": "#33a95c",
-    "stripeB": "#008548",
-    "text": "#005740"
-   },
-   "category": "convenience",
-   "x": -171.913,
-   "z": -131.807,
-   "normal": [
-    -0.9996,
-    0.0278
-   ],
-   "frontageMeters": 11.76,
-   "buildingGmlId": "bldg_06d7e7ad-f90c-4ee8-a8c9-b30af6096be6",
-   "poiDistanceMeters": 6.02
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669451,
+    135.498715
+   ]
   },
   {
    "osmId": "node/6349557185",
@@ -5204,7 +6800,14 @@ export const signage = {
    ],
    "frontageMeters": 7.15,
    "buildingGmlId": "bldg_0005b24d-1e40-4dc6-9901-f647e54b9e7c",
-   "poiDistanceMeters": 1.98
+   "poiDistanceMeters": 1.98,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673323,
+    135.5038752
+   ]
   },
   {
    "osmId": "node/11795005844",
@@ -5212,15 +6815,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "fast_food",
-   "x": -226.304,
-   "z": -70.483,
+   "x": -226.294,
+   "z": -70.136,
    "normal": [
     -0.9996,
     0.0281
    ],
    "frontageMeters": 10.05,
    "buildingGmlId": "bldg_fd452dd9-d737-46bf-90dd-7f6b9387c04b",
-   "poiDistanceMeters": 1.46
+   "poiDistanceMeters": 1.5,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697027,
+    135.4988442
+   ]
   },
   {
    "osmId": "node/2349198136",
@@ -5231,60 +6841,65 @@ export const signage = {
    "x": 232.055,
    "z": -63.133,
    "normal": [
-    1.0,
-    0.0016
+    -1.0,
+    -0.0016
    ],
    "frontageMeters": 29.4,
-   "buildingGmlId": "bldg_74702828-e194-44a9-958a-342b6463ecfe",
-   "poiDistanceMeters": 4.89
+   "buildingGmlId": "bldg_3e7feb21-e5e3-4856-a57f-52c6177fe745",
+   "poiDistanceMeters": 4.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669636,
+    135.503888
+   ]
   },
   {
-   "osmId": "node/3921510857",
-   "name": "味穂",
+   "osmId": "node/14137871477",
+   "name": "#C-pla+",
    "brand": null,
    "palette": null,
-   "category": "restaurant",
-   "x": -178.705,
-   "z": -130.187,
+   "category": "collector",
+   "x": -6.0,
+   "z": -199.131,
    "normal": [
-    1.0,
-    0.0092
+    -0.002,
+    1.0
    ],
-   "frontageMeters": 21.0,
-   "buildingGmlId": "bldg_037481e7-4088-4f66-a004-4797ca3475f5",
-   "poiDistanceMeters": 6.15
+   "frontageMeters": 40.37,
+   "buildingGmlId": "bldg_13322378-0320-4212-ba12-0f86a1487f03",
+   "poiDistanceMeters": 1.78,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670878,
+    135.5012345
+   ]
   },
   {
-   "osmId": "node/5505560362",
-   "name": "indie clothes shop",
+   "osmId": "node/2125102619",
+   "name": "Green bar",
    "brand": null,
    "palette": null,
-   "category": "clothes",
-   "x": -133.063,
-   "z": -163.278,
+   "category": "cafe",
+   "x": -6.01,
+   "z": -199.131,
    "normal": [
-    1.0,
-    -0.0096
+    0.002,
+    -1.0
    ],
-   "frontageMeters": 32.02,
-   "buildingGmlId": "bldg_c8d4dc08-c776-4a1e-a0b3-0d2f3fb27942",
-   "poiDistanceMeters": 8.84
-  },
-  {
-   "osmId": "node/1863997921",
-   "name": "ミニストップ",
-   "brand": "MINISTOP",
-   "palette": null,
-   "category": "convenience",
-   "x": -151.295,
-   "z": -152.387,
-   "normal": [
-    -0.0641,
-    0.9979
-   ],
-   "frontageMeters": 4.93,
-   "buildingGmlId": "bldg_c8d4dc08-c776-4a1e-a0b3-0d2f3fb27942",
-   "poiDistanceMeters": 6.0
+   "frontageMeters": 40.37,
+   "buildingGmlId": "bldg_12c669d0-8dca-4914-a6ec-04723d9d47bc",
+   "poiDistanceMeters": 2.47,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6708397,
+    135.5012343
+   ]
   },
   {
    "osmId": "node/2287862631",
@@ -5305,7 +6920,14 @@ export const signage = {
    ],
    "frontageMeters": 17.74,
    "buildingGmlId": "bldg_0005b24d-1e40-4dc6-9901-f647e54b9e7c",
-   "poiDistanceMeters": 2.71
+   "poiDistanceMeters": 2.71,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673266,
+    135.5039197
+   ]
   },
   {
    "osmId": "node/2350975622",
@@ -5321,23 +6943,14 @@ export const signage = {
    ],
    "frontageMeters": 16.76,
    "buildingGmlId": "bldg_b145b13b-205d-4ccc-b876-880b1d59a80e",
-   "poiDistanceMeters": 1.66
-  },
-  {
-   "osmId": "node/14137871477",
-   "name": "#C-pla+",
-   "brand": null,
-   "palette": null,
-   "category": "collector",
-   "x": -5.992,
-   "z": -204.386,
-   "normal": [
-    -0.0013,
-    1.0
-   ],
-   "frontageMeters": 38.96,
-   "buildingGmlId": "bldg_fb7c1923-4f44-4208-9802-40c280126738",
-   "poiDistanceMeters": 3.47
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670418,
+    135.503048
+   ]
   },
   {
    "osmId": "node/2345144111",
@@ -5345,31 +6958,22 @@ export const signage = {
    "brand": "Calzedonia",
    "palette": null,
    "category": "clothes",
-   "x": -14.958,
-   "z": -204.397,
+   "x": -8.061,
+   "z": -204.388,
    "normal": [
     -0.0013,
     1.0
    ],
    "frontageMeters": 38.96,
    "buildingGmlId": "bldg_fb7c1923-4f44-4208-9802-40c280126738",
-   "poiDistanceMeters": 3.62
-  },
-  {
-   "osmId": "node/5217319625",
-   "name": "北極星 心斎橋本店",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -241.098,
-   "z": -61.88,
-   "normal": [
-    -0.9996,
-    0.0288
-   ],
-   "frontageMeters": 17.88,
-   "buildingGmlId": "bldg_6fc500d9-26d7-4a8d-896a-9443d5e20195",
-   "poiDistanceMeters": 6.65
+   "poiDistanceMeters": 3.62,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670942,
+    135.501212
+   ]
   },
   {
    "osmId": "node/2296903605",
@@ -5385,23 +6989,14 @@ export const signage = {
    ],
    "frontageMeters": 10.24,
    "buildingGmlId": "bldg_1eb3eb75-cbda-48d3-84e4-9c48034543c5",
-   "poiDistanceMeters": 1.83
-  },
-  {
-   "osmId": "node/2350976772",
-   "name": "からから",
-   "brand": null,
-   "palette": null,
-   "category": "fast_food",
-   "x": 176.972,
-   "z": -145.906,
-   "normal": [
-    0.9212,
-    0.389
-   ],
-   "frontageMeters": 3.81,
-   "buildingGmlId": "bldg_f52b9469-22f6-415e-9554-df3358f508ce",
-   "poiDistanceMeters": 1.09
+   "poiDistanceMeters": 1.83,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676233,
+    135.5041516
+   ]
   },
   {
    "osmId": "node/2374806012",
@@ -5417,7 +7012,37 @@ export const signage = {
    ],
    "frontageMeters": 22.18,
    "buildingGmlId": "bldg_799767be-4c0c-4bcd-8068-74bbc9405035",
-   "poiDistanceMeters": 2.72
+   "poiDistanceMeters": 2.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6708019,
+    135.5024326
+   ]
+  },
+  {
+   "osmId": "node/2350976772",
+   "name": "からから",
+   "brand": null,
+   "palette": null,
+   "category": "fast_food",
+   "x": 177.176,
+   "z": -146.389,
+   "normal": [
+    0.9212,
+    0.389
+   ],
+   "frontageMeters": 3.81,
+   "buildingGmlId": "bldg_f52b9469-22f6-415e-9554-df3358f508ce",
+   "poiDistanceMeters": 1.21,
+   "signWidth": 2.55,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670386,
+    135.503222
+   ]
   },
   {
    "osmId": "node/6512277715",
@@ -5433,7 +7058,14 @@ export const signage = {
    ],
    "frontageMeters": 8.15,
    "buildingGmlId": "bldg_75149261-04cd-4096-aa8a-299f51709351",
-   "poiDistanceMeters": 3.14
+   "poiDistanceMeters": 3.14,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681999,
+    135.5043341
+   ]
   },
   {
    "osmId": "node/2349198221",
@@ -5444,28 +7076,42 @@ export const signage = {
    "x": 250.301,
    "z": -61.28,
    "normal": [
-    -0.9999,
-    0.0127
+    0.9999,
+    -0.0127
    ],
    "frontageMeters": 32.25,
-   "buildingGmlId": "bldg_ff1f1676-7318-4fc4-81fb-e45d1d3575ff",
-   "poiDistanceMeters": 3.29
+   "buildingGmlId": "bldg_191f5c90-6ea9-4b19-a7fe-e1f817502929",
+   "poiDistanceMeters": 3.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669619,
+    135.503998
+   ]
   },
   {
-   "osmId": "node/2345144120",
-   "name": "大山",
-   "brand": null,
+   "osmId": "node/5643231573",
+   "name": "Desigual",
+   "brand": "Desigual",
    "palette": null,
-   "category": "restaurant",
-   "x": 26.976,
-   "z": -213.278,
+   "category": "clothes",
+   "x": 13.812,
+   "z": -214.4,
    "normal": [
-    -0.005,
-    -1.0
+    -0.0033,
+    1.0
    ],
-   "frontageMeters": 39.96,
-   "buildingGmlId": "bldg_a14ca30f-23b3-487b-8325-10074186ce68",
-   "poiDistanceMeters": 4.51
+   "frontageMeters": 40.21,
+   "buildingGmlId": "bldg_b8ed9029-e7b3-4995-9475-c9545619f45a",
+   "poiDistanceMeters": 4.0,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710356,
+    135.501451
+   ]
   },
   {
    "osmId": "node/2349198953",
@@ -5476,12 +7122,19 @@ export const signage = {
    "x": 258.237,
    "z": -48.916,
    "normal": [
-    1.0,
-    -0.0049
+    -1.0,
+    0.0049
    ],
    "frontageMeters": 8.75,
-   "buildingGmlId": "bldg_986c06de-f565-4353-8c9c-7eddac25266a",
-   "poiDistanceMeters": 1.78
+   "buildingGmlId": "bldg_4e3ae6c9-7c71-4ec5-a1e9-47d58fd708ba",
+   "poiDistanceMeters": 1.78,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669508,
+    135.50414
+   ]
   },
   {
    "osmId": "node/11610225466",
@@ -5497,7 +7150,14 @@ export const signage = {
    ],
    "frontageMeters": 16.45,
    "buildingGmlId": "bldg_bf827229-07ab-472d-bbfa-0d165a69cf63",
-   "poiDistanceMeters": 1.43
+   "poiDistanceMeters": 1.43,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692956,
+    135.5042146
+   ]
   },
   {
    "osmId": "node/2332952158",
@@ -5518,23 +7178,14 @@ export const signage = {
    ],
    "frontageMeters": 12.51,
    "buildingGmlId": "bldg_e77c6833-c528-4cb3-9062-204dc01c6369",
-   "poiDistanceMeters": 3.23
-  },
-  {
-   "osmId": "node/13059162987",
-   "name": "Casablanca Namba Riverside",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -270.137,
-   "z": -20.819,
-   "normal": [
-    0.9994,
-    -0.0339
-   ],
-   "frontageMeters": 16.96,
-   "buildingGmlId": "bldg_09f4777e-758a-4724-a2b7-589a0c836eda",
-   "poiDistanceMeters": 3.08
+   "poiDistanceMeters": 3.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668642,
+    135.504362
+   ]
   },
   {
    "osmId": "node/2332954456",
@@ -5550,7 +7201,14 @@ export const signage = {
    ],
    "frontageMeters": 12.0,
    "buildingGmlId": "bldg_e4ffca4e-f947-40f6-9144-94170aa1436c",
-   "poiDistanceMeters": 2.14
+   "poiDistanceMeters": 2.14,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668857,
+    135.504359
+   ]
   },
   {
    "osmId": "node/2604109454",
@@ -5566,7 +7224,14 @@ export const signage = {
    ],
    "frontageMeters": 14.24,
    "buildingGmlId": "bldg_b3a19fb9-5e32-4940-8f22-bc195fce2431",
-   "poiDistanceMeters": 4.45
+   "poiDistanceMeters": 4.45,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670425,
+    135.499228
+   ]
   },
   {
    "osmId": "node/14367289504",
@@ -5577,60 +7242,19 @@ export const signage = {
    "x": -285.879,
    "z": 37.352,
    "normal": [
-    -0.9998,
-    -0.0201
+    0.9998,
+    0.0201
    ],
    "frontageMeters": 17.54,
-   "buildingGmlId": "bldg_fd9c0c07-e004-4012-a11f-9e35eac9926b",
-   "poiDistanceMeters": 1.58
-  },
-  {
-   "osmId": "node/2604111186",
-   "name": "日本政策金融公庫",
-   "brand": null,
-   "palette": null,
-   "category": "bank",
-   "x": -109.885,
-   "z": -197.228,
-   "normal": [
-    1.0,
-    0.0026
-   ],
-   "frontageMeters": 32.96,
-   "buildingGmlId": "bldg_abdab046-832c-4d0d-9d97-0b76dd7137ee",
-   "poiDistanceMeters": 8.86
-  },
-  {
-   "osmId": "node/4686268991",
-   "name": "Dolce & Gabbana",
-   "brand": "Dolce & Gabbana",
-   "palette": null,
-   "category": "clothes",
-   "x": -63.683,
-   "z": -211.897,
-   "normal": [
-    -1.0,
-    0.0013
-   ],
-   "frontageMeters": 33.08,
-   "buildingGmlId": "bldg_44bb3596-aac0-4285-b635-3a946b334ee0",
-   "poiDistanceMeters": 7.37
-  },
-  {
-   "osmId": "node/9875632527",
-   "name": "リロコーヒー喫茶",
-   "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": -24.579,
-   "z": -220.128,
-   "normal": [
-    -1.0,
-    0.0049
-   ],
-   "frontageMeters": 9.66,
-   "buildingGmlId": "bldg_34ab605d-0cd9-4360-baf8-bd7648445d02",
-   "poiDistanceMeters": 2.07
+   "buildingGmlId": "bldg_37e9c8b2-a305-4383-b75e-39493d58a2a5",
+   "poiDistanceMeters": 1.58,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6687306,
+    135.4981603
+   ]
   },
   {
    "osmId": "way/224356716",
@@ -5646,23 +7270,14 @@ export const signage = {
    ],
    "frontageMeters": 9.53,
    "buildingGmlId": "bldg_3e703903-351d-427e-a21f-d7ccee4e4837",
-   "poiDistanceMeters": 1.76
-  },
-  {
-   "osmId": "node/5643231573",
-   "name": "Desigual",
-   "brand": "Desigual",
-   "palette": null,
-   "category": "clothes",
-   "x": 12.808,
-   "z": -223.262,
-   "normal": [
-    0.0181,
-    -0.9998
-   ],
-   "frontageMeters": 7.41,
-   "buildingGmlId": "bldg_05ec86aa-79f1-4aaa-8e93-0bf011542f99",
-   "poiDistanceMeters": 4.97
+   "poiDistanceMeters": 1.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710511,
+    135.501239
+   ]
   },
   {
    "osmId": "node/13255862595",
@@ -5678,7 +7293,14 @@ export const signage = {
    ],
    "frontageMeters": 20.16,
    "buildingGmlId": "bldg_7efe64a3-b045-4c8e-8a18-dd7fe6dc0576",
-   "poiDistanceMeters": 1.58
+   "poiDistanceMeters": 1.58,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704841,
+    135.5033442
+   ]
   },
   {
    "osmId": "node/2296904021",
@@ -5694,23 +7316,14 @@ export const signage = {
    ],
    "frontageMeters": 18.95,
    "buildingGmlId": "bldg_9dd17133-abf7-4de1-80c1-367f47f1b074",
-   "poiDistanceMeters": 0.18
-  },
-  {
-   "osmId": "node/6256056385",
-   "name": "Gyozaoh!",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -292.949,
-   "z": 41.391,
-   "normal": [
-    -0.0262,
-    0.9997
-   ],
-   "frontageMeters": 4.49,
-   "buildingGmlId": "bldg_9c027a35-32b9-4d81-ae28-1498cb069d06",
-   "poiDistanceMeters": 0.02
+   "poiDistanceMeters": 0.18,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667697,
+    135.504369
+   ]
   },
   {
    "osmId": "node/13422402001",
@@ -5721,28 +7334,19 @@ export const signage = {
    "x": 64.588,
    "z": -219.159,
    "normal": [
-    1.0,
-    -0.0049
+    -1.0,
+    0.0049
    ],
    "frontageMeters": 10.52,
-   "buildingGmlId": "bldg_2c10fd6f-aa23-4996-a5b8-c477ce08b8ab",
-   "poiDistanceMeters": 2.75
-  },
-  {
-   "osmId": "node/12793929075",
-   "name": "Pink Elephant",
-   "brand": null,
-   "palette": null,
-   "category": "bar",
-   "x": -194.742,
-   "z": -153.06,
-   "normal": [
-    -1.0,
-    -0.0083
-   ],
-   "frontageMeters": 37.76,
-   "buildingGmlId": "bldg_b3a19fb9-5e32-4940-8f22-bc195fce2431",
-   "poiDistanceMeters": 4.89
+   "buildingGmlId": "bldg_a68b68d0-8b43-4bb2-99db-c7363607f97e",
+   "poiDistanceMeters": 2.75,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710426,
+    135.5020355
+   ]
   },
   {
    "osmId": "node/12135776418",
@@ -5758,7 +7362,14 @@ export const signage = {
    ],
    "frontageMeters": 15.5,
    "buildingGmlId": "bldg_7dd71cdf-1460-4026-b0de-69d72d22e68d",
-   "poiDistanceMeters": 2.1
+   "poiDistanceMeters": 2.1,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692961,
+    135.5043821
+   ]
   },
   {
    "osmId": "node/13037370101",
@@ -5769,12 +7380,19 @@ export const signage = {
    "x": 290.248,
    "z": 126.349,
    "normal": [
-    0.9999,
-    -0.0135
+    -0.9999,
+    0.0135
    ],
    "frontageMeters": 10.34,
-   "buildingGmlId": "bldg_51fafd7e-c396-4368-bfa9-ea621d71276c",
-   "poiDistanceMeters": 2.44
+   "buildingGmlId": "bldg_149b376b-272a-41d8-940d-eb13b5a1a30e",
+   "poiDistanceMeters": 2.44,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679284,
+    135.5044968
+   ]
   },
   {
    "osmId": "node/3921510457",
@@ -5790,7 +7408,14 @@ export const signage = {
    ],
    "frontageMeters": 29.68,
    "buildingGmlId": "bldg_c8d4dc08-c776-4a1e-a0b3-0d2f3fb27942",
-   "poiDistanceMeters": 5.3
+   "poiDistanceMeters": 5.3,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670682,
+    135.4995931
+   ]
   },
   {
    "osmId": "node/3921510957",
@@ -5806,76 +7431,14 @@ export const signage = {
    ],
    "frontageMeters": 34.66,
    "buildingGmlId": "bldg_b3a19fb9-5e32-4940-8f22-bc195fce2431",
-   "poiDistanceMeters": 2.63
-  },
-  {
-   "osmId": "node/11379662013",
-   "name": "bar moon walk",
-   "brand": null,
-   "palette": null,
-   "category": "bar",
-   "x": 91.043,
-   "z": -216.383,
-   "normal": [
-    0.9997,
-    0.0252
-   ],
-   "frontageMeters": 6.76,
-   "buildingGmlId": "bldg_73cb0e95-e4ae-4429-88e3-81499d313d1b",
-   "poiDistanceMeters": 2.41
-  },
-  {
-   "osmId": "node/1738322321",
-   "name": "ユニクロ",
-   "brand": "ユニクロ",
-   "palette": {
-    "fascia": "#b60117",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "clothes",
-   "x": 15.552,
-   "z": -231.19,
-   "normal": [
-    -0.0025,
-    1.0
-   ],
-   "frontageMeters": 34.72,
-   "buildingGmlId": "bldg_04bc3436-687a-4a9f-a09c-54c8ec55dac6",
-   "poiDistanceMeters": 4.91
-  },
-  {
-   "osmId": "node/6853406644",
-   "name": "Brooklin Parlor Osaka",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -109.849,
-   "z": -211.038,
-   "normal": [
-    1.0,
-    0.0026
-   ],
-   "frontageMeters": 32.96,
-   "buildingGmlId": "bldg_abdab046-832c-4d0d-9d97-0b76dd7137ee",
-   "poiDistanceMeters": 9.65
-  },
-  {
-   "osmId": "node/12793929074",
-   "name": "Punk and Destroy",
-   "brand": null,
-   "palette": null,
-   "category": "music",
-   "x": -194.666,
-   "z": -162.164,
-   "normal": [
-    -1.0,
-    -0.0083
-   ],
-   "frontageMeters": 37.76,
-   "buildingGmlId": "bldg_b3a19fb9-5e32-4940-8f22-bc195fce2431",
-   "poiDistanceMeters": 3.0
+   "poiDistanceMeters": 2.63,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670585,
+    135.499323
+   ]
   },
   {
    "osmId": "node/11379662012",
@@ -5891,23 +7454,37 @@ export const signage = {
    ],
    "frontageMeters": 12.34,
    "buildingGmlId": "bldg_7e700983-9ac5-4c60-8a67-3c54c53382fb",
-   "poiDistanceMeters": 2.01
+   "poiDistanceMeters": 2.01,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710301,
+    135.5023895
+   ]
   },
   {
-   "osmId": "node/11204155137",
-   "name": "鳴門鯛焼本舗 千日前相合橋",
+   "osmId": "node/2417530817",
+   "name": "めはり屋文在ヱ門",
    "brand": null,
    "palette": null,
-   "category": "fast_food",
-   "x": 275.741,
-   "z": 194.051,
+   "category": "deli",
+   "x": 89.676,
+   "z": -220.465,
    "normal": [
-    -0.0052,
-    -1.0
+    0.5107,
+    -0.8598
    ],
-   "frontageMeters": 26.34,
-   "buildingGmlId": "bldg_a397ac63-3301-4397-aaa5-7046bec82386",
-   "poiDistanceMeters": 1.04
+   "frontageMeters": 4.37,
+   "buildingGmlId": "bldg_73cb0e95-e4ae-4429-88e3-81499d313d1b",
+   "poiDistanceMeters": 1.78,
+   "signWidth": 2.93,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710391,
+    135.502273
+   ]
   },
   {
    "osmId": "node/6718421688",
@@ -5922,40 +7499,38 @@ export const signage = {
     -0.0051
    ],
    "frontageMeters": 13.28,
-   "buildingGmlId": "bldg_7159cda0-9a63-4af0-adb7-9a4858a1a8ec",
-   "poiDistanceMeters": 2.5
+   "buildingGmlId": "bldg_76be92ce-1725-4174-8197-5449c419f4e0",
+   "poiDistanceMeters": 2.5,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669404,
+    135.4981744
+   ]
   },
   {
-   "osmId": "node/2374809398",
-   "name": "田門",
+   "osmId": "node/2296900605",
+   "name": "オノの洋服",
    "brand": null,
    "palette": null,
-   "category": "restaurant",
-   "x": 125.613,
-   "z": -207.269,
+   "category": "clothes",
+   "x": 276.859,
+   "z": 194.045,
    "normal": [
-    0.0165,
-    -0.9999
+    -0.0052,
+    -1.0
    ],
-   "frontageMeters": 34.97,
-   "buildingGmlId": "bldg_5ed3dc7d-7720-4e8c-800a-d41fc04e2a98",
-   "poiDistanceMeters": 0.08
-  },
-  {
-   "osmId": "node/2417530817",
-   "name": "めはり屋文在ヱ門",
-   "brand": null,
-   "palette": null,
-   "category": "deli",
-   "x": 87.668,
-   "z": -221.658,
-   "normal": [
-    0.5107,
-    -0.8598
-   ],
-   "frontageMeters": 4.37,
-   "buildingGmlId": "bldg_73cb0e95-e4ae-4429-88e3-81499d313d1b",
-   "poiDistanceMeters": 1.75
+   "frontageMeters": 26.34,
+   "buildingGmlId": "bldg_a397ac63-3301-4397-aaa5-7046bec82386",
+   "poiDistanceMeters": 0.88,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66731,
+    135.504324
+   ]
   },
   {
    "osmId": "node/12988089202",
@@ -5971,7 +7546,14 @@ export const signage = {
    ],
    "frontageMeters": 4.25,
    "buildingGmlId": "bldg_e5791920-18d4-4260-9b50-ffd66dbdd541",
-   "poiDistanceMeters": 0.34
+   "poiDistanceMeters": 0.34,
+   "signWidth": 2.84,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711522,
+    135.5020656
+   ]
   },
   {
    "osmId": "node/2332958599",
@@ -5979,15 +7561,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 305.06,
-   "z": 26.082,
+   "x": 305.059,
+   "z": 25.959,
    "normal": [
-    1.0,
-    -0.0049
+    -1.0,
+    0.0049
    ],
    "frontageMeters": 11.75,
-   "buildingGmlId": "bldg_a3e92231-95e6-4c9d-bdf3-518885b657f3",
-   "poiDistanceMeters": 2.29
+   "buildingGmlId": "bldg_4d1a08f9-7f97-400a-bb1a-15479b7dac6a",
+   "poiDistanceMeters": 2.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668832,
+    135.504657
+   ]
   },
   {
    "osmId": "node/2296907223",
@@ -6003,23 +7592,14 @@ export const signage = {
    ],
    "frontageMeters": 15.81,
    "buildingGmlId": "bldg_f02757e8-ef90-486c-8a89-88f95054ae37",
-   "poiDistanceMeters": 2.26
-  },
-  {
-   "osmId": "node/2296900605",
-   "name": "オノの洋服",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": 283.756,
-   "z": 194.009,
-   "normal": [
-    -0.0052,
-    -1.0
-   ],
-   "frontageMeters": 26.34,
-   "buildingGmlId": "bldg_a397ac63-3301-4397-aaa5-7046bec82386",
-   "poiDistanceMeters": 0.88
+   "poiDistanceMeters": 2.26,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667904,
+    135.504632
+   ]
   },
   {
    "osmId": "node/6718469885",
@@ -6030,28 +7610,19 @@ export const signage = {
    "x": -291.068,
    "z": -40.044,
    "normal": [
-    0.9997,
-    -0.025
+    -0.9997,
+    0.025
    ],
    "frontageMeters": 13.65,
-   "buildingGmlId": "bldg_d4a5fe4a-7505-4598-a7f5-94cd0fb60892",
-   "poiDistanceMeters": 3.32
-  },
-  {
-   "osmId": "node/2345144193",
-   "name": "JINS",
-   "brand": "ジンズ",
-   "palette": null,
-   "category": "optician",
-   "x": -0.248,
-   "z": -242.923,
-   "normal": [
-    0.9999,
-    0.0154
-   ],
-   "frontageMeters": 13.74,
-   "buildingGmlId": "bldg_b3740ca9-aab6-46b9-a8a1-1b38da6cab60",
-   "poiDistanceMeters": 2.32
+   "buildingGmlId": "bldg_76be92ce-1725-4174-8197-5449c419f4e0",
+   "poiDistanceMeters": 3.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6694287,
+    135.4981571
+   ]
   },
   {
    "osmId": "node/7296182882",
@@ -6067,39 +7638,14 @@ export const signage = {
    ],
    "frontageMeters": 23.0,
    "buildingGmlId": "bldg_eea531df-bbfc-4724-8719-a92f8e6a9453",
-   "poiDistanceMeters": 4.95
-  },
-  {
-   "osmId": "node/2125103910",
-   "name": "はなまるうどん",
-   "brand": "はなまるうどん",
-   "palette": null,
-   "category": "restaurant",
-   "x": -8.073,
-   "z": -245.759,
-   "normal": [
-    -0.018,
-    -0.9998
-   ],
-   "frontageMeters": 12.15,
-   "buildingGmlId": "bldg_b3740ca9-aab6-46b9-a8a1-1b38da6cab60",
-   "poiDistanceMeters": 3.44
-  },
-  {
-   "osmId": "node/2345145505",
-   "name": "パスタリアーノ",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -18.576,
-   "z": -245.661,
-   "normal": [
-    -0.0033,
-    -1.0
-   ],
-   "frontageMeters": 18.01,
-   "buildingGmlId": "bldg_3df6872f-5ee7-4161-9ae8-4af0b319b7d8",
-   "poiDistanceMeters": 3.07
+   "poiDistanceMeters": 4.95,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704589,
+    135.5037339
+   ]
   },
   {
    "osmId": "node/2349200974",
@@ -6115,23 +7661,14 @@ export const signage = {
    ],
    "frontageMeters": 14.18,
    "buildingGmlId": "bldg_a7914875-02f5-4229-a2a0-0678fbb6be52",
-   "poiDistanceMeters": 4.68
-  },
-  {
-   "osmId": "node/2345145497",
-   "name": "PARK East",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": 13.668,
-   "z": -251.22,
-   "normal": [
-    -0.005,
-    -1.0
-   ],
-   "frontageMeters": 39.71,
-   "buildingGmlId": "bldg_04bc3436-687a-4a9f-a09c-54c8ec55dac6",
-   "poiDistanceMeters": 5.38
+   "poiDistanceMeters": 4.68,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669325,
+    135.504597
+   ]
   },
   {
    "osmId": "node/11379662010",
@@ -6147,23 +7684,14 @@ export const signage = {
    ],
    "frontageMeters": 11.89,
    "buildingGmlId": "bldg_4c92307d-58dc-425f-80c3-8e0a454ff62c",
-   "poiDistanceMeters": 3.52
-  },
-  {
-   "osmId": "node/1738356255",
-   "name": "GU",
-   "brand": "GU",
-   "palette": null,
-   "category": "clothes",
-   "x": 28.283,
-   "z": -251.292,
-   "normal": [
-    -0.005,
-    -1.0
-   ],
-   "frontageMeters": 39.71,
-   "buildingGmlId": "bldg_04bc3436-687a-4a9f-a09c-54c8ec55dac6",
-   "poiDistanceMeters": 9.0
+   "poiDistanceMeters": 3.52,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711956,
+    135.5024086
+   ]
   },
   {
    "osmId": "node/2350982241",
@@ -6179,23 +7707,14 @@ export const signage = {
    ],
    "frontageMeters": 10.37,
    "buildingGmlId": "bldg_7d1b978a-4a3d-4a82-8189-f0388a628ab1",
-   "poiDistanceMeters": 0.97
-  },
-  {
-   "osmId": "node/13195608665",
-   "name": "Free Market World Vintage",
-   "brand": null,
-   "palette": null,
-   "category": "antiques",
-   "x": -253.459,
-   "z": -131.541,
-   "normal": [
-    0.001,
-    -1.0
-   ],
-   "frontageMeters": 5.7,
-   "buildingGmlId": "bldg_dd15931c-fe4a-455e-9661-bcd9fa4a9391",
-   "poiDistanceMeters": 2.71
+   "poiDistanceMeters": 0.97,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670238,
+    135.504087
+   ]
   },
   {
    "osmId": "node/2374810267",
@@ -6211,7 +7730,14 @@ export const signage = {
    ],
    "frontageMeters": 19.26,
    "buildingGmlId": "bldg_bee02f5a-9998-49da-bad6-e8d27c2b3c94",
-   "poiDistanceMeters": 5.35
+   "poiDistanceMeters": 5.35,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.671201,
+    135.502602
+   ]
   },
   {
    "osmId": "node/6326711388",
@@ -6224,15 +7750,45 @@ export const signage = {
     "text": "#006938"
    },
    "category": "convenience",
-   "x": -310.644,
-   "z": -32.334,
+   "x": -310.95,
+   "z": -32.339,
    "normal": [
     -0.0152,
     0.9999
    ],
    "frontageMeters": 5.69,
    "buildingGmlId": "bldg_f97d88b7-c3b6-42da-ba9f-af6b337d5b89",
-   "poiDistanceMeters": 1.01
+   "poiDistanceMeters": 1.06,
+   "signWidth": 3.81,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693676,
+    135.4979072
+   ]
+  },
+  {
+   "osmId": "node/13195608665",
+   "name": "Free Market World Vintage",
+   "brand": null,
+   "palette": null,
+   "category": "antiques",
+   "x": -254.861,
+   "z": -137.451,
+   "normal": [
+    -0.0123,
+    -0.9999
+   ],
+   "frontageMeters": 14.17,
+   "buildingGmlId": "bldg_dd15931c-fe4a-455e-9661-bcd9fa4a9391",
+   "poiDistanceMeters": 3.57,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702738,
+    135.4985168
+   ]
   },
   {
    "osmId": "node/5414506826",
@@ -6248,39 +7804,14 @@ export const signage = {
    ],
    "frontageMeters": 31.22,
    "buildingGmlId": "bldg_eead2584-d692-47ff-af18-0be169f5da92",
-   "poiDistanceMeters": 2.24
-  },
-  {
-   "osmId": "node/5604530313",
-   "name": "ファープレーン",
-   "brand": null,
-   "palette": null,
-   "category": "bar",
-   "x": -291.835,
-   "z": -84.937,
-   "normal": [
-    -0.0053,
-    -1.0
-   ],
-   "frontageMeters": 9.99,
-   "buildingGmlId": "bldg_6d5b7f39-2a02-49ae-acb4-33480fa74838",
-   "poiDistanceMeters": 3.95
-  },
-  {
-   "osmId": "node/11379662009",
-   "name": "リカーマウンテン",
-   "brand": "リカーマウンテン",
-   "palette": null,
-   "category": "alcohol",
-   "x": 103.247,
-   "z": -245.011,
-   "normal": [
-    0.0253,
-    -0.9997
-   ],
-   "frontageMeters": 7.85,
-   "buildingGmlId": "bldg_4c92307d-58dc-425f-80c3-8e0a454ff62c",
-   "poiDistanceMeters": 6.13
+   "poiDistanceMeters": 2.24,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6708064,
+    135.499109
+   ]
   },
   {
    "osmId": "node/4068547187",
@@ -6296,7 +7827,14 @@ export const signage = {
    ],
    "frontageMeters": 12.67,
    "buildingGmlId": "bldg_0321ff8b-4216-477b-9a7d-349bc1e15c25",
-   "poiDistanceMeters": 3.5
+   "poiDistanceMeters": 3.5,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6702712,
+    135.4983918
+   ]
   },
   {
    "osmId": "node/2604105738",
@@ -6304,15 +7842,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "dentist",
-   "x": -313.541,
-   "z": -44.194,
+   "x": -313.525,
+   "z": -45.302,
    "normal": [
     -0.9999,
     -0.0152
    ],
    "frontageMeters": 5.85,
    "buildingGmlId": "bldg_f97d88b7-c3b6-42da-ba9f-af6b337d5b89",
-   "poiDistanceMeters": 2.62
+   "poiDistanceMeters": 2.84,
+   "signWidth": 3.92,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669465,
+    135.497904
+   ]
   },
   {
    "osmId": "node/2349201408",
@@ -6333,7 +7878,14 @@ export const signage = {
    ],
    "frontageMeters": 25.07,
    "buildingGmlId": "bldg_1131e373-a22c-4a64-8ee5-e92d37b74702",
-   "poiDistanceMeters": 4.51
+   "poiDistanceMeters": 4.51,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669554,
+    135.504727
+   ]
   },
   {
    "osmId": "node/2296907381",
@@ -6349,23 +7901,14 @@ export const signage = {
    ],
    "frontageMeters": 13.82,
    "buildingGmlId": "bldg_f895b49f-f584-462d-9987-f51c04d6e251",
-   "poiDistanceMeters": 2.69
-  },
-  {
-   "osmId": "node/14115004835",
-   "name": "Senzu",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 337.689,
-   "z": 84.801,
-   "normal": [
-    -0.0122,
-    -0.9999
-   ],
-   "frontageMeters": 6.77,
-   "buildingGmlId": "bldg_51b5435e-1681-4997-a7f9-0cbd34d215ed",
-   "poiDistanceMeters": 0.25
+   "poiDistanceMeters": 2.69,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679003,
+    135.5048925
+   ]
   },
   {
    "osmId": "node/4716883132",
@@ -6381,7 +7924,14 @@ export const signage = {
    ],
    "frontageMeters": 15.27,
    "buildingGmlId": "bldg_7f368c78-feb3-477f-a33f-70c0677b88eb",
-   "poiDistanceMeters": 2.29
+   "poiDistanceMeters": 2.29,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711826,
+    135.5029732
+   ]
   },
   {
    "osmId": "node/12135792296",
@@ -6397,23 +7947,37 @@ export const signage = {
    ],
    "frontageMeters": 11.35,
    "buildingGmlId": "bldg_845e53a6-94ae-4802-a6dc-b434301df960",
-   "poiDistanceMeters": 1.72
+   "poiDistanceMeters": 1.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6686434,
+    135.5050183
+   ]
   },
   {
-   "osmId": "node/3921510859",
-   "name": "メロンパンアイス",
+   "osmId": "node/14115004835",
+   "name": "Senzu",
    "brand": null,
    "palette": null,
-   "category": "confectionery",
-   "x": -192.673,
-   "z": -211.519,
+   "category": "restaurant",
+   "x": 339.14,
+   "z": 84.784,
    "normal": [
-    0.9999,
-    -0.0135
+    -0.0122,
+    -0.9999
    ],
-   "frontageMeters": 11.02,
-   "buildingGmlId": "bldg_4e44e614-776a-42c3-8fa5-b89de346b0c4",
-   "poiDistanceMeters": 2.72
+   "frontageMeters": 6.77,
+   "buildingGmlId": "bldg_51b5435e-1681-4997-a7f9-0cbd34d215ed",
+   "poiDistanceMeters": 1.47,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683004,
+    135.5049884
+   ]
   },
   {
    "osmId": "node/2332959879",
@@ -6429,28 +7993,19 @@ export const signage = {
    "x": 337.681,
    "z": 24.201,
    "normal": [
-    0.9996,
-    -0.0266
+    -0.9996,
+    0.0266
    ],
    "frontageMeters": 11.3,
-   "buildingGmlId": "bldg_38981fec-4994-4556-86ee-d378d7c647c2",
-   "poiDistanceMeters": 0.62
-  },
-  {
-   "osmId": "node/4573460294",
-   "name": "Hokage",
-   "brand": null,
-   "palette": null,
-   "category": "bar",
-   "x": -187.593,
-   "z": -217.147,
-   "normal": [
-    0.9997,
-    -0.0247
-   ],
-   "frontageMeters": 11.65,
-   "buildingGmlId": "bldg_2817ee69-9294-4786-9956-4ee2907a627f",
-   "poiDistanceMeters": 2.43
+   "buildingGmlId": "bldg_ecffe633-4b09-43d5-a309-80b65ecb958d",
+   "poiDistanceMeters": 0.62,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668849,
+    135.504995
+   ]
   },
   {
    "osmId": "node/2350985024",
@@ -6466,7 +8021,14 @@ export const signage = {
    ],
    "frontageMeters": 9.74,
    "buildingGmlId": "bldg_08685f74-7ab7-4e4b-a7cc-9abb17f8e918",
-   "poiDistanceMeters": 2.75
+   "poiDistanceMeters": 2.75,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670241,
+    135.504379
+   ]
   },
   {
    "osmId": "node/5382170422",
@@ -6474,15 +8036,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "cafe",
-   "x": -305.723,
-   "z": -89.486,
+   "x": -305.829,
+   "z": -89.491,
    "normal": [
     0.0467,
     -0.9989
    ],
    "frontageMeters": 14.5,
    "buildingGmlId": "bldg_a74ab151-387e-4d29-a80f-ea16fa31bec5",
-   "poiDistanceMeters": 1.72
+   "poiDistanceMeters": 1.73,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698581,
+    135.4979599
+   ]
+  },
+  {
+   "osmId": "node/3921510859",
+   "name": "メロンパンアイス",
+   "brand": null,
+   "palette": null,
+   "category": "confectionery",
+   "x": -192.755,
+   "z": -217.59,
+   "normal": [
+    0.9999,
+    -0.0135
+   ],
+   "frontageMeters": 11.02,
+   "buildingGmlId": "bldg_4e44e614-776a-42c3-8fa5-b89de346b0c4",
+   "poiDistanceMeters": 2.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.671028,
+    135.499165
+   ]
   },
   {
    "osmId": "node/2332962423",
@@ -6498,7 +8090,14 @@ export const signage = {
    ],
    "frontageMeters": 3.25,
    "buildingGmlId": "bldg_f17bb014-d935-4145-a549-a449bc62e91c",
-   "poiDistanceMeters": 0.65
+   "poiDistanceMeters": 0.65,
+   "signWidth": 2.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668616,
+    135.505073
+   ]
   },
   {
    "osmId": "node/5505577132",
@@ -6514,23 +8113,14 @@ export const signage = {
    ],
    "frontageMeters": 11.46,
    "buildingGmlId": "bldg_55580b5b-e60a-4d07-a690-9e080ffcb30b",
-   "poiDistanceMeters": 1.64
-  },
-  {
-   "osmId": "node/2604109619",
-   "name": "かに道楽",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -265.661,
-   "z": -153.537,
-   "normal": [
-    1.0,
-    0.0082
-   ],
-   "frontageMeters": 18.87,
-   "buildingGmlId": "bldg_1fed99ab-a52a-463a-a329-6344ffc62d50",
-   "poiDistanceMeters": 7.62
+   "poiDistanceMeters": 1.64,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6693846,
+    135.4977144
+   ]
   },
   {
    "osmId": "node/2350983704",
@@ -6551,7 +8141,37 @@ export const signage = {
    ],
    "frontageMeters": 9.79,
    "buildingGmlId": "bldg_2a896750-b463-4f09-adfb-8bdccbcd0a43",
-   "poiDistanceMeters": 1.97
+   "poiDistanceMeters": 1.97,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6703971,
+    135.5042414
+   ]
+  },
+  {
+   "osmId": "node/13154933904",
+   "name": "Object",
+   "brand": null,
+   "palette": null,
+   "category": "clothes",
+   "x": -190.892,
+   "z": -222.388,
+   "normal": [
+    -0.0246,
+    -0.9997
+   ],
+   "frontageMeters": 5.1,
+   "buildingGmlId": "bldg_2817ee69-9294-4786-9956-4ee2907a627f",
+   "poiDistanceMeters": 1.38,
+   "signWidth": 3.41,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710603,
+    135.4992087
+   ]
   },
   {
    "osmId": "node/4316723760",
@@ -6567,7 +8187,14 @@ export const signage = {
    ],
    "frontageMeters": 8.52,
    "buildingGmlId": "bldg_caf49aad-6a0d-4b19-a187-c32de7a73ca6",
-   "poiDistanceMeters": 3.35
+   "poiDistanceMeters": 3.35,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6700033,
+    135.49796
+   ]
   },
   {
    "osmId": "node/2374812312",
@@ -6578,12 +8205,19 @@ export const signage = {
    "x": 171.22,
    "z": -234.455,
    "normal": [
-    0.9999,
-    0.0116
+    -0.9999,
+    -0.0116
    ],
    "frontageMeters": 15.13,
-   "buildingGmlId": "bldg_51359292-0833-47f6-a3f4-ed83f372f925",
-   "poiDistanceMeters": 3.38
+   "buildingGmlId": "bldg_3ee9575c-a3de-4375-a282-8819918761fa",
+   "poiDistanceMeters": 3.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.67118,
+    135.503207
+   ]
   },
   {
    "osmId": "node/2332966470",
@@ -6599,23 +8233,14 @@ export const signage = {
    ],
    "frontageMeters": 11.5,
    "buildingGmlId": "bldg_4dd4ec75-821c-4650-91c1-f5f739628f9d",
-   "poiDistanceMeters": 0.34
-  },
-  {
-   "osmId": "node/13154933904",
-   "name": "Object",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": -191.5,
-   "z": -222.373,
-   "normal": [
-    -0.0246,
-    -0.9997
-   ],
-   "frontageMeters": 5.1,
-   "buildingGmlId": "bldg_2817ee69-9294-4786-9956-4ee2907a627f",
-   "poiDistanceMeters": 1.24
+   "poiDistanceMeters": 0.34,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668864,
+    135.505076
+   ]
   },
   {
    "osmId": "node/2332967259",
@@ -6626,12 +8251,19 @@ export const signage = {
    "x": 349.922,
    "z": 48.049,
    "normal": [
-    1.0,
-    -0.009
+    -1.0,
+    0.009
    ],
    "frontageMeters": 10.33,
-   "buildingGmlId": "bldg_09ef1108-44a2-4b71-98f7-bfcf6fdbe174",
-   "poiDistanceMeters": 1.28
+   "buildingGmlId": "bldg_a58bdba1-96fe-4f89-9270-306544ca05c0",
+   "poiDistanceMeters": 1.28,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668634,
+    135.505136
+   ]
   },
   {
    "osmId": "node/6401998899",
@@ -6652,7 +8284,14 @@ export const signage = {
    ],
    "frontageMeters": 11.24,
    "buildingGmlId": "bldg_58c6659a-b61a-41bb-a7bf-5892ca6e7d1f",
-   "poiDistanceMeters": 2.45
+   "poiDistanceMeters": 2.45,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6681386,
+    135.5051224
+   ]
   },
   {
    "osmId": "node/2349201927",
@@ -6668,55 +8307,37 @@ export const signage = {
    ],
    "frontageMeters": 8.26,
    "buildingGmlId": "bldg_67c77d8f-fcc6-45cd-82f0-1da07ffbe91e",
-   "poiDistanceMeters": 2.84
+   "poiDistanceMeters": 2.84,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669327,
+    135.50498
+   ]
   },
   {
-   "osmId": "node/13133037802",
-   "name": "Kaiten Sushi Ginza Onodera",
+   "osmId": "node/2332966396",
+   "name": "奴茶屋",
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -113.225,
-   "z": -265.66,
+   "x": 350.055,
+   "z": 22.736,
    "normal": [
-    0.0111,
-    -0.9999
+    -1.0,
+    -0.0055
    ],
-   "frontageMeters": 14.95,
-   "buildingGmlId": "bldg_33a00386-f7f3-46fc-82f9-81383cd55d6f",
-   "poiDistanceMeters": 12.23
-  },
-  {
-   "osmId": "node/12732522601",
-   "name": "OK Coffee",
-   "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": -331.387,
-   "z": -55.131,
-   "normal": [
-    -0.9994,
-    -0.0349
-   ],
-   "frontageMeters": 12.51,
-   "buildingGmlId": "bldg_6f9b277e-8877-41da-a14c-91b7edaa16c7",
-   "poiDistanceMeters": 8.12
-  },
-  {
-   "osmId": "node/2546590607",
-   "name": "五苑",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 334.141,
-   "z": -48.946,
-   "normal": [
-    -0.0281,
-    0.9996
-   ],
-   "frontageMeters": 22.53,
-   "buildingGmlId": "bldg_1131e373-a22c-4a64-8ee5-e92d37b74702",
-   "poiDistanceMeters": 10.38
+   "frontageMeters": 11.5,
+   "buildingGmlId": "bldg_214cadaa-37ab-45b1-baac-78c3281de002",
+   "poiDistanceMeters": 1.24,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668862,
+    135.505137
+   ]
   },
   {
    "osmId": "node/2350985424",
@@ -6732,7 +8353,14 @@ export const signage = {
    ],
    "frontageMeters": 7.74,
    "buildingGmlId": "bldg_e4ef5c2f-7d0e-4859-9ef4-40899c94948c",
-   "poiDistanceMeters": 2.98
+   "poiDistanceMeters": 2.98,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.67037,
+    135.504475
+   ]
   },
   {
    "osmId": "node/4682694792",
@@ -6753,7 +8381,14 @@ export const signage = {
    ],
    "frontageMeters": 14.36,
    "buildingGmlId": "bldg_e18fd3b6-3bf4-4f56-831e-9104d913d509",
-   "poiDistanceMeters": 3.51
+   "poiDistanceMeters": 3.51,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667055,
+    135.4977269
+   ]
   },
   {
    "osmId": "node/4331953091",
@@ -6761,15 +8396,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "bar",
-   "x": -303.003,
-   "z": -126.315,
+   "x": -303.03,
+   "z": -126.317,
    "normal": [
     0.0782,
     -0.9969
    ],
    "frontageMeters": 5.98,
    "buildingGmlId": "bldg_be39c1c3-f24d-46dd-9e5f-d7735faff3d2",
-   "poiDistanceMeters": 1.4
+   "poiDistanceMeters": 1.4,
+   "signWidth": 4.01,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670193,
+    135.4979893
+   ]
   },
   {
    "osmId": "node/2374813892",
@@ -6785,7 +8427,14 @@ export const signage = {
    ],
    "frontageMeters": 7.96,
    "buildingGmlId": "bldg_d80e45d6-e891-486e-8788-edb3836f2a67",
-   "poiDistanceMeters": 3.23
+   "poiDistanceMeters": 3.23,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.671022,
+    135.503685
+   ]
   },
   {
    "osmId": "node/2349203577",
@@ -6796,12 +8445,19 @@ export const signage = {
    "x": 351.35,
    "z": -21.049,
    "normal": [
-    0.9993,
-    0.0379
+    -0.9993,
+    -0.0379
    ],
    "frontageMeters": 17.44,
-   "buildingGmlId": "bldg_4ec36a7d-2052-4d7c-8c4a-2a7a6da589c1",
-   "poiDistanceMeters": 2.15
+   "buildingGmlId": "bldg_73ec9355-7d6f-49af-8c62-de81e974bed3",
+   "poiDistanceMeters": 2.15,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669256,
+    135.505161
+   ]
   },
   {
    "osmId": "way/223928667",
@@ -6817,7 +8473,14 @@ export const signage = {
    ],
    "frontageMeters": 11.61,
    "buildingGmlId": "bldg_62ee1002-e14f-4be1-ade8-b6c65ab80680",
-   "poiDistanceMeters": 3.09
+   "poiDistanceMeters": 3.09,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688616,
+    135.5052737
+   ]
   },
   {
    "osmId": "node/6401998900",
@@ -6833,7 +8496,37 @@ export const signage = {
    ],
    "frontageMeters": 5.5,
    "buildingGmlId": "bldg_92d6903a-6d07-4d32-945e-34e2c016a0c8",
-   "poiDistanceMeters": 1.81
+   "poiDistanceMeters": 1.81,
+   "signWidth": 3.69,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6672978,
+    135.5050536
+   ]
+  },
+  {
+   "osmId": "node/9237024019",
+   "name": "たこ梅本店",
+   "brand": "たこ梅",
+   "palette": null,
+   "category": "restaurant",
+   "x": 363.665,
+   "z": 28.091,
+   "normal": [
+    0.0049,
+    1.0
+   ],
+   "frontageMeters": 6.24,
+   "buildingGmlId": "bldg_62ee1002-e14f-4be1-ade8-b6c65ab80680",
+   "poiDistanceMeters": 1.51,
+   "signWidth": 4.18,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688274,
+    135.505272
+   ]
   },
   {
    "osmId": "node/2361426105",
@@ -6841,15 +8534,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 361.551,
-   "z": 125.286,
+   "x": 361.569,
+   "z": 126.663,
    "normal": [
     -0.9999,
     0.0135
    ],
    "frontageMeters": 10.57,
    "buildingGmlId": "bldg_59a65983-413c-4211-a492-f94277a9e9d9",
-   "poiDistanceMeters": 1.72
+   "poiDistanceMeters": 2.21,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679379,
+    135.5052678
+   ]
   },
   {
    "osmId": "node/12368943201",
@@ -6865,7 +8565,14 @@ export const signage = {
    ],
    "frontageMeters": 14.36,
    "buildingGmlId": "bldg_e18fd3b6-3bf4-4f56-831e-9104d913d509",
-   "poiDistanceMeters": 4.32
+   "poiDistanceMeters": 4.32,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6670639,
+    135.4976341
+   ]
   },
   {
    "osmId": "node/2361425986",
@@ -6881,7 +8588,14 @@ export const signage = {
    ],
    "frontageMeters": 6.71,
    "buildingGmlId": "bldg_2bdaa83f-2321-4cd8-8818-ec4156843138",
-   "poiDistanceMeters": 3.22
+   "poiDistanceMeters": 3.22,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668382,
+    135.50531
+   ]
   },
   {
    "osmId": "node/2350986347",
@@ -6889,47 +8603,49 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": 312.879,
-   "z": -126.215,
+   "x": 312.846,
+   "z": -123.795,
    "normal": [
     -0.9999,
     -0.0139
    ],
    "frontageMeters": 9.37,
    "buildingGmlId": "bldg_18358a35-7e7f-4b8b-9527-6c23bb343ee6",
-   "poiDistanceMeters": 1.74
+   "poiDistanceMeters": 3.28,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670208,
+    135.504736
+   ]
   },
   {
-   "osmId": "node/9237024019",
-   "name": "たこ梅本店",
-   "brand": "たこ梅",
-   "palette": null,
-   "category": "restaurant",
-   "x": 366.505,
-   "z": 28.077,
+   "palette": {
+    "fascia": "#222327",
+    "stripeA": "#36363b",
+    "stripeB": "#713237",
+    "text": "#fff2db"
+   },
+   "osmId": "review/8910-mitsui",
+   "name": "8910",
+   "buildingGmlId": "bldg_190776ca-c8a4-4428-8ddc-32c8e4571ff7",
+   "wallId": "poly-d35938a8-b19e-4260-8ca2-643ca69a44e4",
+   "signWidth": 2.25,
+   "mountHeight": 3.05,
+   "recordedLevel": "0",
+   "placementEvidence": "photo-front",
+   "captureMonth": "2024-06",
+   "sourceUrl": "https://www.google.com/maps/@34.6711036,135.5036272,7a,76y,337.5h,96t/data=!3m7!1e1!3ssi-uWAt5BYqV2zKYZki9QA!2e0",
+   "x": 213.00745,
+   "z": -231.07335,
    "normal": [
-    0.0049,
-    1.0
+    -0.013950795471771846,
+    0.9999026829175451
    ],
-   "frontageMeters": 6.24,
-   "buildingGmlId": "bldg_62ee1002-e14f-4be1-ade8-b6c65ab80680",
-   "poiDistanceMeters": 1.51
-  },
-  {
-   "osmId": "node/1257415741",
-   "name": "Umiya Cafe",
+   "frontageMeters": 13.239,
    "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": -354.969,
-   "z": -35.023,
-   "normal": [
-    0.9955,
-    0.0946
-   ],
-   "frontageMeters": 14.44,
-   "buildingGmlId": "bldg_8067e397-7b41-47da-b5df-40e185b7776e",
-   "poiDistanceMeters": 0.17
+   "poiDistanceMeters": null
   },
   {
    "osmId": "node/13895274701",
@@ -6937,15 +8653,45 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "jewelry",
-   "x": -353.712,
-   "z": -48.248,
+   "x": -354.337,
+   "z": -41.679,
    "normal": [
     0.9955,
     0.0946
    ],
    "frontageMeters": 14.44,
    "buildingGmlId": "bldg_8067e397-7b41-47da-b5df-40e185b7776e",
-   "poiDistanceMeters": 0.72
+   "poiDistanceMeters": 0.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6694433,
+    135.497422
+   ]
+  },
+  {
+   "osmId": "node/6349012985",
+   "name": "ニューライト",
+   "brand": null,
+   "palette": null,
+   "category": "restaurant",
+   "x": -353.091,
+   "z": -54.984,
+   "normal": [
+    0.9958,
+    0.0912
+   ],
+   "frontageMeters": 9.77,
+   "buildingGmlId": "bldg_0db12ae8-bb08-405f-8abb-81c9509cb269",
+   "poiDistanceMeters": 1.55,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695639,
+    135.4974265
+   ]
   },
   {
    "osmId": "node/1257415750",
@@ -6966,23 +8712,14 @@ export const signage = {
    ],
    "frontageMeters": 13.46,
    "buildingGmlId": "bldg_337f544f-c338-4a6d-bde5-7430dbdcd057",
-   "poiDistanceMeters": 5.07
-  },
-  {
-   "osmId": "node/6349012985",
-   "name": "ニューライト",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": -352.902,
-   "z": -57.052,
-   "normal": [
-    0.9958,
-    0.0912
-   ],
-   "frontageMeters": 9.77,
-   "buildingGmlId": "bldg_0db12ae8-bb08-405f-8abb-81c9509cb269",
-   "poiDistanceMeters": 1.55
+   "poiDistanceMeters": 5.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669806,
+    135.4976156
+   ]
   },
   {
    "osmId": "node/11860327319",
@@ -6993,28 +8730,19 @@ export const signage = {
    "x": -334.661,
    "z": -100.179,
    "normal": [
-    0.0359,
-    -0.9994
+    -0.0359,
+    0.9994
    ],
    "frontageMeters": 22.48,
-   "buildingGmlId": "bldg_6c397bab-f906-43e3-a873-d0542fbd6214",
-   "poiDistanceMeters": 3.04
-  },
-  {
-   "osmId": "node/6926371136",
-   "name": "Haircut System",
-   "brand": null,
-   "palette": null,
-   "category": "hairdresser",
-   "x": -341.843,
-   "z": 222.773,
-   "normal": [
-    -0.7685,
-    -0.6399
-   ],
-   "frontageMeters": 13.77,
-   "buildingGmlId": "bldg_e18fd3b6-3bf4-4f56-831e-9104d913d509",
-   "poiDistanceMeters": 2.75
+   "buildingGmlId": "bldg_1f2f1b61-20b9-4cd8-bd40-7a80699bea00",
+   "poiDistanceMeters": 3.04,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6699974,
+    135.4976459
+   ]
   },
   {
    "osmId": "node/2374816765",
@@ -7030,7 +8758,14 @@ export const signage = {
    ],
    "frontageMeters": 18.67,
    "buildingGmlId": "bldg_b8203c3d-c203-4c17-b644-141f0d6c1957",
-   "poiDistanceMeters": 3.33
+   "poiDistanceMeters": 3.33,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670996,
+    135.504033
+   ]
   },
   {
    "osmId": "node/2332967614",
@@ -7046,7 +8781,14 @@ export const signage = {
    ],
    "frontageMeters": 11.74,
    "buildingGmlId": "bldg_f77dd845-3adf-4e62-908c-7e148d4ace11",
-   "poiDistanceMeters": 1.89
+   "poiDistanceMeters": 1.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668845,
+    135.505351
+   ]
   },
   {
    "osmId": "way/242241461",
@@ -7057,65 +8799,19 @@ export const signage = {
    "x": -303.475,
    "z": -152.657,
    "normal": [
-    0.998,
-    0.0638
+    -0.998,
+    -0.0638
    ],
    "frontageMeters": 14.54,
-   "buildingGmlId": "bldg_e122ff1f-4bb6-4216-846e-6c6809ad2a03",
-   "poiDistanceMeters": 2.14
-  },
-  {
-   "osmId": "node/2345154700",
-   "name": "松前屋",
-   "brand": null,
-   "palette": null,
-   "category": "tea",
-   "x": 2.242,
-   "z": -312.444,
-   "normal": [
-    -0.0,
-    -1.0
-   ],
-   "frontageMeters": 4.69,
-   "buildingGmlId": "bldg_05ec86aa-79f1-4aaa-8e93-0bf011542f99",
-   "poiDistanceMeters": 12.13
-  },
-  {
-   "osmId": "node/2345154312",
-   "name": "ダイコクドラッグ",
-   "brand": "ダイコクドラッグ",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#0058a8",
-    "stripeB": "#e60012",
-    "text": "#0058a8"
-   },
-   "category": "chemist",
-   "x": 6.931,
-   "z": -312.444,
-   "normal": [
-    -0.0,
-    -1.0
-   ],
-   "frontageMeters": 4.69,
-   "buildingGmlId": "bldg_05ec86aa-79f1-4aaa-8e93-0bf011542f99",
-   "poiDistanceMeters": 10.6
-  },
-  {
-   "osmId": "node/12135792297",
-   "name": "アカカベ",
-   "brand": null,
-   "palette": null,
-   "category": "chemist",
-   "x": 381.042,
-   "z": 45.272,
-   "normal": [
-    0.0078,
-    1.0
-   ],
-   "frontageMeters": 7.39,
-   "buildingGmlId": "bldg_abe73bf3-f4c5-41ea-b260-b9d76bbd1f5e",
-   "poiDistanceMeters": 1.27
+   "buildingGmlId": "bldg_d248b924-cfc1-412b-b652-9e90c701aa15",
+   "poiDistanceMeters": 2.14,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704418,
+    135.4980087
+   ]
   },
   {
    "osmId": "node/2332969439",
@@ -7131,7 +8827,14 @@ export const signage = {
    ],
    "frontageMeters": 11.82,
    "buildingGmlId": "bldg_76b46983-769b-49fd-bdb2-e87b962c8059",
-   "poiDistanceMeters": 2.95
+   "poiDistanceMeters": 2.95,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668844,
+    135.505425
+   ]
   },
   {
    "osmId": "node/4331983889",
@@ -7147,7 +8850,14 @@ export const signage = {
    ],
    "frontageMeters": 6.05,
    "buildingGmlId": "bldg_61065554-ae6b-442e-9a2c-5e66283cf755",
-   "poiDistanceMeters": 1.85
+   "poiDistanceMeters": 1.85,
+   "signWidth": 4.05,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698745,
+    135.4974594
+   ]
   },
   {
    "osmId": "node/5639667520",
@@ -7155,15 +8865,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "variety_store",
-   "x": -303.552,
-   "z": -167.888,
+   "x": -302.496,
+   "z": -167.788,
    "normal": [
-    0.9907,
-    0.1363
+    -0.0947,
+    0.9955
    ],
-   "frontageMeters": 5.3,
+   "frontageMeters": 2.51,
    "buildingGmlId": "bldg_ba1b7baf-74b5-4896-a268-5592283daa99",
-   "poiDistanceMeters": 4.04
+   "poiDistanceMeters": 4.65,
+   "signWidth": 1.68,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6706137,
+    135.4979669
+   ]
   },
   {
    "osmId": "node/6323048299",
@@ -7179,7 +8896,14 @@ export const signage = {
    ],
    "frontageMeters": 34.32,
    "buildingGmlId": "bldg_11604ae2-6809-4675-91e1-40f7505778b6",
-   "poiDistanceMeters": 3.88
+   "poiDistanceMeters": 3.88,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.671034,
+    135.4985466
+   ]
   },
   {
    "osmId": "node/3004360037",
@@ -7195,23 +8919,37 @@ export const signage = {
    ],
    "frontageMeters": 24.92,
    "buildingGmlId": "bldg_0db12ae8-bb08-405f-8abb-81c9509cb269",
-   "poiDistanceMeters": 2.51
+   "poiDistanceMeters": 2.51,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695462,
+    135.4972889
+   ]
   },
   {
-   "osmId": "node/5639667511",
-   "name": "ニトリ",
-   "brand": "ニトリ",
+   "osmId": "node/5665664860",
+   "name": "フクロウカフェ",
+   "brand": null,
    "palette": null,
-   "category": "furniture",
-   "x": -283.895,
-   "z": -198.297,
+   "category": "cafe",
+   "x": 385.651,
+   "z": 21.321,
    "normal": [
-    -0.9994,
-    -0.0355
+    -1.0,
+    0.0057
    ],
-   "frontageMeters": 31.86,
-   "buildingGmlId": "bldg_11604ae2-6809-4675-91e1-40f7505778b6",
-   "poiDistanceMeters": 11.03
+   "frontageMeters": 11.84,
+   "buildingGmlId": "bldg_80c48fa3-b9c1-4c4e-a8e9-eaf05a5af1e5",
+   "poiDistanceMeters": 3.5,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668875,
+    135.5055504
+   ]
   },
   {
    "osmId": "node/2349203142",
@@ -7227,7 +8965,14 @@ export const signage = {
    ],
    "frontageMeters": 27.01,
    "buildingGmlId": "bldg_9a9f7ac7-dd1b-44f9-9aee-d42dcda28f78",
-   "poiDistanceMeters": 3.68
+   "poiDistanceMeters": 3.68,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669512,
+    135.50534
+   ]
   },
   {
    "osmId": "node/12695941426",
@@ -7243,7 +8988,14 @@ export const signage = {
    ],
    "frontageMeters": 9.05,
    "buildingGmlId": "bldg_80c48fa3-b9c1-4c4e-a8e9-eaf05a5af1e5",
-   "poiDistanceMeters": 0.9
+   "poiDistanceMeters": 0.9,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688231,
+    135.5055574
+   ]
   },
   {
    "osmId": "node/13154865874",
@@ -7251,15 +9003,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "clothes",
-   "x": -251.948,
-   "z": -236.385,
+   "x": -250.637,
+   "z": -236.381,
    "normal": [
     -0.003,
     1.0
    ],
    "frontageMeters": 3.26,
    "buildingGmlId": "bldg_40eaaa99-4db8-44b9-95d5-16efa0fb3331",
-   "poiDistanceMeters": 1.29
+   "poiDistanceMeters": 2.45,
+   "signWidth": 2.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6712051,
+    135.4985372
+   ]
   },
   {
    "osmId": "node/6571344485",
@@ -7270,28 +9029,19 @@ export const signage = {
    "x": 371.935,
    "z": -66.965,
    "normal": [
-    0.0506,
-    -0.9987
+    -0.0506,
+    0.9987
    ],
    "frontageMeters": 9.0,
-   "buildingGmlId": "bldg_d0a9377d-ba2b-40dd-8084-593dc62c49e9",
-   "poiDistanceMeters": 5.59
-  },
-  {
-   "osmId": "node/4411122033",
-   "name": "DJ BAR MAVERICK",
-   "brand": null,
-   "palette": null,
-   "category": "bar",
-   "x": 340.204,
-   "z": -141.067,
-   "normal": [
-    0.0049,
-    1.0
-   ],
-   "frontageMeters": 9.74,
-   "buildingGmlId": "bldg_2dd00c19-ee4e-45ac-ac50-d68f6821bd3d",
-   "poiDistanceMeters": 2.47
+   "buildingGmlId": "bldg_6aca54b4-05b5-4bc2-9852-672f76dfb315",
+   "poiDistanceMeters": 5.59,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6697209,
+    135.5053655
+   ]
   },
   {
    "osmId": "node/2349203920",
@@ -7307,7 +9057,37 @@ export const signage = {
    ],
    "frontageMeters": 26.92,
    "buildingGmlId": "bldg_5aa70227-a6ba-423b-bfa4-9d1b24f030b3",
-   "poiDistanceMeters": 3.76
+   "poiDistanceMeters": 3.76,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669495,
+    135.50544
+   ]
+  },
+  {
+   "osmId": "node/4411122033",
+   "name": "DJ BAR MAVERICK",
+   "brand": null,
+   "palette": null,
+   "category": "bar",
+   "x": 342.083,
+   "z": -140.137,
+   "normal": [
+    -0.0163,
+    0.9999
+   ],
+   "frontageMeters": 4.72,
+   "buildingGmlId": "bldg_2dd00c19-ee4e-45ac-ac50-d68f6821bd3d",
+   "poiDistanceMeters": 2.48,
+   "signWidth": 3.16,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6703525,
+    135.5050368
+   ]
   },
   {
    "osmId": "node/2326986086",
@@ -7323,7 +9103,14 @@ export const signage = {
    ],
    "frontageMeters": 7.24,
    "buildingGmlId": "bldg_64f7fc00-398f-45b3-9326-45d5d2ef03b4",
-   "poiDistanceMeters": 3.19
+   "poiDistanceMeters": 3.19,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66733,
+    135.505459
+   ]
   },
   {
    "osmId": "node/2332973373",
@@ -7344,7 +9131,14 @@ export const signage = {
    ],
    "frontageMeters": 10.83,
    "buildingGmlId": "bldg_3d851d1a-58d8-4052-b68e-d37ded08b87a",
-   "poiDistanceMeters": 2.63
+   "poiDistanceMeters": 2.63,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668853,
+    135.505664
+   ]
   },
   {
    "osmId": "node/4338055292",
@@ -7360,7 +9154,14 @@ export const signage = {
    ],
    "frontageMeters": 4.74,
    "buildingGmlId": "bldg_f5121e80-81a0-4211-b74e-f51e0ca8c655",
-   "poiDistanceMeters": 2.3
+   "poiDistanceMeters": 2.3,
+   "signWidth": 3.18,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711695,
+    135.4982522
+   ]
   },
   {
    "osmId": "node/12345542908",
@@ -7371,28 +9172,19 @@ export const signage = {
    "x": 394.699,
    "z": -55.07,
    "normal": [
-    -0.9989,
-    -0.0465
+    0.9989,
+    0.0465
    ],
    "frontageMeters": 22.2,
    "buildingGmlId": "bldg_f1fe631a-f842-454d-abcd-d395cf643a10",
-   "poiDistanceMeters": 5.02
-  },
-  {
-   "osmId": "node/2374818456",
-   "name": "吉しや",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 270.327,
-   "z": -246.663,
-   "normal": [
-    -0.0434,
-    -0.9991
-   ],
-   "frontageMeters": 6.5,
-   "buildingGmlId": "bldg_d93c9085-decf-46d9-97da-c166684d29be",
-   "poiDistanceMeters": 7.62
+   "poiDistanceMeters": 5.02,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6695655,
+    135.5055563
+   ]
   },
   {
    "osmId": "way/223783803",
@@ -7408,7 +9200,14 @@ export const signage = {
    ],
    "frontageMeters": 8.0,
    "buildingGmlId": "bldg_2610c167-d9e7-450e-88f6-df36603845e4",
-   "poiDistanceMeters": 4.07
+   "poiDistanceMeters": 4.07,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6688636,
+    135.5058765
+   ]
   },
   {
    "osmId": "node/11860327318",
@@ -7424,28 +9223,14 @@ export const signage = {
    ],
    "frontageMeters": 21.8,
    "buildingGmlId": "bldg_2cc76ed9-fef0-47be-beb5-7e1b4ad6540e",
-   "poiDistanceMeters": 1.21
-  },
-  {
-   "osmId": "node/1858012073",
-   "name": "スギ薬局",
-   "brand": "スギ薬局",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#0068b7",
-    "stripeB": "#e60012",
-    "text": "#0068b7"
-   },
-   "category": "pharmacy",
-   "x": 419.552,
-   "z": 40.507,
-   "normal": [
-    -0.0091,
-    -1.0
-   ],
-   "frontageMeters": 39.5,
-   "buildingGmlId": "bldg_3f1de1eb-2fe6-45a8-b234-231f73f55627",
-   "poiDistanceMeters": 10.09
+   "poiDistanceMeters": 1.21,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704044,
+    135.4973767
+   ]
   },
   {
    "osmId": "node/2350993747",
@@ -7461,7 +9246,14 @@ export const signage = {
    ],
    "frontageMeters": 12.13,
    "buildingGmlId": "bldg_ee4ca777-f3b2-44d3-a87d-669a51c227a7",
-   "poiDistanceMeters": 2.38
+   "poiDistanceMeters": 2.38,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670372,
+    135.505315
+   ]
   },
   {
    "osmId": "node/5217319626",
@@ -7469,15 +9261,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "confectionery",
-   "x": -297.434,
-   "z": -238.163,
+   "x": -295.2,
+   "z": -238.084,
    "normal": [
-    0.0364,
-    -0.9993
+    0.035,
+    -0.9994
    ],
-   "frontageMeters": 12.58,
+   "frontageMeters": 5.67,
    "buildingGmlId": "bldg_1ab34074-398a-4b24-8f1e-7344c553a90f",
-   "poiDistanceMeters": 3.83
+   "poiDistanceMeters": 4.43,
+   "signWidth": 3.8,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711793,
+    135.4980498
+   ]
   },
   {
    "osmId": "node/12135806962",
@@ -7493,7 +9292,14 @@ export const signage = {
    ],
    "frontageMeters": 31.25,
    "buildingGmlId": "bldg_fc1a1ecb-f12e-443a-b48f-33a4d9b13daf",
-   "poiDistanceMeters": 4.46
+   "poiDistanceMeters": 4.46,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6680606,
+    135.5059575
+   ]
   },
   {
    "osmId": "node/2296909543",
@@ -7509,23 +9315,14 @@ export const signage = {
    ],
    "frontageMeters": 15.73,
    "buildingGmlId": "bldg_0c26d5cd-0427-45ff-a43d-eb61fd5e810b",
-   "poiDistanceMeters": 4.48
-  },
-  {
-   "osmId": "node/2333102153",
-   "name": "香港楼",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 410.589,
-   "z": 199.857,
-   "normal": [
-    -0.0363,
-    0.9993
-   ],
-   "frontageMeters": 24.25,
-   "buildingGmlId": "bldg_90280d33-f601-4719-b6b0-78df110fa968",
-   "poiDistanceMeters": 6.05
+   "poiDistanceMeters": 4.48,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6679165,
+    135.5059639
+   ]
   },
   {
    "osmId": "node/2350995832",
@@ -7541,7 +9338,14 @@ export const signage = {
    ],
    "frontageMeters": 14.25,
    "buildingGmlId": "bldg_90249d12-d1bd-422c-8be8-3feb31d6bfd9",
-   "poiDistanceMeters": 3.25
+   "poiDistanceMeters": 3.25,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670189,
+    135.505549
+   ]
   },
   {
    "osmId": "node/12345545893",
@@ -7557,7 +9361,14 @@ export const signage = {
    ],
    "frontageMeters": 15.58,
    "buildingGmlId": "bldg_0c26d5cd-0427-45ff-a43d-eb61fd5e810b",
-   "poiDistanceMeters": 1.51
+   "poiDistanceMeters": 1.51,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678889,
+    135.505967
+   ]
   },
   {
    "osmId": "node/13195608662",
@@ -7573,23 +9384,14 @@ export const signage = {
    ],
    "frontageMeters": 35.11,
    "buildingGmlId": "bldg_435a88fa-fe4f-4a7c-b809-14550ea4a940",
-   "poiDistanceMeters": 3.58
-  },
-  {
-   "osmId": "node/2296910753",
-   "name": "日本橋ブックセンター",
-   "brand": null,
-   "palette": null,
-   "category": "books",
-   "x": 418.943,
-   "z": 174.506,
-   "normal": [
-    0.0218,
-    -0.9998
-   ],
-   "frontageMeters": 18.74,
-   "buildingGmlId": "bldg_402c5502-1dc3-4d60-96c8-a6e0b1053415",
-   "poiDistanceMeters": 0.85
+   "poiDistanceMeters": 3.58,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6707985,
+    135.4974969
+   ]
   },
   {
    "osmId": "node/2296910109",
@@ -7610,39 +9412,37 @@ export const signage = {
    ],
    "frontageMeters": 15.77,
    "buildingGmlId": "bldg_7e231d8b-4129-4090-b98e-19c7176eac8a",
-   "poiDistanceMeters": 3.08
+   "poiDistanceMeters": 3.08,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6678396,
+    135.5059651
+   ]
   },
   {
-   "osmId": "node/4338077689",
-   "name": "Ghost Lounge",
+   "osmId": "node/13810688289",
+   "name": "Chicken One Noodles",
    "brand": null,
    "palette": null,
-   "category": "bar",
-   "x": -354.233,
-   "z": -186.15,
+   "category": "restaurant",
+   "x": 421.535,
+   "z": 186.752,
    "normal": [
-    -0.0782,
-    0.9969
+    -0.003,
+    1.0
    ],
-   "frontageMeters": 21.05,
-   "buildingGmlId": "bldg_435a88fa-fe4f-4a7c-b809-14550ea4a940",
-   "poiDistanceMeters": 7.22
-  },
-  {
-   "osmId": "node/10780262605",
-   "name": "日本橋珈琲店",
-   "brand": null,
-   "palette": null,
-   "category": "cafe",
-   "x": 421.041,
-   "z": 187.74,
-   "normal": [
-    0.0039,
-    -1.0
-   ],
-   "frontageMeters": 31.88,
-   "buildingGmlId": "bldg_90280d33-f601-4719-b6b0-78df110fa968",
-   "poiDistanceMeters": 6.23
+   "frontageMeters": 31.72,
+   "buildingGmlId": "bldg_7f9dc2fb-5ea3-4b02-8215-6bd5655e90df",
+   "poiDistanceMeters": 1.42,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673964,
+    135.5059042
+   ]
   },
   {
    "osmId": "node/4460323794",
@@ -7653,12 +9453,42 @@ export const signage = {
    "x": 426.159,
    "z": 169.582,
    "normal": [
-    -0.0374,
-    0.9993
+    0.0374,
+    -0.9993
    ],
    "frontageMeters": 17.62,
-   "buildingGmlId": "bldg_5e2bc980-c0b1-4d69-8312-143bfd551fc6",
-   "poiDistanceMeters": 0.16
+   "buildingGmlId": "bldg_ed44454d-fcff-449e-929b-738fe9ba2521",
+   "poiDistanceMeters": 0.16,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667537,
+    135.5059546
+   ]
+  },
+  {
+   "osmId": "node/2296910753",
+   "name": "日本橋ブックセンター",
+   "brand": null,
+   "palette": null,
+   "category": "books",
+   "x": 425.842,
+   "z": 174.657,
+   "normal": [
+    0.0218,
+    -0.9998
+   ],
+   "frontageMeters": 18.74,
+   "buildingGmlId": "bldg_402c5502-1dc3-4d60-96c8-a6e0b1053415",
+   "poiDistanceMeters": 0.85,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667485,
+    135.505951
+   ]
   },
   {
    "osmId": "node/13422371801",
@@ -7666,15 +9496,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "restaurant",
-   "x": -319.284,
-   "z": -233.294,
+   "x": -319.278,
+   "z": -233.487,
    "normal": [
     -0.9997,
     -0.0262
    ],
    "frontageMeters": 8.0,
    "buildingGmlId": "bldg_cda29312-1020-406e-8aa7-3de2722e9b4f",
-   "poiDistanceMeters": 1.62
+   "poiDistanceMeters": 1.64,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6711695,
+    135.4978304
+   ]
   },
   {
    "osmId": "node/2349204695",
@@ -7690,23 +9527,14 @@ export const signage = {
    ],
    "frontageMeters": 14.7,
    "buildingGmlId": "bldg_02c975e1-06a6-456e-a37d-30c561ad207a",
-   "poiDistanceMeters": 3.94
-  },
-  {
-   "osmId": "node/13195608664",
-   "name": "Florida",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": -310.534,
-   "z": -244.426,
-   "normal": [
-    0.0405,
-    -0.9992
-   ],
-   "frontageMeters": 16.5,
-   "buildingGmlId": "bldg_2c5cdbb9-a133-4165-a617-fffb38fc54c6",
-   "poiDistanceMeters": 3.58
+   "poiDistanceMeters": 3.94,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.66927,
+    135.505964
+   ]
   },
   {
    "osmId": "node/2351009362",
@@ -7722,7 +9550,14 @@ export const signage = {
    ],
    "frontageMeters": 8.13,
    "buildingGmlId": "bldg_1ce69039-c54a-4c43-8f0c-58accbd454ad",
-   "poiDistanceMeters": 2.7
+   "poiDistanceMeters": 2.7,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669619,
+    135.50589
+   ]
   },
   {
    "osmId": "node/2349206012",
@@ -7730,31 +9565,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "fast_food",
-   "x": 419.176,
-   "z": -69.331,
+   "x": 423.389,
+   "z": -65.26,
    "normal": [
-    0.6948,
-    -0.7192
+    -0.6948,
+    0.7192
    ],
    "frontageMeters": 9.94,
-   "buildingGmlId": "bldg_1ce69039-c54a-4c43-8f0c-58accbd454ad",
-   "poiDistanceMeters": 1.66
-  },
-  {
-   "osmId": "node/13195608666",
-   "name": "Diviner",
-   "brand": null,
-   "palette": null,
-   "category": "clothes",
-   "x": -321.229,
-   "z": -244.859,
-   "normal": [
-    0.0405,
-    -0.9992
-   ],
-   "frontageMeters": 16.5,
-   "buildingGmlId": "bldg_2c5cdbb9-a133-4165-a617-fffb38fc54c6",
-   "poiDistanceMeters": 13.75
+   "buildingGmlId": "bldg_c616460e-e712-459f-862a-65cf6afaab3e",
+   "poiDistanceMeters": 1.66,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669666,
+    135.505937
+   ]
   },
   {
    "osmId": "node/2332978445",
@@ -7770,7 +9596,14 @@ export const signage = {
    ],
    "frontageMeters": 9.08,
    "buildingGmlId": "bldg_91eaa714-eb10-4041-8644-8b0616bfd82d",
-   "poiDistanceMeters": 2.36
+   "poiDistanceMeters": 2.36,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668656,
+    135.5063
+   ]
   },
   {
    "osmId": "node/6349557885",
@@ -7786,23 +9619,37 @@ export const signage = {
    ],
    "frontageMeters": 18.75,
    "buildingGmlId": "bldg_5eb4b4d8-767a-428d-ac80-2a08cc6a1661",
-   "poiDistanceMeters": 1.34
+   "poiDistanceMeters": 1.34,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6698274,
+    135.5059978
+   ]
   },
   {
-   "osmId": "node/13195608663",
-   "name": "Bontemps",
+   "osmId": "node/2349207921",
+   "name": "きぶんや",
    "brand": null,
    "palette": null,
    "category": "fast_food",
-   "x": -337.691,
-   "z": -239.862,
+   "x": 430.741,
+   "z": -82.549,
    "normal": [
-    0.069,
-    -0.9976
+    0.0416,
+    -0.9991
    ],
-   "frontageMeters": 27.05,
-   "buildingGmlId": "bldg_294c1e5c-8df5-46f4-a8c2-cd4b877ca0ae",
-   "poiDistanceMeters": 10.47
+   "frontageMeters": 18.84,
+   "buildingGmlId": "bldg_d0a3ef15-03ca-40bc-b848-8a76aa119bf2",
+   "poiDistanceMeters": 1.56,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.669797,
+    135.506004
+   ]
   },
   {
    "osmId": "node/1257415744",
@@ -7823,7 +9670,14 @@ export const signage = {
    ],
    "frontageMeters": 17.53,
    "buildingGmlId": "bldg_435a88fa-fe4f-4a7c-b809-14550ea4a940",
-   "poiDistanceMeters": 2.78
+   "poiDistanceMeters": 2.78,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6710374,
+    135.4974066
+   ]
   },
   {
    "osmId": "node/2333102575",
@@ -7834,12 +9688,19 @@ export const signage = {
    "x": 458.711,
    "z": 111.405,
    "normal": [
-    0.0258,
-    -0.9997
+    -0.0258,
+    0.9997
    ],
    "frontageMeters": 38.02,
    "buildingGmlId": "bldg_71e64eef-df63-49d6-8bcf-dac1aefc744e",
-   "poiDistanceMeters": 2.8
+   "poiDistanceMeters": 2.8,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.668088,
+    135.506311
+   ]
   },
   {
    "osmId": "node/2296909330",
@@ -7860,7 +9721,14 @@ export const signage = {
    ],
    "frontageMeters": 18.52,
    "buildingGmlId": "bldg_d314b02c-a8b2-495c-8bb0-10269de0e6c3",
-   "poiDistanceMeters": 4.46
+   "poiDistanceMeters": 4.46,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6677159,
+    135.5063199
+   ]
   },
   {
    "osmId": "way/222588149",
@@ -7876,7 +9744,14 @@ export const signage = {
    ],
    "frontageMeters": 15.09,
    "buildingGmlId": "bldg_8fcbe22a-6e7f-4f3b-9e65-24b1a31fa2bf",
-   "poiDistanceMeters": 1.78
+   "poiDistanceMeters": 1.78,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6684352,
+    135.5063519
+   ]
   },
   {
    "osmId": "node/2350998873",
@@ -7892,7 +9767,14 @@ export const signage = {
    ],
    "frontageMeters": 18.78,
    "buildingGmlId": "bldg_b98dfcc7-f70c-4eca-828e-4f585aa25610",
-   "poiDistanceMeters": 3.89
+   "poiDistanceMeters": 3.89,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.670345,
+    135.505835
+   ]
   },
   {
    "osmId": "way/222588129",
@@ -7908,7 +9790,14 @@ export const signage = {
    ],
    "frontageMeters": 18.0,
    "buildingGmlId": "bldg_52269d1c-c394-469d-9209-26272a65fbab",
-   "poiDistanceMeters": 2.87
+   "poiDistanceMeters": 2.87,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6683878,
+    135.5063639
+   ]
   },
   {
    "osmId": "node/2296910393",
@@ -7924,7 +9813,14 @@ export const signage = {
    ],
    "frontageMeters": 21.75,
    "buildingGmlId": "bldg_ee429d6a-bf00-4cb5-a880-2860d3146300",
-   "poiDistanceMeters": 0.37
+   "poiDistanceMeters": 0.37,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.667515,
+    135.506311
+   ]
   },
   {
    "osmId": "node/2023047053",
@@ -7940,49 +9836,14 @@ export const signage = {
    ],
    "frontageMeters": 36.98,
    "buildingGmlId": "bldg_18c72f0f-4d63-4b04-b81e-337c01114200",
-   "poiDistanceMeters": 2.82
-  },
-  {
-   "osmId": "node/2294589246",
-   "name": "サイゼリヤ",
-   "brand": "サイゼリヤ",
-   "palette": {
-    "fascia": "#a6192e",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "restaurant",
-   "x": 456.122,
-   "z": 197.773,
-   "normal": [
-    -0.9997,
-    -0.0237
-   ],
-   "frontageMeters": 9.35,
-   "buildingGmlId": "bldg_b353833d-0a7b-426f-8ccb-05fca2110c49",
-   "poiDistanceMeters": 1.48
-  },
-  {
-   "osmId": "node/2349212018",
-   "name": "セブン-イレブン",
-   "brand": "7-ELEVEN",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#00803c",
-    "stripeB": "#f26722",
-    "text": "#006938"
-   },
-   "category": "convenience",
-   "x": 432.262,
-   "z": -126.106,
-   "normal": [
-    -0.0154,
-    0.9999
-   ],
-   "frontageMeters": 14.83,
-   "buildingGmlId": "bldg_79501526-1234-4742-a693-deb361f5e4f5",
-   "poiDistanceMeters": 7.84
+   "poiDistanceMeters": 2.82,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6673923,
+    135.5062872
+   ]
   },
   {
    "osmId": "node/2349214676",
@@ -7990,15 +9851,22 @@ export const signage = {
    "brand": null,
    "palette": null,
    "category": "pharmacy",
-   "x": 429.615,
-   "z": -148.255,
+   "x": 430.501,
+   "z": -148.258,
    "normal": [
-    -0.004,
-    -1.0
+    0.004,
+    1.0
    ],
    "frontageMeters": 9.41,
-   "buildingGmlId": "bldg_1d2d991f-2cdb-42ba-ba60-e82d3599d959",
-   "poiDistanceMeters": 2.67
+   "buildingGmlId": "bldg_ea59e285-a9f4-4313-94bc-9e3978528b9f",
+   "poiDistanceMeters": 2.81,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704274,
+    135.5059923
+   ]
   },
   {
    "osmId": "node/4832065137",
@@ -8019,7 +9887,14 @@ export const signage = {
    ],
    "frontageMeters": 28.26,
    "buildingGmlId": "bldg_b353833d-0a7b-426f-8ccb-05fca2110c49",
-   "poiDistanceMeters": 1.87
+   "poiDistanceMeters": 1.87,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6672571,
+    135.5064305
+   ]
   },
   {
    "osmId": "node/8524899092",
@@ -8035,7 +9910,14 @@ export const signage = {
    ],
    "frontageMeters": 11.91,
    "buildingGmlId": "bldg_ea59e285-a9f4-4313-94bc-9e3978528b9f",
-   "poiDistanceMeters": 2.51
+   "poiDistanceMeters": 2.51,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6704311,
+    135.5060499
+   ]
   },
   {
    "osmId": "node/6349012885",
@@ -8051,23 +9933,14 @@ export const signage = {
    ],
    "frontageMeters": 15.76,
    "buildingGmlId": "bldg_ac7b9b93-c4bd-46e2-9360-33b85431fc01",
-   "poiDistanceMeters": 5.83
-  },
-  {
-   "osmId": "node/12666872920",
-   "name": "中華料理 刀郎餐厅",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 508.432,
-   "z": -13.592,
-   "normal": [
-    0.9991,
-    0.0432
-   ],
-   "frontageMeters": 15.8,
-   "buildingGmlId": "bldg_ac7b9b93-c4bd-46e2-9360-33b85431fc01",
-   "poiDistanceMeters": 3.13
+   "poiDistanceMeters": 5.83,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6692075,
+    135.5067828
+   ]
   },
   {
    "osmId": "node/2335213520",
@@ -8083,23 +9956,70 @@ export const signage = {
    ],
    "frontageMeters": 32.39,
    "buildingGmlId": "bldg_14bfb593-1765-498a-a3ff-0511719d1671",
-   "poiDistanceMeters": 4.91
+   "poiDistanceMeters": 4.91,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6676695,
+    135.5069708
+   ]
   },
   {
-   "osmId": "node/9788120629",
-   "name": "JOYLAB",
+   "palette": {
+    "fascia": "#5c3e34",
+    "stripeA": "#a79781",
+    "stripeB": "#87725d",
+    "text": "#f7ebd6"
+   },
+   "osmId": "review/hanatabi",
+   "name": "HANATABI BI KOKUSAI",
+   "buildingGmlId": "bldg_e17e132a-a31b-4a15-85db-b0fed6f2c10b",
+   "wallId": "bldg_e17e132a-a31b-4a15-85db-b0fed6f2c10b:lod1Solid:polygon:4",
+   "frontageStyle": "shutter",
+   "signWidth": 6.1,
+   "mountHeight": 3.24,
+   "recordedLevel": "0",
+   "placementEvidence": "photo-front",
+   "captureMonth": "2024-07",
+   "sourceUrl": "https://www.google.com/maps/@34.6687247,135.5070575,6a,76y,35h,96t/data=!3m7!1e1!3m5!1sFbPSEBFK7Pqf62tDTY9_vg!2e0",
+   "x": 527.8677,
+   "z": 32.1606,
+   "normal": [
+    -0.028466093932597473,
+    0.9995947586378294
+   ],
+   "frontageMeters": 7.497,
    "brand": null,
-   "palette": null,
-   "category": "alcohol",
-   "x": 436.603,
-   "z": -242.337,
+   "poiDistanceMeters": null
+  },
+  {
+   "osmId": "node/9788120632",
+   "name": "ローソン",
+   "brand": "LAWSON",
+   "palette": {
+    "fascia": "#ffffff",
+    "stripeA": "#7cc5ea",
+    "stripeB": "#0072bc",
+    "text": "#0072bc"
+   },
+   "category": "convenience",
+   "x": 436.441,
+   "z": -242.339,
    "normal": [
     0.0101,
     -0.9999
    ],
    "frontageMeters": 15.74,
    "buildingGmlId": "bldg_9d08e5ce-606e-408e-8302-96eb5c57c5e7",
-   "poiDistanceMeters": 4.16
+   "poiDistanceMeters": 2.72,
+   "signWidth": 4.4,
+   "recordedLevel": null,
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.671227,
+    135.5060692
+   ]
   },
   {
    "osmId": "node/2349218316",
@@ -8120,44 +10040,14 @@ export const signage = {
    ],
    "frontageMeters": 20.0,
    "buildingGmlId": "bldg_468d4087-dd53-4bee-9324-4c28a6cf8b91",
-   "poiDistanceMeters": 3.81
-  },
-  {
-   "osmId": "way/903385411",
-   "name": "ローソン",
-   "brand": "LAWSON",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#7cc5ea",
-    "stripeB": "#0072bc",
-    "text": "#0072bc"
-   },
-   "category": "convenience",
-   "x": 543.264,
-   "z": -13.936,
-   "normal": [
-    0.9988,
-    0.0499
-   ],
-   "frontageMeters": 14.19,
-   "buildingGmlId": "bldg_0da493b0-64da-41e9-aeda-de2706f3543b",
-   "poiDistanceMeters": 6.41
-  },
-  {
-   "osmId": "node/2335206544",
-   "name": "情熱ホルモン",
-   "brand": null,
-   "palette": null,
-   "category": "restaurant",
-   "x": 550.408,
-   "z": 206.54,
-   "normal": [
-    -0.0421,
-    0.9991
-   ],
-   "frontageMeters": 32.27,
-   "buildingGmlId": "bldg_541dc2b9-ee97-409a-bab3-1953cbd1cd20",
-   "poiDistanceMeters": 0.52
+   "poiDistanceMeters": 3.81,
+   "signWidth": 4.4,
+   "recordedLevel": "0",
+   "placementEvidence": "osm-building",
+   "sourcePoi": [
+    34.6709838,
+    135.5064014
+   ]
   }
  ]
 };

@@ -4,9 +4,7 @@
 데이터 팩이다. 배치는 `python3 -B tools/build_mitejima_store_signage.py umeda`로 재현되고 원본 응답은
 읽기 전용이다. 우선순위 기준점은 registry의 大阪駅 원 좌표(투영 변환)다.
 
-- 근거: `docs/diagnostics/umeda-store-signage/worker/umeda-pois-district.osm.json`
-  (© OpenStreetMap contributors, ODbL 1.0). 상호 문자열은 OSM 장부 후보, 색은 관찰 색계 근사다.
-  상표 로고 도형·사진 픽셀은 없으며 공식 사진 외관(`official-appearance*`)과 별도다.
-- 설치 높이(보행면 +3.0m)·폭·정면 방향은 **추정**이고 고층 벽면에 낮은 점포 간판이 떠 보일 수 있다.
-  건물 이름·영업 상태의 현재성은 검증하지 않았다.
+- 원본은 © OpenStreetMap contributors, ODbL 1.0이다. 상호를 가까운 다른 건물로 옮기지 않으며, 실내·지하·상층 정보를 1층 가게로 해석하지 않는다.
+- HEP FIVE 서쪽과 CANDY BOX는 사진의 입면 일부를 입체로 참고했다. 간코 한큐히가시도리점은 공식 2층 안내의 지점명과 건물을 적용했고, 간판 형상·부착 위치는 추정이다.
+- `photo-front`, `shop-directory`, `osm-building`을 구분한다. 사진 픽셀은 사용하지 않는다. 실측 치수나 현행 간판의 전체 상태는 확인하지 않았다.
 - 원자성: 정의/원점/region 불일치 또는 유효 지면 0개이면 그룹이 비어 절차형 외관 그대로 남는다.
