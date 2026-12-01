@@ -20,7 +20,7 @@ import {createExplorerCollisionObjects} from './namba-exploration-camera.mjs';
 import {createStreetLife,createPointLightBudget,createShadowRefresh,createReflectionThrottle} from './namba-street-life.mjs';
 import {createDiverScene,BUBBLE_TEXT} from './namba-diver.mjs';
 import {createRiverCruise} from './namba-river-cruise.mjs';
-import {createPublicFrontages} from './namba-public-frontages.mjs';
+import {createPublicFrontages,mountNambaSignLettering} from './namba-public-frontages.mjs';
 import {createDistrictFacades,attachFacadeSkins} from './namba-district-facades.mjs';
 import {createRecognizablePlaces} from './namba-recognizable-places.mjs';
 import {HOTEL_BUILDING_ID} from './namba-dotonbori-hotel.mjs';
@@ -241,9 +241,29 @@ console.timeEnd('boot:places');
 const glicoAdTextures=glico100Plan?await loadGlicoAdArt(loader):{};
 console.time('boot:glico100');
  const glico100m=glico100Plan?createGlico100m(data,glico100Plan,walkableHeight,{surfaceMaterials:materials,adTextures:glicoAdTextures,nissouPhoto:recognizablePlaces.getObjectByName('nissou-shikoku-river-photo'),hmEastSignPhoto:recognizablePlaces.getObjectByName('hm-east-sign-photo')}):null;if(glico100m){scene.add(glico100m);recognizablePlaces.userData.places.push(...glico100m.userData.places,...glico100m.userData.sourceSpecific.userData.places);}
-console.timeEnd('boot:glico100');
-console.time('boot:frontages');
-const frontages=await createPublicFrontages(data,walkableHeight,{excludedBuildingIds:[...recognizablePlaces.userData.decoratedBuildingIds,...dedicatedExteriorIds],surfaceMaterials:materials});scene.add(frontages);
+ console.timeEnd('boot:glico100');
+ const nambaStoreSignage=await (async()=>{
+  try{
+   const {loadDistrictStoreSignage}=await import('./osaka-district.mjs');
+   // The authored Kinryu front and Nakaza directory are at their own registered buildings.
+   const excludeOsmIds=new Set(['way/222964062','node/4236889591']);
+   if(glico100m){
+    for(const id of ['node/1671341600','node/2326962162'])excludeOsmIds.add(id);
+    for(const o of glico100m.userData.sourceSpecific.children)if(o.userData.replacedOsmSignId)excludeOsmIds.add(o.userData.replacedOsmSignId);
+   }
+   const g=await loadDistrictStoreSignage({region:'namba',data,release:window.__nambaRelease,sampleGroundHeight:walkableHeight,failures:[],excludeOsmIds});
+   if(g?.userData.applied){scene.add(g);return g;}
+  }catch(error){console.warn('점포 간판 로딩 실패 시 절차형 외관을 그대로 둡니다',error);}
+  return null;
+ })();
+ console.time('boot:frontages');
+ const authoredBuildings=[...recognizablePlaces.userData.decoratedBuildingIds,...dedicatedExteriorIds];
+ const storeSigns=nambaStoreSignage?.children.filter(o=>o.userData.osmId)??[];
+ const frontages=await createPublicFrontages(data,walkableHeight,{excludedBuildingIds:authoredBuildings,surfaceMaterials:materials,
+  fullNambaSigns:true,storeSigns,protectedSignBuildingIds:glico100m?protectedFacadeFinishIds:new Set()});scene.add(frontages);
+ const citySignboards=frontages.getObjectByName('namba-city-signboards');
+ const signedBuildings=new Set([...authoredBuildings,...storeSigns.map(o=>o.userData.buildingGmlId),...citySignboards.userData.records.map(r=>r.buildingId)]);
+ signDisplay.signDefinitions=signDisplay.signDefinitions.filter(s=>s.evidenceGrade!=='retro-fallback'||!signedBuildings.has(s.gmlId));
 console.timeEnd('boot:frontages');
 const districtFacades=createDistrictFacades();scene.add(districtFacades);
 (async()=>{try{const facadeCells=await readData('assets/namba-map/facade-atlas/facade-cells.json');
@@ -270,9 +290,10 @@ const copy={
 };
 const get=id=>document.getElementById(id);
 console.time('boot:retronames');
- const streetLabels=assignRetroShopNames([...frontages.userData.labels,...riverCruise.userData.labels,...(glico100m?.userData.labels??[]),...recognizablePlaces.userData.labels.map(l=>({...l,recognizable:true}))]);
+  const streetLabels=assignRetroShopNames([...frontages.userData.labels,...riverCruise.userData.labels,...(glico100m?.userData.labels??[]),...recognizablePlaces.userData.labels.map(l=>({...l,recognizable:true}))]);
+ mountNambaSignLettering(frontages);
 console.timeEnd('boot:retronames');
-const labelNodes=streetLabels.filter(l=>!/(?:推定|未確認|未考証|架空|미확인|추정|미고증|가상)/.test(l.ko+' '+l.ja)).map(l=>{const el=document.createElement('div');el.className='public-sign';if(l.vertical)el.style.writingMode='vertical-rl';if(l.color)el.style.color=l.color;if(l.serif)el.style.fontFamily='Georgia,serif';el.id=l.id;get('labels').append(el);return{...l,el,point:new THREE.Vector3(...l.point),normal:new THREE.Vector3(...l.normal)};});
+ const labelNodes=streetLabels.filter(l=>!l.renderedWithAtlas&&!l.coveredByStoreSign&&!/(?:推定|未確認|未考証|架空|미확인|추정|미고증|가상)/.test(l.ko+' '+l.ja)).map(l=>{const el=document.createElement('div');el.className='public-sign';if(l.vertical)el.style.writingMode='vertical-rl';if(l.color)el.style.color=l.color;if(l.serif)el.style.fontFamily='Georgia,serif';el.id=l.id;get('labels').append(el);return{...l,el,point:new THREE.Vector3(...l.point),normal:new THREE.Vector3(...l.normal)};});
 const labelCandidates=createLabelCandidates(labelNodes);
 function applyLang(){const c=copy[lang];document.documentElement.lang=lang;document.title=c.title;get('heading').textContent=c.title;get('subheading').textContent=lang==='ko'?'난바·도톤보리 거리 탐방':'難波・道頓堀の街歩き';get('stats').textContent=(lang==='ko'?'공식 건물 ':'公式建物 ')+data.buildings.length+(lang==='ko'?'동':'棟');get('timeBtn').textContent=night?c.day:c.night;get('langBtn').textContent=c.other;get('sourceNote').textContent=c.notice;get('sourceToggle').textContent=c.sources;get('sourceHeading').textContent=c.sourceHeading;get('sourceDescription').textContent=c.description;get('noticeLink').textContent=c.noticeLink;get('dataLink').textContent=c.dataLink;music.updateLanguage();get('musicTrack').textContent=localMusic?c.track:(lang==='ko'?'음악은 로컬 실행에서만 사용할 수 있습니다':'音楽はローカル実行でのみ利用できます');get('musicVolume').setAttribute('aria-label',c.volume);get('caption').textContent=view==='overview'&&glico100Sample?(lang==='ko'?'글리코 반경100m · 에비스바시 주변':'グリコ半径100m・戎橋周辺'):view==='overview'&&glicoSample?(lang==='ko'?'글리코 주변 3동 · 정면 보기':'グリコ周辺3棟・正面表示'):view==='walk'?c.walk:c.views[view];get('views').setAttribute('aria-label',lang==='ko'?'카메라 위치':'カメラの位置');for(const b of document.querySelectorAll('[data-view]'))b.textContent=c.views[b.dataset.view];for(const l of labelNodes)l.el.textContent=l[l.originalLettering?'ja':lang];exploration?.ui.setLanguage(lang);applyTravelLanguage();applyLiveUpdateLanguage();const title=document.querySelector('.exploration-top strong');if(title)title.textContent=c.title;get('publicBadge').hidden=true;}
 function applyLiveUpdateLanguage(){const c=copy[lang];get('liveUpdateBtn').hidden=!updatePending;get('liveUpdateStatus').hidden=!(updatePending||updateFailed);get('liveUpdateBtn').textContent=c.updateApply;get('liveUpdateStatus').textContent=updateFailed?c.updateError:c.updateReady;const summary=document.querySelector('#explorationSettings summary');if(summary){summary.dataset.updateReady=String(updatePending);summary.title=updatePending?c.updateReady:'';}}
@@ -368,20 +389,6 @@ function freezeStaticScene(){
 console.timeEnd('boot:rayidx');
 const updatePointLights=createPointLightBudget(scene);
 const donkiFrontage=await (async()=>{try{const {loadDistrictDonkiFrontage}=await import('./osaka-district.mjs');const g=await loadDistrictDonkiFrontage({region:'namba',data,release:window.__nambaRelease,loader,failures:[],fetcher:fetch});if(g&&!g.userData.fallback){scene.add(g);const cladding=scene.getObjectByName('donki-cladding');if(cladding){cladding.visible=false;g.userData.suppressedProcedural=['donki-cladding'];}return g;}return null;}catch(error){console.warn('돈키 남벽 사진 패널은 원본 외관을 그대로 둡니다',error);return null;}})();
-const nambaStoreSignage=await (async()=>{
- try{
-  const {loadDistrictStoreSignage}=await import('./osaka-district.mjs');
-  // The authored Kinryu front and Nakaza directory are at their own registered buildings.
-  const excludeOsmIds=new Set(['way/222964062','node/4236889591']);
-  if(glico100m){
-   for(const id of ['node/1671341600','node/2326962162'])excludeOsmIds.add(id);
-   for(const o of glico100m.userData.sourceSpecific.children)if(o.userData.replacedOsmSignId)excludeOsmIds.add(o.userData.replacedOsmSignId);
-  }
-  const g=await loadDistrictStoreSignage({region:'namba',data,release:window.__nambaRelease,sampleGroundHeight:walkableHeight,failures:[],excludeOsmIds});
-  if(g?.userData.applied){scene.add(g);return g;}
- }catch(error){console.warn('점포 간판 로딩 실패 시 절차형 외관을 그대로 둡니다',error);}
- return null;
-})();
 const nambaStreetFurniture=await (async()=>{try{const {loadDistrictStreetFurniture}=await import('./osaka-district.mjs');const g=await loadDistrictStreetFurniture({region:'namba',data,release:window.__nambaRelease,sampleGroundHeight:riverbankHeight,getListenerPosition:()=>camera.position,getNight:()=>night,failures:[]});if(g?.userData.applied){scene.add(g);return g;}return null;}catch(error){console.warn('도로가구 로딩 실패 시 원본 도로면을 그대로 둡니다',error);return null;}})();
 window.__namba={publicRelease:true,districtTileErrors:districtTileResult.errors,donkiFrontage,storeSignage:nambaStoreSignage,streetFurniture:nambaStreetFurniture,data,scene,camera,renderer,controls,water,nightSky,glico100m,frontages,recognizablePlaces,streetLife,riverCruise,views,exploration,music,musicAudio,officialGeometryStats,terrainHeight,walkableHeight,walkableObjects,roofTextures,render,setView,setNight,travelTo,signDisplay,bloom,composer,get night(){return night;},get language(){return lang;}};
 freezeStaticScene();

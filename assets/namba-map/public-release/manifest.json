@@ -2676,11 +2676,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 1766,
+      "bytes": 19035,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public-frontages.mjs",
       "permissionBasis": "",
-      "sha256": "9e7421aac4ea270662390b376f0d83c5c1459bc99f7364478b062c9646ce9dff",
+      "sha256": "241f0fd5227ef1c69df35c8da40e8ee197e7c5c3c80f3c93c1e3be388fdfa48c",
       "source": "town-shop:project-created"
     },
     {
@@ -2694,11 +2694,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 62350,
+      "bytes": 63070,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "0152190b2614fdc6ab85efe57b74ca78f5e6a9dc069aff309c6bb8811dd30f78",
+      "sha256": "5f814f8e9ceb686907adc229a98af67244c43271ca546515c8e9dcba1b73e48e",
       "source": "town-shop:project-created"
     },
     {
@@ -2847,8 +2847,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "nakaza-dotonbori-night-signs",
-  "liveRevision": "5bcdb4fed0925e3dbdfd6b5febe1ea4ef92bfd63ce5df782a49b6218c481d957",
+  "liveBuilding": "namba-district-signboards",
+  "liveRevision": "41fb9117e2c209128bdab1ae9359242fafd493b6848e7b54b9d220646bf87ecb",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
