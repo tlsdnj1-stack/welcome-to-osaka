@@ -15,11 +15,11 @@ export const signage = {
   "license": "ODbL-1.0",
   "attribution": "© OpenStreetMap contributors"
  },
- "evidence": "OSM 상호와 건물 연결. 실제 점포의 벽면·치수·운영 상태를 확인한 자료와 구분해.",
+ "evidence": "OSM 상호와 건물 연결. 사진으로 대조한 입면, 추정 치수, 현재 운영 상태를 구분해.",
  "audit": {
   "rawPoiCount": 293,
   "mapLinkedCount": 223,
-  "reviewedCount": 1,
+  "reviewedCount": 2,
   "withheld": {
    "building_unresolved": 24,
    "duplicate_name_in_building": 2,
@@ -908,6 +908,35 @@ export const signage = {
    ]
   },
   {
+   "palette": {
+    "fascia": "#aaa18f",
+    "stripeA": "#aaa18f",
+    "stripeB": "#aaa18f",
+    "text": "#211f1c"
+   },
+   "osmId": "review/life-market-road",
+   "name": "ライフ 御幣島店・道路側",
+   "buildingGmlId": "bldg_6c9faa44-62ae-4017-a820-cbaec8f26b6e",
+   "wallId": "bldg_6c9faa44-62ae-4017-a820-cbaec8f26b6e:lod1Solid:polygon:10",
+   "frontageStyle": "life-road",
+   "wallShift": 5.6,
+   "signWidth": 10.2,
+   "signHeight": 1.46,
+   "mountHeight": 5.47,
+   "placementEvidence": "photo-front",
+   "captureMonth": "2025-08",
+   "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aF1uAP7_n50623CVr_Qlnw&heading=28&pitch=7&fov=84",
+   "x": -4464.99338,
+   "z": -4828.52273,
+   "normal": [
+    -0.572306626871784,
+    0.8200397093059829
+   ],
+   "frontageMeters": 31.037,
+   "brand": null,
+   "poiDistanceMeters": null
+  },
+  {
    "osmId": "node/12593097794",
    "name": "たかはし歯科医院",
    "brand": null,
@@ -1075,22 +1104,24 @@ export const signage = {
   },
   {
    "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#123f8f",
-    "stripeB": "#f39800",
-    "text": "#123f8f"
+    "fascia": "#4b453d",
+    "stripeA": "#544d42",
+    "stripeB": "#544d42",
+    "text": "#ee7b3e"
    },
    "osmId": "way/283092392",
    "name": "ライフ 御幣島店",
    "buildingGmlId": "bldg_6c9faa44-62ae-4017-a820-cbaec8f26b6e",
    "wallId": "bldg_6c9faa44-62ae-4017-a820-cbaec8f26b6e:lod1Solid:polygon:8",
-   "frontageStyle": "market",
-   "signWidth": 6.6,
-   "mountHeight": 3.23,
+   "frontageStyle": "life-entry",
+   "signWidth": 5.1,
+   "signHeight": 1.02,
+   "mountHeight": 3.87,
    "recordedLevel": "0",
    "category": "supermarket",
-   "placementEvidence": "shop-directory",
-   "sourceUrl": "https://store.lifecorp.jp/detail/west242/",
+   "placementEvidence": "photo-front",
+   "captureMonth": "2025-08",
+   "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aF1uAP7_n50623CVr_Qlnw&heading=28&pitch=7&fov=84",
    "sourcePoi": [
     34.712773,
     135.4526393

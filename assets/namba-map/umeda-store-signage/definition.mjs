@@ -15,11 +15,11 @@ export const signage = {
   "license": "ODbL-1.0",
   "attribution": "© OpenStreetMap contributors"
  },
- "evidence": "OSM 상호와 건물 연결. 실제 점포의 벽면·치수·운영 상태를 확인한 자료와 구분해.",
+ "evidence": "OSM 상호와 건물 연결. 사진으로 대조한 입면, 추정 치수, 현재 운영 상태를 구분해.",
  "audit": {
   "rawPoiCount": 1651,
   "mapLinkedCount": 362,
-  "reviewedCount": 3,
+  "reviewedCount": 4,
   "withheld": {
    "building_unresolved": 80,
    "duplicate_name_in_building": 1,
@@ -396,6 +396,35 @@ export const signage = {
     34.7014879,
     135.4948702
    ]
+  },
+  {
+   "palette": {
+    "fascia": "#24292e",
+    "stripeA": "#393f45",
+    "stripeB": "#802b38",
+    "text": "#f9f7f2"
+   },
+   "osmId": "review/links-umeda",
+   "name": "LINKS UMEDA",
+   "buildingGmlId": "bldg_30063c01-62e8-4b40-aa2d-36c823fdba1b",
+   "wallId": "poly-fbf038bd-70dc-47b3-9f60-8ef9b9bf3764",
+   "frontageStyle": "links-ribbed",
+   "wallShift": 8.0,
+   "signWidth": 9.0,
+   "signHeight": 2.35,
+   "mountHeight": 13.8,
+   "placementEvidence": "photo-front",
+   "captureMonth": "2026-07",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yodobashi_Umeda_2026-07.jpg",
+   "x": -438.26316,
+   "z": -3872.09246,
+   "normal": [
+    0.523695456647241,
+    0.8519055515061735
+   ],
+   "frontageMeters": 93.594,
+   "brand": null,
+   "poiDistanceMeters": null
   },
   {
    "osmId": "node/14061250000",

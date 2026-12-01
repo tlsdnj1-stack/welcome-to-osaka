@@ -1333,24 +1333,24 @@
       "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
     },
     {
-      "bytes": 1663,
+      "bytes": 1915,
       "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
       "path": "assets/namba-map/mitejima-store-signage/README.md",
-      "sha256": "c7f11f07afbbed6b4d988e7c3a910d3ff000e5c508cd7994b6e3ca0fb2e68d63",
+      "sha256": "1fac91fbd951f10d76714784a92a1048c596ee5aae03061ad34af3ff4d2d45c7",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 114340,
+      "bytes": 115323,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/mitejima-store-signage/definition.mjs",
-      "sha256": "7c20249221f0d60f436369d74d1de5536c981877231e610678632701a7e608f4",
+      "sha256": "8767a80cf7c51b91234358e90e7f5d206cd8459298479c134e80ffb81a69b0d6",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 12156,
+      "bytes": 17859,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "864a11f08e4a809d231c60e87c060428d292df236ebda67f585771cdcdf25008",
+      "sha256": "96f27a31678cb850758ee2763d03e74bd762d05e99e773cadcbb8d9cf6fd4246",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1410,17 +1410,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:Ebisu_Tower_(2023,_Osaka).jpg"
     },
     {
-      "bytes": 1121,
+      "bytes": 1286,
       "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
       "path": "assets/namba-map/namba-store-signage/README.md",
-      "sha256": "d9e54464f26aaa31c7dfde5399b5692e7b1454b911a221a6b3ebc4de2afac212",
+      "sha256": "526a7e853ff0c1b926433022232ad8374f0078fdf080f97d8578b7493a5cf16c",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 209851,
+      "bytes": 210698,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/namba-store-signage/definition.mjs",
-      "sha256": "63eea987ff577d5586d376585161e0254f8312d2936436c79030d317ca09f02a",
+      "sha256": "60630943d1c0824700116099cf2f9f7a7d9ac190b6fe505f5936166474bbda60",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -2093,17 +2093,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_20260305.jpg"
     },
     {
-      "bytes": 1139,
+      "bytes": 1469,
       "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
       "path": "assets/namba-map/umeda-store-signage/README.md",
-      "sha256": "b3711f64a58d4578cfea37fcb484c70a0388f4005cab7c4a230c683d1538dee8",
+      "sha256": "a02415fc6fd6733994e3abf1f76abdb90fbf43ecc5a29cd24438f2efcac9c740",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 183688,
+      "bytes": 184466,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/umeda-store-signage/definition.mjs",
-      "sha256": "bf1a21726edc83450ccf4d062f137a29a58c56240b9de587ea753bbb8c5cd99d",
+      "sha256": "745aab2a7da54fa5b4567d42bccc2a08b57eeb27a9051ac9a44a5fb0f6b42c46",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -2829,8 +2829,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "three-district-shop-frontages",
-  "liveRevision": "d671f5e59fc24f84299cad5e54657f0017ead520663a82e09fd824529437a63a",
+  "liveBuilding": "three-district-observed-frontages",
+  "liveRevision": "ba03d78bba95efcedc61e365d4c584f4cf00462d923aedb68b3c9e7f49c1f331",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

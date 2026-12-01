@@ -15,11 +15,11 @@ export const signage = {
   "license": "ODbL-1.0",
   "attribution": "© OpenStreetMap contributors"
  },
- "evidence": "OSM 상호와 건물 연결. 실제 점포의 벽면·치수·운영 상태를 확인한 자료와 구분해.",
+ "evidence": "OSM 상호와 건물 연결. 사진으로 대조한 입면, 추정 치수, 현재 운영 상태를 구분해.",
  "audit": {
   "rawPoiCount": 879,
   "mapLinkedCount": 425,
-  "reviewedCount": 2,
+  "reviewedCount": 3,
   "withheld": {
    "building_unresolved": 15,
    "indoor_or_other_level": 76,
@@ -9990,6 +9990,35 @@ export const signage = {
     0.9995947586378294
    ],
    "frontageMeters": 7.497,
+   "brand": null,
+   "poiDistanceMeters": null
+  },
+  {
+   "palette": {
+    "fascia": "#efefea",
+    "stripeA": "#a1a9a3",
+    "stripeB": "#babdb5",
+    "text": "#252416"
+   },
+   "osmId": "review/daido-drugstore",
+   "name": "大通国際",
+   "buildingGmlId": "bldg_4ac5ea1f-52a5-4042-a89d-2617bc8d01cc",
+   "wallId": "bldg_4ac5ea1f-52a5-4042-a89d-2617bc8d01cc:lod1Solid:polygon:4",
+   "frontageStyle": "daido-drugstore",
+   "signWidth": 4.16,
+   "signHeight": 0.79,
+   "mountHeight": 3.48,
+   "recordedLevel": "0",
+   "placementEvidence": "photo-front",
+   "captureMonth": "2024-07",
+   "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FbPSEBFK7Pqf62tDTY9_vg&heading=35&pitch=6&fov=76",
+   "x": 534.39155,
+   "z": 32.4307,
+   "normal": [
+    -0.059421945822799915,
+    0.9982329549532174
+   ],
+   "frontageMeters": 4.665,
    "brand": null,
    "poiDistanceMeters": null
   },

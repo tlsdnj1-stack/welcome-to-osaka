@@ -22,6 +22,111 @@ function signProfile(sign){
   return profiles.retail;
 }
 
+function paintReviewedLettering(ctx,sign,p,w,h){
+  const bold='"Hiragino Sans","Yu Gothic",sans-serif';
+  ctx.textBaseline='middle';
+  ctx.textAlign='center';
+  ctx.fillStyle=p.text;
+  if(sign.frontageStyle==='daido-drugstore'){
+    ctx.fillStyle='#eac954';ctx.fillRect(5,6,h*.86,h-12);
+    ctx.fillStyle='#ae3027';ctx.font=`900 65px ${bold}`;ctx.fillText('薬',h*.48,h*.52);
+    ctx.fillStyle=p.text;ctx.font=`900 60px ${bold}`;ctx.fillText(sign.name,w*.48,h*.52,w*.51);
+    ctx.fillStyle='#a6382a';ctx.font=`800 46px ${bold}`;ctx.fillText('薬粧店',w*.83,h*.52,w*.29);
+  }else if(sign.frontageStyle==='life-entry'){
+    ctx.font='900 77px sans-serif';
+    ctx.fillText('LIFE',w*.59,h*.54,w*.68);
+    ctx.fillStyle='#a69c60';
+    for(const [x,y] of [[.11,.38],[.16,.38],[.11,.63],[.16,.63]]){
+      ctx.beginPath();ctx.arc(w*x,h*y,h*.12,0,Math.PI*2);ctx.fill();
+    }
+  }else if(sign.frontageStyle==='life-road'){
+    ctx.textAlign='left';ctx.font='600 34px sans-serif';
+    ctx.fillText('2F FASHION & LIFE STYLE',12,h*.32,w-24);
+    ctx.fillText('1F FRESH FOODS MARKET',12,h*.70,w-24);
+  }else{
+    ctx.font='900 66px sans-serif';
+    ctx.fillText('LINKS',w*.59,h*.38,w*.72);
+    ctx.font='800 18px sans-serif';
+    ctx.fillText('U M E D A',w*.59,h*.81,w*.65);
+    for(let i=0;i<3;i++){
+      ctx.fillStyle=i===0?'#cb3247':p.text;
+      ctx.fillRect(w*.09+i*8,h*.24+i*8,6,h*.44-i*8);
+      ctx.fillRect(w*.09+i*8,h*.68,w*.11-i*8,5);
+    }
+  }
+}
+
+function addReviewedFacade(sign,solid,glass){
+  const style=sign.frontageStyle;
+  if(style==='daido-drugstore'){
+    solid('#ab795c',0,4.30,4.47,8.5,.16,.09);
+    for(let i=0;i<20;i++)solid('#946c56',0,4.0+i*.225,4.45,.016,.018,.178);
+    solid('#754d3c',-1.0,1.32,1.83,2.45,.10,.20);
+    for(let row=0;row<21;row++){
+      solid('#677075',-1.0,.17+row*.112,1.77,.092,.047,.264);
+    }
+    glass('#313938',1.02,1.35,1.36,2.50,.065,.242);
+    for(const x of [-.08,1.94])solid('#bd8766',x,1.48,.28,2.88,.34,.24);
+    solid('#6c594c',1.03,.125,1.60,.13,.31,.22);
+    for(const y of [4.79,7.28]){
+      for(const x of [-.76,.10])glass('#293330',x,y+.47,.66,.92,.06,.215);
+      solid('#a37057',-.20,y-.18,3.97,.24,.40,.23);
+      solid('#66756a',-.90,y+.19,2.40,.035,.05,.46);
+      for(let i=0;i<13;i++)solid('#8c9582',-2+i*.185,y+.018,.025,.37,.032,.45);
+    }
+  }else if(style==='links-ribbed'){
+    const middle=-sign.wallShift;
+    solid('#818487',middle,19.48,90.6,28.5,.23,.13);
+    for(let i=-27;i<=27;i++){
+      const x=middle+i*1.64;
+      solid(i%2===0?'#929698':'#808588',x,18.33,.14,25.9,.19,.28);
+      glass('#374548',x+.70,20.60,.61,1.64,.06,.29);
+      glass('#4e5a58',x+.70,4.02,1.48,3.0,.10,.31);
+      solid('#41474b',x-.08,4.04,.09,3.06,.11,.36);
+    }
+    solid('#3e4245',0,13.48,10.9,11.4,.15,.38);
+    for(const x of [-5.25,-3.42,3.42,5.25])solid('#676e70',x,13.48,.10,11.1,.09,.46);
+    solid('#b2b6b6',middle,6.03,90.6,.31,1.15,.54);
+    solid('#eee6cc',middle,5.84,90.6,.042,.046,1.10);
+    solid('#9b9e9d',middle,27.37,90.6,.115,.18,.26);
+  }else if(style==='life-entry'){
+    solid('#b8aa90',0,4.63,8.96,8.96,.16,.09);
+    solid('#655a4d',0,3.67,8.85,1.32,.17,.18);
+    for(const x of [-2.6,-.90]){
+      glass('#536460',x,1.57,1.58,2.70,.064,.242);
+      solid('#a9a390',x-.83,1.58,.085,2.76,.13,.273);
+    }
+    solid('#292d2a',1.33,1.56,2.72,2.72,.10,.22);
+    for(const x of [.76,1.9]){
+      glass('#3c4740',x,1.56,1.04,2.48,.06,.285);
+      solid('#bfc0aa',x-.55,1.56,.066,2.55,.101,.32);
+    }
+    solid('#928773',0,2.99,7.12,.20,.80,.45);
+    solid('#5e635b',0,.30,7.05,.18,.14,.22);
+  }else{
+    // The lettering sits to the right of the long window band in the street view.
+    const middle=-sign.wallShift;
+    solid('#aaa18f',middle,6.67,30.25,3.87,.18,.12);
+    solid('#524d44',middle,3.74,30.25,1.82,.20,.135);
+    solid('#675344',middle,1.38,30.25,2.48,.19,.13);
+    for(let i=-9;i<=9;i++){
+      solid('#928879',middle+i*1.58,6.67,.021,3.84,.021,.236);
+    }
+    for(let i=-6;i<=6;i++){
+      const x=middle+i*1.69;
+      glass('#596968',x,2.34,1.60,1.47,.07,.27);
+      solid('#8d8b7d',x-.83,2.34,.058,1.55,.105,.29);
+      solid('#818377',x,2.86,1.59,.048,.09,.31);
+    }
+    for(let i=0;i<5;i++)glass('#637470',middle-6.5+i*.87,5.81,.81,1.32,.065,.261);
+    solid('#c1c0ad',middle,2.46,28.1,.15,1.26,.78);
+    solid('#76796d',middle,2.37,28.1,.14,.08,1.40);
+    for(const x of [-13,-6.5,0,6.5,13])solid('#8e9289',middle+x,1.23,.06,2.20,.075,1.40);
+  }
+}
+
+const reviewedFacadeStyles=new Set(['daido-drugstore','links-ribbed','life-entry','life-road']);
+
 // OSM names and generated paint; no store photographs or logo artwork.
 function fasciaTexture(sign,p,width,height,form) {
   const canvas = document.createElement('canvas');
@@ -29,27 +134,33 @@ function fasciaTexture(sign,p,width,height,form) {
   canvas.width = Math.round(Math.min(640,96*width/height));
   const ctx = canvas.getContext('2d');
   const w=canvas.width,h=canvas.height;
-  ctx.fillStyle = p.fascia; ctx.fillRect(0,0,w,h);
-  const shade=ctx.createLinearGradient(0,0,0,h);
-  shade.addColorStop(0,'rgba(255,247,221,.13)');shade.addColorStop(.54,'rgba(255,255,255,0)');shade.addColorStop(1,'rgba(0,0,0,.20)');
-  ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
-  const rail=sign.palette?14:7;
-  ctx.fillStyle = p.stripeA; ctx.fillRect(0,0,w,rail);
-  ctx.fillStyle = p.stripeB; ctx.fillRect(0,h-6,w,6);
-  ctx.lineWidth=1.5;ctx.strokeStyle='rgba(255,255,255,.26)';ctx.strokeRect(3,3,w-6,h-6);
-  ctx.fillStyle = p.text; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  const serif=sign.category==='restaurant'||sign.category==='cafe';
-  const family=serif?'"Hiragino Mincho ProN","Yu Mincho",serif':'"Hiragino Sans","Yu Gothic",sans-serif';
-  if(form==='blade'){
-    const vertical=/^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー\s]+$/u.test(sign.name);
-    const glyphs=vertical?[...sign.name.trim()].filter(c=>c.trim()):sign.name.split(/\s+/);
-    const size=Math.min(vertical?22:27,(h-18)/Math.max(1,glyphs.length));
-    ctx.font=`750 ${size}px ${family}`;
-    glyphs.forEach((text,i)=>ctx.fillText(text,w/2,h/2+(i-(glyphs.length-1)/2)*size,w-12));
+  if(sign.frontageStyle!=='life-road'){
+    ctx.fillStyle=p.fascia;ctx.fillRect(0,0,w,h);
+  }
+  if(reviewedFacadeStyles.has(sign.frontageStyle)){
+    paintReviewedLettering(ctx,sign,p,w,h);
   }else{
-    ctx.font=`700 59px ${family}`;
-    if(form==='neon'){ctx.shadowColor=p.stripeB;ctx.shadowBlur=7;}
-    ctx.fillText(sign.name,w/2,(h+rail-3)*.5,w-16);
+    const shade=ctx.createLinearGradient(0,0,0,h);
+    shade.addColorStop(0,'rgba(255,247,221,.13)');shade.addColorStop(.54,'rgba(255,255,255,0)');shade.addColorStop(1,'rgba(0,0,0,.20)');
+    ctx.fillStyle=shade;ctx.fillRect(0,0,w,h);
+    const rail=sign.palette?14:7;
+    ctx.fillStyle = p.stripeA; ctx.fillRect(0,0,w,rail);
+    ctx.fillStyle = p.stripeB; ctx.fillRect(0,h-6,w,6);
+    ctx.lineWidth=1.5;ctx.strokeStyle='rgba(255,255,255,.26)';ctx.strokeRect(3,3,w-6,h-6);
+    ctx.fillStyle = p.text; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const serif=sign.category==='restaurant'||sign.category==='cafe';
+    const family=serif?'"Hiragino Mincho ProN","Yu Mincho",serif':'"Hiragino Sans","Yu Gothic",sans-serif';
+    if(form==='blade'){
+      const vertical=/^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー\s]+$/u.test(sign.name);
+      const glyphs=vertical?[...sign.name.trim()].filter(c=>c.trim()):sign.name.split(/\s+/);
+      const size=Math.min(vertical?22:27,(h-18)/Math.max(1,glyphs.length));
+      ctx.font=`750 ${size}px ${family}`;
+      glyphs.forEach((text,i)=>ctx.fillText(text,w/2,h/2+(i-(glyphs.length-1)/2)*size,w-12));
+    }else{
+      ctx.font=`700 59px ${family}`;
+      if(form==='neon'){ctx.shadowColor=p.stripeB;ctx.shadowBlur=7;}
+      ctx.fillText(sign.name,w/2,(h+rail-3)*.5,w-16);
+    }
   }
   const texture = new THREE.CanvasTexture(canvas);
   texture.colorSpace = THREE.SRGBColorSpace;
@@ -64,7 +175,7 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     countsByEvidence: {}, unsupportedCount: 0};
   if (signage?.schema !== 'mitejima-store-signage-v1' || !['misenjima', 'namba', 'umeda'].includes(signage.region)
      || !Array.isArray(signage.signs) || typeof sampleGroundHeight !== 'function') return group;
-  const cabinets=[],mounts=[],rails=[],details=[],glazing=[],lit=[],transform=new THREE.Object3D();
+  const cabinets=[],mounts=[],rails=[],details=[],reviewedDetails=[],glazing=[],lit=[],transform=new THREE.Object3D();
   const byId=buildings&&new Map(buildings.map(b=>[b.gmlId,b]));
   const center=new THREE.Vector3(),normal=new THREE.Vector3(),unit=new THREE.BoxGeometry(1,1,1);
   const isNamba=signage.region==='namba';
@@ -89,6 +200,8 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     if (!Number.isFinite(y)) continue;
     const [fascia,stripeA,stripeB,text,brightness]=signProfile(sign);
     const p=sign.palette??{fascia,stripeA,stripeB,text};
+    const reviewedFacade=reviewedFacadeStyles.has(sign.frontageStyle);
+    const wallLettering=sign.frontageStyle==='life-road';
     const blade=!sign.wallId&&isNamba&&sign.frontageMeters>=1.65&&sign.name.length<=13&&['cafe','bakery','hairdresser','clothes','gift','barber','beauty'].includes(sign.category);
     const neon=!sign.wallId&&isNamba&&['bar','pub','nightclub','karaoke','restaurant','fast_food'].includes(sign.category);
     const form=blade?'blade':neon?'neon':'lightbox';
@@ -114,14 +227,15 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
       plane.clearGroups();
     }
     const material = typeof document !== 'undefined' && document.createElement
-      ? new THREE.MeshBasicMaterial({map:fasciaTexture(sign,p,width,height,isNamba?form:null)})
+      ? new THREE.MeshBasicMaterial({map:fasciaTexture(sign,p,width,height,isNamba?form:null),alphaTest:wallLettering?.45:0})
       : new THREE.MeshBasicMaterial({color:p.fascia});
     material.userData.nightDriven=true;
     const mesh = new THREE.Mesh(plane,material);
     mesh.name = `mitejima-sign-${sign.osmId.replace('/', '-')}`;
     const wallYaw=Math.atan2(nx,nz),yaw=wallYaw+(blade?Math.PI*.30:0);
     const clearance=sign.frontageStyle?.27:.07;
-    const offset=blade?.55:clearance+depth/2,faceOffset=blade?offset:clearance+depth+.008;
+    const offset=blade?.55:clearance+depth/2;
+    const faceOffset=wallLettering?.246:blade?offset:clearance+depth+.008;
     mesh.position.set(x+normal.x*faceOffset,panelY,z+normal.z*faceOffset);
     mesh.rotation.y=yaw;
     mesh.userData = {osmId: sign.osmId, buildingGmlId: sign.buildingGmlId, name: sign.name, brand: sign.brand ?? null,
@@ -130,8 +244,8 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     if(isNamba)mesh.userData.form=form;
     group.add(mesh);
     const cabinetX=x+normal.x*offset,cabinetZ=z+normal.z*offset;
-    instance(cabinets,cabinetX,panelY,cabinetZ,yaw,width,height,depth,new THREE.Color(p.stripeA).multiplyScalar(.58));
-    if(isNamba){
+    if(!wallLettering)instance(cabinets,cabinetX,panelY,cabinetZ,yaw,width,height,depth,new THREE.Color(p.stripeA).multiplyScalar(.58));
+    if(isNamba&&!reviewedFacade){
       if(blade)instance(mounts,x+normal.x*.29,panelY+.42,z+normal.z*.29,wallYaw,.17,.37,.59,new THREE.Color('#6b7479'));
       const glow=new THREE.Color(neon?p.stripeB:p.fascia).lerp(new THREE.Color(neon?'#f979b3':'#fff3db'),neon?.43:.52);
       const railDepth=depth/2+(blade?0:.009);
@@ -140,7 +254,16 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
           yaw,width*.91,neon?.029:.021,.027,glow);
       }
     }
-    if(building&&!blade&&(sign.frontageStyle||sign.placementEvidence==='osm-building')){
+    if(building&&reviewedFacade){
+      const supportedPart=batch=>(color,u,v,w,h,d,projection)=>{
+        center.set(x+normal.z*u,y+v,z-normal.x*u);
+        if(supportingWall(building,center,normal,w,h,wallId)){
+          instance(batch,center.x+normal.x*projection,center.y,center.z+normal.z*projection,
+            wallYaw,w,h,d,new THREE.Color(color));
+        }
+      };
+      addReviewedFacade(sign,supportedPart(reviewedDetails),supportedPart(glazing));
+    }else if(building&&!blade&&(sign.frontageStyle||sign.placementEvidence==='osm-building')){
       const doorHeight=Math.min(2.72,panelY-y-height/2-.08),frontWidth=Math.min(sign.frontageMeters-.37,sign.frontageWidth??width+.44);
       center.set(x,y+.13+doorHeight/2,z);
       if(doorHeight>1.7&&supportingWall(building,center,normal,frontWidth,doorHeight,wallId)){
@@ -178,6 +301,8 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
   const lightRails=rails.length?buildBatch('osm-sign-light-rails',rails,unit,
     new THREE.MeshBasicMaterial({color:0xffffff})):null;
   if(details.length)buildBatch('osm-shop-exterior',details,unit,new THREE.MeshStandardMaterial({roughness:.69}));
+  const reviewedSkin=buildBatch('osm-reviewed-exterior',reviewedDetails,unit,
+    new THREE.MeshStandardMaterial({roughness:.72,emissive:'#a4a4a0',emissiveIntensity:.085}));
   const glass=glazing.length?buildBatch('osm-shop-glazing',glazing,unit,
     new THREE.MeshStandardMaterial({roughness:.36,emissive:'#a89570',emissiveIntensity:.08})):null;
   if(lightRails)lightRails.material.userData.nightDriven=true;
@@ -185,6 +310,7 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     for(const {material,color,brightness} of lit)material.color.copy(color).multiplyScalar(night?brightness:1);
     if(lightRails)lightRails.material.color.setScalar(night?1.48:.29);
     if(glass)glass.material.emissiveIntensity=night?.28:.08;
+    if(reviewedSkin)reviewedSkin.material.emissiveIntensity=night?.016:.085;
   };
   group.userData.setNight(false);
   group.userData.applied = lit.length > 0;
