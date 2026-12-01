@@ -240,7 +240,7 @@ const districtPlaces=createDistrictPlaces(data.districts??[],walkableHeight,dist
 console.timeEnd('boot:places');
 const glicoAdTextures=glico100Plan?await loadGlicoAdArt(loader):{};
 console.time('boot:glico100');
- const glico100m=glico100Plan?createGlico100m(data,glico100Plan,walkableHeight,{surfaceMaterials:materials,adTextures:glicoAdTextures,nissouPhoto:recognizablePlaces.getObjectByName('nissou-shikoku-river-photo'),hmEastSignPhoto:recognizablePlaces.getObjectByName('hm-east-sign-photo')}):null;if(glico100m){scene.add(glico100m);recognizablePlaces.userData.places.push(...glico100m.userData.places,...glico100m.userData.sourceSpecific.userData.places);}
+ const glico100m=glico100Plan?createGlico100m(data,glico100Plan,walkableHeight,{surfaceMaterials:materials,adTextures:glicoAdTextures,hmEastSignPhoto:recognizablePlaces.getObjectByName('hm-east-sign-photo')}):null;if(glico100m){scene.add(glico100m);recognizablePlaces.userData.places.push(...glico100m.userData.places,...glico100m.userData.sourceSpecific.userData.places);}
  console.timeEnd('boot:glico100');
  const nambaStoreSignage=await (async()=>{
   try{
@@ -291,7 +291,7 @@ const copy={
 const get=id=>document.getElementById(id);
 console.time('boot:retronames');
   const streetLabels=assignRetroShopNames([...frontages.userData.labels,...riverCruise.userData.labels,...(glico100m?.userData.labels??[]),...recognizablePlaces.userData.labels.map(l=>({...l,recognizable:true}))]);
- mountNambaSignLettering(frontages);
+ mountNambaSignLettering(frontages,streetLabels);
 console.timeEnd('boot:retronames');
  const labelNodes=streetLabels.filter(l=>!l.renderedWithAtlas&&!l.coveredByStoreSign&&!/(?:推定|未確認|未考証|架空|미확인|추정|미고증|가상)/.test(l.ko+' '+l.ja)).map(l=>{const el=document.createElement('div');el.className='public-sign';if(l.vertical)el.style.writingMode='vertical-rl';if(l.color)el.style.color=l.color;if(l.serif)el.style.fontFamily='Georgia,serif';el.id=l.id;get('labels').append(el);return{...l,el,point:new THREE.Vector3(...l.point),normal:new THREE.Vector3(...l.normal)};});
 const labelCandidates=createLabelCandidates(labelNodes);

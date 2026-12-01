@@ -69,12 +69,13 @@ function fitWallSign(regions,width,height,occupied=null){
 }
 
 // shortcut: 일반 외관은 화면 재작업 중인 추정 초안이야. 건물별 자료·입면 검토 뒤 교체해.
-export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextures={},nissouPhoto,hmEastSignPhoto}={}){
+export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextures={},hmEastSignPhoto}={}){
  if(plan.schemaVersion!==1||plan.buildings.length!==101)throw Error('100m 외관 장부가 유효하지 않습니다');
  const root=new THREE.Group();root.name='glico-100m-exteriors';
  const lookup=new Map(data.buildings.map(b=>[b.gmlId,b])),buckets=new Map(),cache=new Map(),parts=[],cellKeys=[],labels=[],litMaterials=[],claddingRegions=[],wallBuckets=new Map(),roofBuildingIds=[];
  const unit=new THREE.BoxGeometry(1,1,1),temp=new THREE.Object3D();
- const photoArea=nissouPhoto?.visible?new THREE.Box3().setFromObject(nissouPhoto):null;
+ const sourceSpecific=createGlicoSourceFronts(data,heightAt,{adTextures,surfaceMaterials,hmEastSignPhoto});
+ const activeRiverFront=sourceSpecific.getObjectByName('nissou-river-source-front');
  function material(color,type='wall'){
   const key=color+':'+type;if(cache.has(key))return cache.get(key);
   const m=type.startsWith('wall-')?createWallSkin(type.slice(5),color,surfaceMaterials):new THREE.MeshStandardMaterial({color,roughness:type==='glass'?.24:type==='metal'?.37:.8,metalness:type==='metal'?.65:type==='glass'?.28:.04,emissive:type==='glass'||type==='sign'?color:type==='room'?'#f2cb92':'#000000',emissiveIntensity:0});
@@ -103,7 +104,7 @@ export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextur
   for(const entry of plan.buildings){
   const b=lookup.get(entry.gmlId);if(!b)throw Error('장부의 원본 건물이 없습니다');
   const dedicatedSpec=sourceFronts.find(s=>s.buildingId===b.gmlId&&s.fullEnvelope);
-   const replacements=new Map(sourceFronts.filter(s=>s.buildingId===b.gmlId)
+    const replacements=new Map(sourceFronts.filter(s=>s.buildingId===b.gmlId&&(s.id!=='nissou-river'||activeRiverFront))
     .flatMap(s=>(s.replacedSurfaceIds??[]).map(id=>[id,s.replacedThroughY??Infinity])));
   const dedicated=!!dedicatedSpec||authoredInferredFronts.some(s=>s.buildingId===b.gmlId&&s.fullEnvelope),p=entry.design,wall=material(p.wall,'wall-'+p.cladding),accent=material(p.accent,'sign');
   roofBuildingIds.push(b.gmlId);
@@ -127,7 +128,6 @@ export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextur
    for(const r of entry.regions){
      const replacedThroughY=Math.max(-Infinity,...r.sourceSurfaces.map(id=>replacements.get(id)??-Infinity));
      const westRiverBase=r.sourceSurfaces.some(s=>westRiverBaseSurfaces.has(s));
-     const nissouRiverPhoto=photoArea&&b.gmlId===nissouPhoto.userData.buildingId&&r.sourceSurfaces.includes(nissouPhoto.userData.sourceId);
    const labelLevels=new Set();
    {const us=r.polygons[0].flat().map(q=>q[0]),u0=Math.min(...us),len=Math.max(...us)-u0;if(!best||len>best.len)best={r,len,u0};}
    // shortcut: 배관은 벽 끝 1본만, 브라켓 생략. 근접 품질 요구 시 3m 간격 지지대로 확장.
@@ -240,14 +240,20 @@ export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextur
     }
     if(p.cladding==='ribbed'&&w>1.2)for(const x of[u-w*.46,u+w*.46])a('vertical-fin',.04,h,.15,x,y,.09,steel);
     if(!isGround&&w>1&&strHash(c.key+'-ac')%3===0){const ax=u+(deviate%2?gw*.28:-gw*.28);a('aircond-box',.66,.44,.26,ax,low+.24,.28,steel);a('aircond-fan',.48,.3,.05,ax,low+.24,.43,dark);}
-     if(!isGround&&c.level>=2&&w>1&&strHash(c.key+'-balc')%5<3){
-      const bw=Math.min(w-.1,1.7);
-      // 실사진에서 없던 돌출 발코니가 간판 앞을 가리지 않게 해.
-      if(!nissouRiverPhoto||world[0]+bw/2<photoArea.min.x||world[0]-bw/2>photoArea.max.x||low+.38<photoArea.min.y||low-.10>photoArea.max.y){
+      if(!isGround&&c.level>=2&&w>1&&strHash(c.key+'-balc')%5<3){
+       const bw=Math.min(w-.1,1.7);
        a('balcony-slab',bw,.07,.55,u,low-.06,.42,steel);for(let q=0;q<3;q++)a('balcony-rail',bw,.03,.03,u,low+.06+q*.15,.67,frame);
       }
+    }
+     if(r.sourceSurfaces.includes('poly-7c76406f-589d-40a4-b96c-0cc4264e8933')&&wallSupportsBox(r,5.88,3.54,9.28,2.25)){
+      const u=5.88,y=3.54,w=9.28,h=2.25,key='west-river-billboard';
+      add(r,b,key,'west-river-billboard-frame',w,h,.27,u,y,.23,dark);
+      add(r,b,key,'west-river-billboard-face',w-.19,h-.18,.055,u,y,.37,material('#2b565c','sign'));
+      for(const dy of [-.87,.87])add(r,b,key,'west-river-billboard-trim',w-.45,.05,.05,u,y+dy,.397,material('#c09960','glass'));
+      const c={key};
+      lettering(r,b,c,u,y+.22,.408,w*.83,.76,'river-ad',{id:key+'-title',ko:'川辺の夜市',ja:'川辺の夜市',color:'#fff1c8',textureLettering:true});
+      lettering(r,b,c,u,y-.48,.409,w*.80,.31,'river-ad',{id:key+'-caption',ko:'DOTONBORI NIGHT MARKET',ja:'DOTONBORI NIGHT MARKET',color:'#d5e8dd',textureLettering:true});
      }
-   }
     if(!dedicated&&replacedThroughY===-Infinity){const us=r.polygons[0].flat().map(q=>q[0]),u0=Math.min(...us),len=Math.max(...us)-u0;
     if(p.structure!=='covered-arcade')for(const L of new Set(r.cells.filter(c=>c.status==='approved-inferred'&&c.level>=2).map(c=>c.level)))add(r,b,b.gmlId+':band-'+L,'floor-band',Math.max(.4,len-.3),.26,.14,u0+len/2,b.baseY+L*p.floorHeight-.02,.12,frame);
     if(b.height.meters>=4)add(r,b,b.gmlId+':parapet','parapet-cap',Math.max(.4,len-.1),.18,.24,u0+len/2,b.baseY+b.height.meters-.03,.08,frame);}
@@ -293,7 +299,7 @@ export function createGlico100m(data,plan,heightAt,{surfaceMaterials={},adTextur
   const mesh=new THREE.InstancedMesh(unit,m,b.matrices.length);mesh.name='glico100-'+m.uuid;mesh.castShadow=mesh.receiveShadow=true;
   b.matrices.forEach((matrix,i)=>mesh.setMatrixAt(i,matrix));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();mesh.userData.parts=b.records;root.add(mesh);
  }
- const sourceSpecific=createGlicoSourceFronts(data,heightAt,{adTextures,surfaceMaterials,hmEastSignPhoto});root.add(sourceSpecific);labels.push(...sourceSpecific.userData.labels);
+  root.add(sourceSpecific);labels.push(...sourceSpecific.userData.labels);
  const places=[['center','중앙','中央',[-2,-5],[-24,14,15]],['east','동쪽 거리','東側の道',[60,38],[85,8,43]],['west','서쪽 거리','西側の道',[-80,42],[-102,8,44]],['north','북쪽 거리','北側の道',[0,-65],[0,4,-95]],['south','남쪽 거리','南側の道',[0,85],[0,4,115]]].map(([id,ko,ja,arrival,target])=>{const y=heightAt(...arrival),dx=arrival[0]-target[0],dz=arrival[1]-target[2],len=Math.hypot(dx,dz);return{id:'glico100-'+id,ko:'글리코100m · '+ko+' (추정 외관)',ja:'グリコ100m・'+ja+'（推定外観）',arrival,target,point:[target[0],y+1.5,target[2]],normal:[dx/len,0,dz/len],camera:[arrival[0],y+2.5,arrival[1]],buildingIds:[],placementEstimated:true};});
  root.userData={sourceSpecific,places,buildingIds:plan.buildings.map(b=>b.gmlId),cellKeys,labels,parts,litMaterials,claddingRegions,roofBuildingIds,obstacles:[],notice:plan.notice,stats:{partCount:parts.length,meshCount:buckets.size,cellCount:cellKeys.length},setNight(value){sourceSpecific.userData.setNight(value);for(const m of cache.values())m.envMapIntensity=m.userData.dayEnvironment*(value?.12:1);for(const m of litMaterials)m.emissiveIntensity=value?(m.userData.type==='sign'||m.userData.type==='room'?1.0:.35):.025;}};
  return root;

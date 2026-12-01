@@ -47,29 +47,11 @@
       "source": "town-shop: 2019년 코너 구성 사진을 참고한 자체 그림; 원본 사진 픽셀 미사용"
     },
     {
-      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
-      "bytes": 11351,
-      "license": "CC-BY-4.0",
-      "path": "assets/namba-map/authorized-appearance/ebisu-annex-glazing-2026.jpg",
-      "permissionBasis": "open-license",
-      "sha256": "b605a9401c9c6f65087662f717ee3628b76b8773431f87015ba40ec8777d1970",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg"
-    },
-    {
-      "bytes": 3482,
+      "bytes": 4361,
       "license": "Project code",
       "path": "namba-ebisu-billboard-annex.mjs",
-      "sha256": "7df76df9d012a51eea176862b7c0ed8cec6506fd4880aeedd1a8c7e82d3b2934",
+      "sha256": "064486aeac851eda321c8e816ac79723d00069020640b53832c3ced1b0bf98f3",
       "source": "https://www.openstreetmap.org/way/222963565"
-    },
-    {
-      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
-      "bytes": 86784,
-      "license": "CC-BY-4.0",
-      "path": "assets/namba-map/authorized-appearance/nissou-shikoku-river-2026.jpg",
-      "permissionBasis": "open-license",
-      "sha256": "b798f7f8c90bd8fed962df39c4271dc8ee9c825c0cc9cb6ac003984b577adf9e",
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg"
     },
     {
       "bytes": 184293,
@@ -80,11 +62,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 5265,
+      "bytes": 5152,
       "license": "Project-created; no blanket open-source license granted",
       "path": "DONKI-PHOTO-CREDITS.md",
       "permissionBasis": "",
-      "sha256": "9431581b3e662b50489a3e363abbf45564b2fc9ee8a40a2ab8411e737ebd472c",
+      "sha256": "33ff2b6e5a9c559544452fef035a485c3e40bff56ec98506b632533947310b9d",
       "source": "town-shop:photo attribution; photo-specific licenses apply"
     },
     {
@@ -434,11 +416,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 52218,
+      "bytes": 49449,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "assets/namba-map/authorized-appearance/manifest.json",
       "permissionBasis": "",
-      "sha256": "4864378e392b85dbf16bc7261b7772e1d10be38ef221bba9293885c624a9b900",
+      "sha256": "7b1ca3750bfc94fd07283ab65f774822a7110e6b33c19d6d3b816a0d95acd12d",
       "source": "town-shop:project-created"
     },
     {
@@ -2500,20 +2482,20 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 366789,
+      "bytes": 370872,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-glico-100m-specific.mjs",
       "permissionBasis": "",
-      "sha256": "aabff97ede248b753368dd3c86796894dd28ce4ab0b7bf48bb90fe232fcc44b9",
+      "sha256": "2a68bb3c8298eb5127ad22c3cbd51d160e155e758ae6adbf82ea19fc58fa36ac",
       "source": "town-shop:project-created"
     },
     {
       "authorizationLedger": "",
-      "bytes": 29663,
+      "bytes": 30166,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-glico-100m.mjs",
       "permissionBasis": "",
-      "sha256": "ac5d47a34765305afd5a92a1fb832db086cf58506df3aa24244a7785d9630658",
+      "sha256": "7b38c3ce97dcc031fb5f64cf4cd1e0102ef620bad600d0b6dd97640ae5d2ea7b",
       "source": "town-shop:project-created"
     },
     {
@@ -2667,20 +2649,20 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 8442,
+      "bytes": 7727,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-photo-facades.mjs",
       "permissionBasis": "",
-      "sha256": "0c1ab35cede7c925d8cbe80b19b2e875fc750e25db6b3832fe296e08e4a6354f",
+      "sha256": "a3b1560ed04361dbcf78a25265f2ffc956c4dd1cab2538351e0d8b8a9ef4de7d",
       "source": "town-shop:project-created"
     },
     {
       "authorizationLedger": "",
-      "bytes": 19035,
+      "bytes": 19187,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public-frontages.mjs",
       "permissionBasis": "",
-      "sha256": "241f0fd5227ef1c69df35c8da40e8ee197e7c5c3c80f3c93c1e3be388fdfa48c",
+      "sha256": "77969abfb654feb0fc4cdb26128620d863a1c103e2b588c9125ecb7d4606d0b4",
       "source": "town-shop:project-created"
     },
     {
@@ -2694,20 +2676,20 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 63070,
+      "bytes": 63006,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "5f814f8e9ceb686907adc229a98af67244c43271ca546515c8e9dcba1b73e48e",
+      "sha256": "5e3850bc4f07e3203731d6b0a81dd322e08b5e52885404e20da34852fb9fa321",
       "source": "town-shop:project-created"
     },
     {
       "authorizationLedger": "",
-      "bytes": 15483,
+      "bytes": 15489,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-recognizable-places.mjs",
       "permissionBasis": "",
-      "sha256": "cc9460b999f3c94eb7951c80f4e5df540bfef176874f32724bf8f0501d3cc406",
+      "sha256": "2c7c157da5662dfbe08835c4c4d08a6d85d58fc4a9a8d369b9269e6c8834303f",
       "source": "town-shop:project-created"
     },
     {
@@ -2847,8 +2829,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "namba-district-signboards",
-  "liveRevision": "41fb9117e2c209128bdab1ae9359242fafd493b6848e7b54b9d220646bf87ecb",
+  "liveBuilding": "ebisu-river-facades",
+  "liveRevision": "51dc37c6d0fdeae1dd5634111f080666810c35778b0c2e38439dcf62e93e0866",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

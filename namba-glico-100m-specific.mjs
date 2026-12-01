@@ -38,7 +38,13 @@ export function sourceFrontSurfaceGeometry(record,surface,heightAt){
    {id:'fukuho-shinsaibashi',buildingId:'bldg_f4a6d0d9-b534-4a85-80de-191704d229e6',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-66.2425,z:-113.168,nx:-.9999944,nz:-.003333,len:18.832},observedWalls:{west:'poly-0358c478-da1c-4db1-89b6-832499b6270a',south:'poly-7bc16769-06c9-49f4-8a89-3d6a74cecd1a'},address:'大阪市中央区心斎橋筋2-6-9',source:'https://www.audemarspiguet.com/en/stores/osaka',cornerSource:'https://watch-yoshida.co.jp/img/apboutique/photo07.jpg',upperSource:'https://bb-building.net/tatemono/osaka/1598.html',captureDate:null,notice:'오데마 피게와 YOSHIDA의 사진에서 서·남 1층과 모서리 시계를, 건물 사진에서 위쪽 창띠를 참고했다. 북·동쪽 마감, 층 높이, 전시 내용은 추정이다.'},
    {id:'mittsu-royal',buildingId:'bldg_2d282dbe-8bae-49d3-ba31-99848b78592b',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-32.83735,z:-147.72135,nx:-.0217252,nz:.999764,len:18.7381},observedWall:'poly-cd160427-3ca4-40ff-9254-4c27af8a9330',address:'大阪市中央区心斎橋筋2-7-11',source:'https://www.nippo-bldg.jp/building/detail/1068/',captureDate:null,notice:'건물주 사진의 남쪽 석재 띠, 기울어진 띠장, 양면 돌출 간판과 공용 입구를 참고했다. 광고 그림·입점 구성·가려진 벽면은 창작 보완이다.'},
    {id:'mittsu-makotoya',buildingId:'bldg_22258c4c-6837-4207-84dd-bff12f4526e4',fullEnvelope:true,currentAppearanceVerified:false,front:{x:-48.92965,z:-140.8407,nx:.01398166,nz:-.99990225,len:5.96528},observedWall:'poly-fa5031eb-3369-4308-bcdd-97734f366190',address:'大阪市中央区心斎橋筋2-6-16',source:'https://www.makotofood.co.jp/location/#104',captureDate:null,comparisonSource:'https://www.google.com/maps/@34.6703721,135.5006511,5a,76y,92h,102t/data=!3m7!1e1!3m5!1sfmFLbtnJ7Z1sQp4BflutjQ!2e0',comparisonMonth:'2024-06',notice:'공식 점포 사진의 북쪽 목재 글판·벽부 간판·유리문·작은 차양과 2024년 거리 자료에 보이는 검은 상부 간판을 참고했다. 자료 시점이 다르며 상층·옆면 및 현재 상태는 미확인이다.'},
-  {id:'nissou-souemoncho',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',front:{x:-49.9542,z:-35.23075,nx:-.0049606,nz:-.9999877,len:6.67328},replacedSurfaceIds:['poly-747f5509-bcc1-43bf-a08c-50752d892368'],replacedThroughY:8.625,source:'https://commons.wikimedia.org/wiki/File:Souemoncho-dori_2026.jpg',captureDate:'2026-09-20',notice:'소에몬초 북쪽 벽 저층과 돌출 간판의 사진에서 판독한 글자와 구조만 적용. 치수·상층·광고의 현재 상태·사진에서 가린 구간은 미확인.'},
+   {id:'nissou-souemoncho',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',front:{x:-49.9542,z:-35.23075,nx:-.0049606,nz:-.9999877,len:6.67328},replacedSurfaceIds:['poly-747f5509-bcc1-43bf-a08c-50752d892368'],replacedThroughY:8.625,source:'https://commons.wikimedia.org/wiki/File:Souemoncho-dori_2026.jpg',captureDate:'2026-09-20',notice:'소에몬초 북쪽 벽 저층과 돌출 간판의 사진에서 판독한 글자와 구조만 적용. 치수·상층·광고의 현재 상태·사진에서 가린 구간은 미확인.'},
+   {id:'nissou-river',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_52193e01-cf9a-489d-9baf-06917e3b056c',
+    front:{x:-49.6522,z:-14.38545,nx:.0049503,nz:.9999877,len:6.76728},
+    replacedSurfaceIds:['poly-144089a6-e5c1-436b-8d31-9dd8ef71b793'],replacedThroughY:12.30,
+    referenceRing:[[-46.2686,-2.4529,-14.4022],[-46.2686,16.8541,-14.4022],[-53.0358,16.8541,-14.3687],[-53.0358,-2.4529,-14.3687],[-46.2686,-2.4529,-14.4022]],
+    captureDate:'2026-02-01',source:'https://commons.wikimedia.org/wiki/File:%E9%81%93%E9%A0%93%E5%A0%80_2026_02_01_(55080970355).jpg',
+    notice:'강변 남벽의 세 단 창·롱딘 두 간판·아래 홍콩반점 글자를 참고 조형했다. 부품 치수, 창 안쪽, 현재 점포는 미확인이다.'},
   {id:'sanrio-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_53667908-2a62-43e5-8c6b-e526e6abf83a',front:{x:.03085,z:164.3615,nx:.9986333455,nz:-.052262455,len:7.915817879},frontSurfaceIds:['poly-22c70acd-e1bf-49e1-80ae-3472b4c9734c'],frontOpenings:[[-3.31,.025,3.31,3.02]],lowerStoreysReferenced:[1,2],lampClearance:5.7,replacedOsmSignId:'node/2326885936',source:'https://ebisubashisuji.or.jp/shops/sanrio_gift_gate/',operatorSource:'https://stores.sanrio.co.jp/8278100',address:'大阪市中央区難波1-8-3',notice:'본사·상점회 주소, OSM 점과 공식 동벽을 대조했다. 사진에 보이는 두 층의 열린 입구·가로줄 간판·여섯 창호를 재현했다. 임대 폭/깊이·촬영일·측후면·캐릭터 광고 미확인.'},
  {id:'popmart-namba',fullEnvelope:true,fullEnvelopeVerified:false,currentAppearanceVerified:false,buildingId:'bldg_8d0439b0-eade-43ad-9f25-0131fbaccf15',front:{x:-5.161,z:96.036,nx:.711,nz:.703,len:4.594},source:'https://ebisubashisuji.or.jp/shops/popmart/',address:'大阪市中央区道頓堀1-9-5',observedWalls:{east:'poly-01105011-f50b-4328-be01-3d381a88739c',corner:'poly-c9c7728a-1db1-49b4-9eea-3715f65dc1f7',south:'poly-746647c9-fcea-4c8d-a13f-0aa2d44eb60b'},notice:'상점회 사진에 나온 저층 두 높이 구간만 참고했다. 사진 촬영일·건물 전층·임대 경계·측후면 미확인. 원본 사진과 광고·캐릭터 도안은 배포하지 않는다.'},
  {id:'asahi-kani-corner',fullEnvelope:false,currentAppearanceVerified:false,buildingId:'bldg_bc4a46b3-c8b8-4921-b928-b880430f9d0a',front:{x:19.4271,z:17.9175,nx:-.026250238160575933,nz:-.9996554031247532,len:11.740845858795694},replacedSurfaceIds:['poly-42136857-4be7-4b87-b4f7-9f1b0e195bd4','poly-f31e324b-5436-4b4b-b9e4-bbdd78ee47b5','poly-1e64ca5f-1629-4b58-921d-06c6343aff93','poly-583600e4-0046-4c46-a134-e3746ab2ddd5'],source:'https://www.osaka-claude.co.jp/works/アサヒスーパードライ-道頓堀かに道楽ビル/',address:'大阪市中央区道頓堀1-6-18',photo:'assets/references/osaka-photo-survey/night-arcades/images/21-asahi-2019-renewal.jpg',notice:'카니도라쿠 본점의 공식 GML 북·서면에 대응하는 별도 아사히 코너 광고입니다. 2019년 8대 개정 보도사진의 은색 캔/노란 띠·붉은 SUPER DRY와 북·서 저층 식당창을 참고한 자체 입체/DOM 조형이며 사진 텍스처를 복제하지 않습니다. 광고 높이15.0361~31.0361m·캔 relief/지지틀·창 비례·층·북서 출입구/차양과 야간 변화는 추정입니다. 원본 지붕/남측 기존 게 조형을 보존하며 현행 도안·점멸 순서·2026 전층 외관은 미확인입니다.'},
@@ -136,8 +142,13 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
   if(record.id==='narumiya-hirota'||record.id==='kitaebisu'){
    const g=record.id==='kitaebisu'?createKitaebisu(data,heightAt):createNarumiyaCandidate(data,heightAt),implementation=record.id==='kitaebisu'?'namba-glico-kitaebisu.mjs':'namba-glico-narumiya-candidate.mjs';g.name=record.id+'-source-front';g.userData={...g.userData,...record,liveConnected:true,dimensionsEstimated:true};root.add(g);labels.push(...g.userData.labels);nightCallbacks.push(g.userData.setNight);batchAvatarParts(g);fronts.push({id:record.id,buildingId:record.buildingId,ground:g.userData.ground,source:record.source,implementationAssets:[implementation],fullEnvelope:true,qualityReview:'pending',currentAppearanceVerified:false});continue;
   }
-  const b=data.buildings.find(b=>b.gmlId===record.buildingId);if(!b)throw Error('참고 입면의 원본 건물이 없습니다');
-  const f=record.front??facadeAnchor(b,record.direction,record.pin??b.center),ground=heightAt(f.x+f.nx*.7,f.z+f.nz*.7);if(!Number.isFinite(ground))throw Error('참고 입면 지면이 유효하지 않습니다');
+   const b=data.buildings.find(b=>b.gmlId===record.buildingId);if(!b)throw Error('참고 입면의 원본 건물이 없습니다');
+   if(record.referenceRing){
+    const wall=b.surfaces.find(s=>s.kind==='WallSurface'&&s.sourceId===record.replacedSurfaceIds[0]);
+    if(JSON.stringify(wall?.rings)!==JSON.stringify([record.referenceRing]))continue;
+   }
+   const f=record.front??facadeAnchor(b,record.direction,record.pin??b.center),ground=heightAt(f.x+f.nx*.7,f.z+f.nz*.7);if(!Number.isFinite(ground))throw Error('참고 입면 지면이 유효하지 않습니다');
+   if(record.id==='nissou-river'&&(ground<record.referenceRing[0][1]||ground+11.8>record.replacedThroughY))continue;
   const g=new THREE.Group();g.name=record.id+'-source-front';g.position.set(f.x+f.nx*.075,ground,f.z+f.nz*.075);g.rotation.y=Math.atan2(f.nx,f.nz);g.userData={...record,status:'unverified',dimensionsEstimated:true,photoTexture:false,front:f};root.add(g);
   const w=f.len-.12,roof=b.baseY+b.height.meters-ground;
   g.updateMatrixWorld(true);const inverse=g.matrixWorld.clone().invert();
@@ -295,7 +306,45 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
        addMakotoyaDetails(g,{box,label,lit,width:w});
       }
       fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,observedWall:record.observedWall,currentAppearanceVerified:false});
-     }else if(record.id==='nissou-souemoncho'){
+      }else if(record.id==='nissou-river'){
+       const cap=record.replacedThroughY-ground;
+       const masonry=createWallSkin('stone','#b8ac97',surfaceMaterials);
+       const frame=new THREE.MeshStandardMaterial({color:'#c6bdab',metalness:.28,roughness:.43});
+       const dark=new THREE.MeshStandardMaterial({color:'#252725',roughness:.58});
+       const red=lit('#7d2928',.035,.25),warm=lit('#ffe0a9',.12,1.15);
+       const panes=[lit('#253837',.025,.11),lit('#435857',.04,.17),lit('#74634c',.06,.32)];
+       box(g,'nissou-river-stone',w,cap,.13,0,cap/2,.027,masonry);
+       box(g,'nissou-river-stone-cap',w,.13,.28,0,cap-.085,.105,masonry);
+       const span=w-.59;
+       for(const [y,h] of [[1.24,2.12],[4.16,1.55],[7.37,1.68],[10.76,1.84]]){
+        box(g,'nissou-river-window-reveal',span,h+.13,.067,0,y,.112,dark);
+        for(let i=0;i<5;i++){
+         const bay=span/5,x=(i-2)*bay;
+         box(g,'nissou-river-window',bay-.058,h,.045,x,y,.164,panes[(i+Math.round(y))%panes.length]);
+         box(g,'nissou-river-mullion',.057,h+.11,.088,x-bay*.5,y,.181,frame);
+        }
+        box(g,'nissou-river-mullion',.057,h+.11,.088,span/2,y,.181,frame);
+        for(const side of [-1,1])box(g,'nissou-river-window-rail',span+.08,.063,.107,0,y+side*h*.5,.184,frame);
+        box(g,'nissou-river-sill',span+.18,.10,.24,0,y-h*.5-.080,.137,masonry);
+       }
+       box(g,'nissou-river-awning',span,.12,.33,0,2.36,.212,dark);
+       box(g,'nissou-river-awning-light',span*.91,.024,.04,0,2.30,.326,warm);
+       for(const x of [-span*.13,span*.13]){
+        box(g,'nissou-river-door-stile',.056,2.17,.074,x,1.26,.204,frame);
+        box(g,'nissou-river-door-pull',.035,.35,.067,x*.81,1.16,.246,dark);
+       }
+       const nameY=(cap+11.77)/2;
+       box(g,'nissou-river-building-plaque',span*.79,.51,.086,0,nameY,.151,dark);
+       label(g,'nissou-river-building-name','日総四国ビル',[0,nameY,.203],{width:span*.69,height:.39,size:.28,color:'#e7d8b7',textureLettering:true,landmarkSign:true,placementEstimated:true});
+       for(const [id,y,h,text] of [['hong-kong',2.75,.68,'香港飯店 0410'],['long-dinh-low',5.69,1.22,'LONG DINH'],['long-dinh-high',8.99,1.04,'LONG DINH']]){
+        box(g,'nissou-river-sign-frame',span+.13,h+.065,.14,0,y,.156,dark);
+        box(g,'nissou-river-'+id+'-case',span,h,.11,0,y,.224,red);
+        const split=id==='long-dinh-low';
+        label(g,'nissou-river-'+id,text,[0,y+(split?.17:0),.284],{width:span*.90,height:h*.70,size:.52,color:id==='hong-kong'?'#fff5dd':'#ffdb75',textureLettering:true,landmarkSign:true});
+        if(split)label(g,'nissou-river-dining-caption','VIETNAM RESTAURANT',[0,y-.32,.285],{width:span*.90,height:.23,size:.19,color:'#fff5dd',textureLettering:true,landmarkSign:true});
+       }
+       fronts.push({id:record.id,buildingId:b.gmlId,ground,height:cap,source:record.source,fullEnvelope:false,observedSurfaceIds:record.replacedSurfaceIds,currentAppearanceVerified:false});
+      }else if(record.id==='nissou-souemoncho'){
      const wall=b.surfaces.find(s=>s.sourceId===record.replacedSurfaceIds[0]);
      if(!wall){root.remove(g);continue;}
      const limestone=createWallSkin('stone','#a49277',surfaceMaterials);
@@ -1862,7 +1911,7 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
       const boardWidth=side==='east'?2.14:Math.min(5.2,w*.45),signY=3.69,signX=side==='east'?5.75:0;
       box(g,'hm-sign-frame-'+side,boardWidth,.79,.095,signX,signY,.56,shopTrim);
       box(g,'hm-sign-panel-'+side,boardWidth-.12,.72,.035,signX,signY,.629,hmSign);
-      if(side!=='east'||!hmEastSignPhoto?.visible)label(g,'g100-hm-'+side+'-reference','H&M',[signX,signY,.664],{size:.57,width:boardWidth-.28,height:.68,color:'#bd2333',landmarkSign:true});
+      if(side!=='east'||!hmEastSignPhoto?.visible)label(g,'g100-hm-'+side+'-reference','H&M',[signX,signY,.664],{size:.57,width:boardWidth-.28,height:.68,color:'#bd2333',landmarkSign:true,textureLettering:true});
    }
    g.userData.currentAppearanceVerified=false;g.userData.provenance=[{url:record.source,documentDate:'2013-05-23',address:record.address,referenceOnly:true,photoDateVerified:false}];g.userData.roofBoards=roofBoards;
    fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,qualityReview:'pending',currentAppearanceVerified:false});

@@ -2,20 +2,15 @@ import * as THREE from './assets/vendor/three/build/three.module.js';
 
 export function createEbisuRetailPhotoPanels(data,heightAt){
  const buildingId='bldg_6b39f217-6938-46f4-be4f-b63dadaf6e73';
- const nissouId='bldg_52193e01-cf9a-489d-9baf-06917e3b056c';
- const west=[-31.9402,-1.3829,-15.2864],corner=[-10.7189,-1.3829,-15.2036],north=[-10.4342,-1.3829,-35.8018];
- const nissouWest=[-53.0358,-2.4529,-14.3687],nissouEast=[-46.2686,-2.4529,-14.4022];
- const nissouRing=[nissouEast,[-46.2686,16.8541,-14.4022],[-53.0358,16.8541,-14.3687],nissouWest,nissouEast];
+ const corner=[-10.7189,-1.3829,-15.2036],north=[-10.4342,-1.3829,-35.8018];
  const definitions=[
   {name:'hm-east-sign-photo',sourceId:'poly-034ef4bc-3690-46c9-bbc9-c3603b758ed3',a:corner,b:north,points:6,width:2.14,height:.77,centerY:3.69,along:16.05,offset:.88,file:'ebisu-hm-east-sign-2020.jpg',captureDate:'2020-09-04',night:.68},
-  {name:'nissou-shikoku-river-photo',buildingId:nissouId,ground:[-49.6,-13.68],ring:nissouRing,sourceId:'poly-144089a6-e5c1-436b-8d31-9dd8ef71b793',a:nissouWest,b:nissouEast,points:5,width:5.65,height:8.53,centerY:8.05,along:3.65,offset:.52,file:'nissou-shikoku-river-2026.jpg',captureDate:'2026-02-01',night:.28},
  ];
  return definitions.flatMap(d=>{
-  const id=d.buildingId??buildingId,building=data.buildings.find(b=>b.gmlId===id);
+  const building=data.buildings.find(b=>b.gmlId===buildingId);
   const wall=building?.surfaces.find(s=>s.kind==='WallSurface'&&s.sourceId===d.sourceId),ring=wall?.rings[0];
   if(wall?.rings.length!==1||ring.length!==d.points||ring[0].some((v,i)=>v!==ring.at(-1)[i])||![d.a,d.b].every(p=>ring.some(q=>p.every((v,i)=>v===q[i]))))return [];
-  if(d.ring&&JSON.stringify(ring)!==JSON.stringify(d.ring))return [];
-  const floor=heightAt(...(d.ground??[-21.3775,-14.4897]));
+  const floor=heightAt(-21.3775,-14.4897);
   const a=new THREE.Vector3(...d.a),u=new THREE.Vector3(...d.b).sub(a).normalize(),n=new THREE.Vector3(-u.z,0,u.x);
   if(!Number.isFinite(floor)||floor+d.centerY-d.height/2<a.y||floor+d.centerY+d.height/2>Math.max(...ring.map(p=>p[1])))return [];
   const material=new THREE.MeshStandardMaterial({color:'#fff',roughness:.73,emissive:'#fff',emissiveIntensity:.06});
@@ -23,7 +18,7 @@ export function createEbisuRetailPhotoPanels(data,heightAt){
   mesh.name=d.name;mesh.position.copy(a).addScaledVector(u,d.along).addScaledVector(n,d.offset);
   mesh.position.y=floor+d.centerY;mesh.rotation.y=Math.atan2(n.x,n.z);
   mesh.visible=false;mesh.raycast=()=>{};
-  mesh.userData={buildingId:id,sourceId:d.sourceId,texture:'assets/namba-map/authorized-appearance/'+d.file,captureDate:d.captureDate,placementEstimated:true,currentAppearanceVerified:false,
+  mesh.userData={buildingId,sourceId:d.sourceId,texture:'assets/namba-map/authorized-appearance/'+d.file,captureDate:d.captureDate,placementEstimated:true,currentAppearanceVerified:false,
    setNight(value){material.emissiveIntensity=value?d.night:.06;},
    setTexture(texture){texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=4;Object.assign(material,{map:texture,emissiveMap:texture});material.needsUpdate=true;mesh.visible=true;}
   };

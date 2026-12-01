@@ -60,16 +60,18 @@ function stableIndex(text){
  return value;
 }
 
-function drawCampaign([title,subtitle,base,paper,accent,subject]){
+export function drawCampaign([title,subtitle,base,paper,accent,subject],aspect=512/240){
  if(typeof document==='undefined')return null;
- const canvas=document.createElement('canvas');canvas.width=512;canvas.height=240;
+ const canvas=document.createElement('canvas');canvas.width=Math.round(aspect*240);canvas.height=240;
  const c=canvas.getContext('2d');
+ if(!c)return null;
  const path=(points,close=false)=>{
   c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));if(close)c.closePath();
  };
  function circle(x,y,r){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();}
- c.fillStyle=base;c.fillRect(0,0,512,240);
- c.fillStyle=accent;c.fillRect(0,0,512,7);c.fillRect(0,233,512,7);
+ c.fillStyle=base;c.fillRect(0,0,canvas.width,240);
+ c.fillStyle=accent;c.fillRect(0,0,canvas.width,7);c.fillRect(0,233,canvas.width,7);
+ c.translate((canvas.width-512)/2,0);
  const iconOnRight=subject==='fan'||subject==='book'||subject==='steam';
  const textX=iconOnRight?37:212;
  c.save();c.translate(iconOnRight?401:112,117);
@@ -283,8 +285,8 @@ function attachNambaSignboards(root,data,heightAt,{storeSigns=[],excludedBuildin
  root.add(city);
 }
 
-export function mountNambaSignLettering(root){
- const labels=root.userData.labels.filter(l=>l.textureLettering&&!l.coveredByStoreSign&&l.ja?.trim());
+export function mountNambaSignLettering(root,streetLabels=root.userData.labels){
+ const labels=streetLabels.filter(l=>l.textureLettering&&!l.coveredByStoreSign&&l.ja?.trim());
  if(!labels.length)return;
  const glyphs=[...new Set(labels.flatMap(l=>[...l.ja].filter(c=>c.trim())))];
  const tile=48,columns=16,rows=Math.ceil(glyphs.length/columns);

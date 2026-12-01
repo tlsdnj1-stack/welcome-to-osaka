@@ -67,7 +67,7 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
   const appearanceAssetMap={...def.assetMap,...glicoThreeAssetMap,...donkiAssetMap,...Object.fromEntries(donkiStreet.userData.photoParts.map(p=>[p.path,p.path]))};
    const annex=createEbisuBillboardAnnex(data,ground);
    if(annex)root.add(annex);
-   const selectedPhotoPanels=[createChiboPhotoFacade(data),...createEbisuRetailPhotoPanels(data,ground),annex?.userData.photoPanel].filter(Boolean);
+    const selectedPhotoPanels=[createChiboPhotoFacade(data),...createEbisuRetailPhotoPanels(data,ground)].filter(Boolean);
    for(const panel of selectedPhotoPanels){if(!panel.parent)root.add(panel);const path=panel.userData.texture;appearanceAssetMap[path]=path;}
  const expandedSignage=createExpandedSignage(data,def.expanded,ground);root.add(expandedSignage);
  const hotel=createDotonboriHotel(byId(HOTEL_BUILDING_ID),ground);root.add(hotel);
@@ -128,7 +128,7 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
    kani,kani.userData.charcoalBanner,.76,5.9,{}));
  let night=false;
  const textureErrors=[];
-    const setNight=value=>{night=Boolean(value);kinryuTrim.emissiveIntensity=night?1.04:.09;kinryuLamp.intensity=night?17:0;kinryuCounterLight.intensity=night?7:0;for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
+    const setNight=value=>{night=Boolean(value);annex?.userData.setNight(night);kinryuTrim.emissiveIntensity=night?1.04:.09;kinryuLamp.intensity=night?17:0;kinryuCounterLight.intensity=night?7:0;for(const panel of selectedPhotoPanels)panel.userData.setNight(night);hotel.userData.setNight(night);sennichiFronts.userData.setNight(night);const t=night?root.userData.glicoNightTexture:root.userData.glicoDayTexture;if(t){glicoPhoto.material.map=t;glicoPhoto.material.needsUpdate=true;}photoFacades.userData.update(0,night);ebisuFrontages.userData.update(0,night);glicoThreeDetails.userData.update(0,night);expandedSignage.userData.update(0,night);kani.userData.setNight(night);nakaza.userData.setNight(night);donki.userData.setNight(night);donkiStreet.userData.setNight(night);};
  root.userData={places,labels,obstacles,decoratedBuildingIds:[...buildingIds],assetPaths:Object.values(appearanceAssetMap),textureErrors,photoFacades,expandedSignage,groundShops,ebisuFrontages,glicoThreeDetails,setNight,update(seconds,night){if(!Number.isFinite(seconds))return;kani.userData.update(seconds);glicoThreeDetails.userData.update(seconds,night);donki.userData.update(seconds,night);},
   async loadTextures(loader){
    textureErrors.length=0;const cache=new Map();
