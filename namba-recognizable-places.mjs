@@ -101,11 +101,13 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
   ['kani',kani,kani.userData.signAnchor,.62,'카니도라쿠','かに道楽',false],
   ['nakaza',nakaza,nakaza.userData.signAnchor,.58,'나카자 쿠이다오레 빌딩','中座くいだおれビル',false]
  ])Object.assign(labels.find(l=>l.id===id),{point:g.localToWorld(new THREE.Vector3(...p)).toArray(),size,ko,ja,vertical,surfaceLettering:true});
- function mountLettering(label,owner,[x,y,z],width,height,extra){
-  const world=(x,y,z)=>owner.localToWorld(new THREE.Vector3(x,y,z)).toArray();
-  const normal=new THREE.Vector3(0,0,1).transformDirection(owner.matrixWorld).toArray();
-  Object.assign(label,{point:world(x,y,z),normal,width,height,
-   quad:[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>world(x+u*width/2,y+v*height/2,z)),
+  function mountLettering(label,owner,[x,y,z],width,height,extra){
+   const yaw=extra?.yaw??0,sin=Math.sin(yaw),cos=Math.cos(yaw);
+   const world=(dx,dy)=>owner.localToWorld(new THREE.Vector3(x+dx*cos,y+dy,z-dx*sin)).toArray();
+   const point=world(0,0);
+   const normal=new THREE.Vector3(sin,0,cos).transformDirection(owner.matrixWorld).toArray();
+   Object.assign(label,{point,normal,width,height,
+    quad:[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>world(u*width/2,v*height/2)),
    originalLettering:true,surfaceLettering:true,landmarkSign:true,facingThreshold:.14,maxDistance:50,...extra});
   return label;
  }
@@ -114,12 +116,12 @@ export function createRecognizablePlaces(data,heightAt,materials={}){
    kinryu,[.4,4.052,1.655],.54,.26,{color:'#ffe2a2',maxDistance:24}));
  mountLettering(labels.find(l=>l.id==='kani'),kani,kani.userData.signAnchor,kani.userData.signWidth,.66,
   {ja:'かに道楽 本店',color:'#181c1c',size:.56});
- const {nx,nz}=nakaza.userData.facade;
- const signPoint=(x,y,z)=>nakaza.localToWorld(new THREE.Vector3(x,y,z)).toArray();
- for(const {id,text,color,x,y,z,width,height,size,vertical} of nakaza.userData.signs){
-  const quad=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([u,v])=>signPoint(x+u*width/2,y+v*height/2,z));
-  const sign={id,ko:text,ja:text,color,point:signPoint(x,y,z),quad,width,height,size,vertical,normal:[nx,0,nz],facingThreshold:.12,maxDistance:56,originalLettering:true,landmarkSign:true,fictional:false,placementEstimated:true,referenceSource:'https://commons.wikimedia.org/wiki/File:Nakaza_Kuidaore_2025-04.jpg'};
-  if(id==='nakaza')Object.assign(labels.find(l=>l.id===id),sign);else labels.push(sign);
+ for(const {id,text,color,x,y,z,yaw,width,height,size,vertical} of nakaza.userData.signs){
+   const sign=mountLettering({id,ko:text,ja:text,size,fictional:false},nakaza,[x,y,z],width,height,{
+    yaw,color,vertical,facingThreshold:.12,maxDistance:56,placementEstimated:true,
+    referenceSource:id.startsWith('nakaza-side-')?'https://nakaza-cuidaore.com/':'https://commons.wikimedia.org/wiki/File:Nakaza_Kuidaore_2025-04.jpg'
+   });
+   if(id==='nakaza')Object.assign(labels.find(l=>l.id===id),sign);else labels.push(sign);
  }
  labels.push(mountLettering({id:'kani-charcoal-banner',fictional:false,ko:'숯불구이 코스',ja:'炭火焼き会席',size:.53,vertical:true,
    color:'#a62d23',placementEstimated:true,referenceSource:'https://douraku.co.jp/lacne/photo/upload/OYRbCZyjstBd8H4l.jpg'},

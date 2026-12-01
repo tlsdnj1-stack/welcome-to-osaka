@@ -3,7 +3,7 @@ import * as THREE from './assets/vendor/three/build/three.module.js';
 // 2025年の約6m立体看板。写真に写る上半身を再構成し、裏側の機構は作らない。
 export function createTaroSign() {
   const group=new THREE.Group(); group.name='nakaza-taro-sign';
-  const palette={skin:['#efb180',.5,0],blush:['#da866e',.55,0],black:['#171819',.35,.05],blue:['#173c9c',.6,0],red:['#c9222e',.5,0],ivory:['#f0e5ca',.82,0],chrome:['#b6bac0',.27,.88],shell:['#81796e',.4,.75],wood:['#bd8852',.62,0],stripe:['#ffffff',.7,0]};
+  const palette={skin:['#efab74',.46,0],blush:['#d97261',.52,0],black:['#16161c',.31,.07],blue:['#143aaa',.31,.02],blueFold:['#4165cc',.36,.02],red:['#d62234',.45,0],ivory:['#fff1da',.73,0],chrome:['#c8cdd9',.24,.64],shell:['#61584f',.36,.48],wood:['#bd8852',.62,0],stripe:['#ffffff',.49,0]};
   const materials=Object.fromEntries(Object.entries(palette).map(([name,[color,roughness,metalness]])=>{
     const m=new THREE.MeshStandardMaterial({color,roughness,metalness}); m.name=`taro-${name}`; return [name,m];
   }));
@@ -68,10 +68,12 @@ export function createTaroSign() {
     return add(name,key,new THREE.TorusGeometry(radius,thickness,6,36),position,scale,quaternion);
   }
 
-  loft('torso','stripe',[[1.2,.44,.24,.12],[1.45,.49,.28,.12],[2,.54,.33,.14],[2.65,.62,.36,.13],[3.25,.70,.31,.12],[3.5,.64,.27,.11],[3.68,.42,.22,.12],[3.76,.22,.17,.14]]);
+  loft('torso','stripe',[[1.14,.46,.24,.12],[1.45,.49,.28,.12],[2,.56,.33,.14],[2.65,.64,.36,.13],[3.25,.73,.31,.12],[3.5,.67,.27,.11],[3.68,.43,.22,.12],[3.76,.22,.17,.14]]);
   // A separate placket, piping and cloth folds stay subtle at street-view distance.
   tube('coat-placket','ivory',[[.01,1.25,.38],[.02,2,.49],[.02,2.7,.5],[.02,3.28,.43]],.018,15,6);
-  for(const y of [1.65,2.05,2.45,2.85]) ellipsoid('coat-buttons','red',[.075,y,.50],[.032,.032,.015],10,6);
+  for(const [y,z] of [[1.65,.421],[2.05,.478],[2.45,.503],[2.85,.482]]) {
+    add('coat-buttons','red',new THREE.BoxGeometry(.18,.071,.045),[.012,y,z]);
+  }
   ellipsoid('neck','skin',[0,3.78,.2],[.18,.24,.17]);
   loft('face','skin',[[3.84,.10,.13,.35],[3.9,.18,.21,.36],[4.03,.245,.255,.35],[4.22,.285,.265,.33],[4.43,.275,.245,.30],[4.6,.23,.20,.28],[4.65,.13,.12,.28]],28);
   for(const sign of [-1,1]) {
@@ -92,12 +94,15 @@ export function createTaroSign() {
   tube('smile','red',[[-.117,4.063,.638],[-.075,3.998,.655],[0,3.973,.663],[.075,3.998,.655],[.117,4.063,.638]],.016,16,7);
   loft('hair','black',[[4.49,.275,.22,.27],[4.63,.275,.22,.26],[4.71,.22,.18,.25]],24);
   loft('hat-band','blue',[[4.59,.35,.27,.25],[4.66,.39,.30,.25],[4.86,.33,.26,.25],[4.9,.30,.24,.25]],24);
+  ellipsoid('hat-band-knot','blueFold',[-.18,4.77,.534],[.102,.093,.074],12,8);
+  tube('hat-band-knot','blue',[[.03,4.75,.553],[-.15,4.77,.588],[-.32,4.70,.511],[-.38,4.58,.39]],.048,9,8,.036);
   // The cone is taller than the face, with radial red/ivory wedges and a small blue tuft.
   loft('hat','stripe',[[4.87,.31,.25,.25],[5.22,.25,.205,.25,-.025],[5.7,.14,.12,.25,-.07],[6.25,.012,.012,.25,-.14]],28,'radial');
   ellipsoid('hat-tuft','blue',[-.14,6.265,.25],[.082,.075,.073],12,8);
   for(const sign of [-1,1]) {
     tube('shoulder-cloth','blue',[[sign*.16,3.78,.22],[sign*.50,3.57,.29],[sign*.74,3.43,.36],[sign*.53,3.25,.53],[0,3.09,.57]],.13,18,8,.13,false,.22);
     tube('shoulder-cloth','blue',[[sign*.19,3.76,.18],[sign*.48,3.63,.19],[sign*.73,3.47,.24]],.06,10,7,.06,false,.35);
+    tube('shoulder-fold','blueFold',[[sign*.67,3.48,.413],[sign*.49,3.33,.552],[sign*.20,3.17,.609]],.035,8,7,.024);
   }
 
   const arms=[
@@ -122,10 +127,14 @@ export function createTaroSign() {
   }
 
   // A shallow horizontal snare: skin above, metal shell below, visible front tension rods only.
-  const drum=new THREE.Vector3(.01,.35,.77),tilt=new THREE.Quaternion().setFromEuler(new THREE.Euler(.13,0,-.10));
+  const drum=new THREE.Vector3(.01,.38,.77),tilt=new THREE.Quaternion().setFromEuler(new THREE.Euler(.20,0,-.21));
   const drumPoint=p=>new THREE.Vector3(...p).applyQuaternion(tilt).add(drum).toArray();
   add('drum-shell','shell',new THREE.CylinderGeometry(.73,.73,.39,40),drum.toArray(),[1,1,1],tilt);
   add('drum-head','ivory',new THREE.CylinderGeometry(.712,.712,.025,40),drumPoint([0,.204,0]),[1,1,1],tilt);
+  for(const side of [-1,1]){
+    rod('drum-bracket','black',[side*.34,1.30,.20],drumPoint([side*.37,.05,-.52]),.051,8);
+    rod('drum-bracket','chrome',[side*.34,.81,.24],drumPoint([side*.53,-.14,-.45]),.035,8);
+  }
   const flat=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1,0,0),Math.PI/2),rimRotation=tilt.clone().multiply(flat);
   for(const y of [-.20,.205]) {
     ring('drum-rims','chrome',drumPoint([0,y,0]),.738,.025,[1,1,1],rimRotation);

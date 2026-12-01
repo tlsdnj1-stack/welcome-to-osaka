@@ -1365,10 +1365,10 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 5597,
+      "bytes": 8335,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "65b151d3d8691d5783192df1179774d6fd22513db936a35540a4e5c6fbcc8245",
+      "sha256": "9fe36277d57271ee47498fc7cc473a24a6633e9463b152440c9f5122a6a0c643",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1826,10 +1826,10 @@
       "source": "https://plateau.mlit.go.jp/"
     },
     {
-      "bytes": 145646,
+      "bytes": 146183,
       "license": "Project-authored Blender geometry and procedural maps (MIT)",
       "path": "assets/namba-map/street-furniture/blender-kit-data.mjs",
-      "sha256": "6a75216a71d20fad2dfad53f14bd699fb125909d209e8fb765ed0f6a887ef8f8",
+      "sha256": "dfb9d03e731b3212b6bacde2a838d5230307d97d299a748c4add9e37965b4028",
       "source": "tools/build_osaka_street_kit.py"
     },
     {
@@ -2500,11 +2500,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 364721,
+      "bytes": 366789,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-glico-100m-specific.mjs",
       "permissionBasis": "",
-      "sha256": "371420f38dbd75e4bbbc59ffeb79c59a18d5704e33d02780b6a92272fa5d755b",
+      "sha256": "aabff97ede248b753368dd3c86796894dd28ce4ab0b7bf48bb90fe232fcc44b9",
       "source": "town-shop:project-created"
     },
     {
@@ -2703,11 +2703,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 15571,
+      "bytes": 15483,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-recognizable-places.mjs",
       "permissionBasis": "",
-      "sha256": "a24932ae1cfcc757dab3d2ce89a878b4d7d00e774275389cf3002417323fd6d6",
+      "sha256": "cc9460b999f3c94eb7951c80f4e5df540bfef176874f32724bf8f0501d3cc406",
       "source": "town-shop:project-created"
     },
     {
@@ -2767,11 +2767,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 16359,
+      "bytes": 25475,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-street-landmarks.mjs",
       "permissionBasis": "",
-      "sha256": "be195fe3b84a43253e226b70894463e98fc4f1dccb880deec343743db444c123",
+      "sha256": "4c9601c1a1a4f5e75501de77650c59f2ff2bf9efffb7361725382a1445991fe7",
       "source": "town-shop:project-created"
     },
     {
@@ -2785,11 +2785,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 12139,
+      "bytes": 12752,
       "license": "Project-created; source photo and brand rights remain separate",
       "path": "namba-taro-sign.mjs",
       "permissionBasis": "",
-      "sha256": "960992beeca334a1cadcb1c294ab03f5dda460e056f80b76cad685c5bf48e567",
+      "sha256": "6c26b54d6094d539ade72b2d5fe54d7b5cd3d5b5812fc8735b75b5f9c5b31e4a",
       "source": "town-shop:project-created"
     },
     {
@@ -2847,8 +2847,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "namba-photo-building-models",
-  "liveRevision": "8646ad48aaf48a0f5458dec102c1c0aa5a11e7ce0cf7e5cbdc59a62b6cecfe2e",
+  "liveBuilding": "nakaza-dotonbori-night-signs",
+  "liveRevision": "5bcdb4fed0925e3dbdfd6b5febe1ea4ef92bfd63ce5df782a49b6218c481d957",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }

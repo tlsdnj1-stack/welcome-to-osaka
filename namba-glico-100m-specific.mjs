@@ -107,8 +107,29 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
  const root=new THREE.Group();root.name='glico100-source-specific-fronts';
  const stone=new THREE.MeshStandardMaterial({color:'#c8c2ad',roughness:.82,envMapIntensity:1}),limestone=new THREE.MeshStandardMaterial({color:'#d3ccba',roughness:.84,envMapIntensity:1}),darkStone=new THREE.MeshStandardMaterial({color:'#4c5b53',roughness:.65,envMapIntensity:1}),steel=new THREE.MeshStandardMaterial({color:'#505853',metalness:.65,roughness:.38,envMapIntensity:1}),glass=new THREE.MeshStandardMaterial({color:'#293f3c',metalness:.38,roughness:.22,emissive:'#a89566',emissiveIntensity:.025,envMapIntensity:1}),navy=new THREE.MeshStandardMaterial({color:'#28344e',metalness:.32,roughness:.48,envMapIntensity:1}),blue=new THREE.MeshStandardMaterial({color:'#526276',metalness:.48,roughness:.35,envMapIntensity:1}),board=new THREE.MeshStandardMaterial({color:'#36434b',roughness:.6,emissive:'#8ba3af',emissiveIntensity:.025,envMapIntensity:1});
  const labels=[],fronts=[],billboardLights=[],entranceLights=[],nightCallbacks=[],unit=new THREE.BoxGeometry(1,1,1);
- const box=(g,name,w,h,d,x,y,z,m)=>{const o=new THREE.Mesh(unit,m);o.name=name;o.position.set(x,y,z);o.scale.set(w,h,d);o.castShadow=o.receiveShadow=true;g.add(o);return o;};
- const lit=(color,day,night)=>{const m=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:day,roughness:.45});billboardLights.push({m,day,night});return m;};
+  const box=(g,name,w,h,d,x,y,z,m)=>{const o=new THREE.Mesh(unit,m);o.name=name;o.position.set(x,y,z);o.scale.set(w,h,d);o.castShadow=o.receiveShadow=true;g.add(o);return o;};
+  const lit=(color,day,night)=>{const m=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:day,roughness:.45});billboardLights.push({m,day,night});return m;};
+  function displayHousing(g,id,[x,y,z,w,h],metal,color,night,{printed=false}={}){
+   const lamp=new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:.04,roughness:.44});
+   lamp.userData.nightDriven=true;
+   nightCallbacks.push(enabled=>{lamp.emissiveIntensity=enabled?night:.04;});
+   const rail=Math.min(.16,h*.065);
+   const inset=rail*.5,top=y+h/2-inset,bottom=y-h/2+inset;
+   for(const u of[x-w/2+inset,x+w/2-inset])box(g,'display-bezel:'+id,rail,h,.21,u,y,z-.04,metal);
+   for(const v of[top,bottom])box(g,'display-bezel:'+id,w,rail,.25,x,v,z-.03,metal);
+   const count=Math.max(3,Math.round(w/2.2));
+   for(let i=0;i<count;i++){
+    const u=x+w*((i+.5)/count-.5);
+    box(g,'display-stand-off:'+id,.12,.22,.32,u,bottom+.11,z-.22,metal);
+    if(printed){
+     box(g,'display-light-bracket:'+id,.085,.08,.38,u,bottom+.05,z+.12,metal);
+     box(g,'display-lamp:'+id,.23,.05,.15,u,bottom+.10,z+.28,lamp);
+    }else{
+     box(g,'display-lamp:'+id,w/count-.075,rail*.23,.025,u,bottom,z+.108,lamp);
+     for(const v of[bottom+.17,bottom+.25])box(g,'display-vent:'+id,w/count*.57,.023,.021,u,v,z-.13,metal);
+    }
+   }
+  }
  const clip=(ring,axis,edge,above)=>{const out=[];for(let i=0;i<ring.length;i++){const a=ring[i],b=ring[(i+1)%ring.length],ai=above?a[axis]>=edge:a[axis]<=edge,bi=above?b[axis]>=edge:b[axis]<=edge;if(ai)out.push(a);if(ai!==bi){const t=(edge-a[axis])/(b[axis]-a[axis]);out.push(a.map((v,k)=>v+(b[k]-v)*t));}}return out;};
  const label=(group,id,text,point,{size=2,color='#ffffff',width=text.length*size,...extra}={})=>{const height=extra.height??size*1.5,q=group.localToWorld(new THREE.Vector3(...point)),normal=new THREE.Vector3(0,0,1).transformDirection(group.matrixWorld),quad=[[-width/2,height/2],[width/2,height/2],[width/2,-height/2],[-width/2,-height/2]].map(([x,y])=>group.localToWorld(new THREE.Vector3(point[0]+x,point[1]+y,point[2])).toArray());labels.push({id,ko:text,ja:text,point:q.toArray(),normal:normal.toArray(),quad,width,height,size,color,maxFontSize:160,maxDistance:120,facingThreshold:.08,surfaceLettering:true,fictional:false,...extra});};
  for(const record of [...sourceFronts,...authoredInferredFronts]){
@@ -505,7 +526,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
     for(const p of ring.filter(p=>Math.abs(p[1]+2.3029)<.001)){const key=p[0]+':'+p[2];if(!joins.has(key))joins.set(key,{p,normal:new THREE.Vector3(),count:0});const j=joins.get(key);j.normal.add(normal);j.count++;}
     if(hi-lo<5)continue;
     const base=ring.filter(p=>Math.abs(p[1]+2.3029)<.001);if(base.length!==2)throw Error('아사히 원본 면 양끝이 유효하지 않습니다');const [a,c]=base,cx=(a[0]+c[0])/2+normal.x*.17,cz=(a[2]+c[2])/2+normal.z*.17,width=Math.hypot(c[0]-a[0],c[2]-a[2]),face=Math.abs(normal.x)>.8?'west':'north';endPoints.push({face,normal:[normal.x,normal.z],ends:base.map(p=>[p[0],p[2]]),sourceId:surface.sourceId});
-     const fg=new THREE.Group();fg.name='asahi-'+face;fg.position.copy(g.worldToLocal(new THREE.Vector3(cx,0,cz)));fg.rotation.y=Math.atan2(normal.x,normal.z)-g.rotation.y;g.add(fg);g.updateMatrixWorld(true);
+      const fg=new THREE.Group();fg.name='asahi-'+face;fg.position.copy(g.worldToLocal(new THREE.Vector3(cx,0,cz)));fg.rotation.y=Math.atan2(normal.x,normal.z)-g.rotation.y;g.add(fg);g.updateMatrixWorld(true);
+      displayHousing(fg,'asahi-'+face,[0,(bottom+top)/2,.097,width-.14,top-bottom],graphite,'#ffe0a9',1.18,{printed:true});
      if(face==='west'){
       const x=-width*.40;
       box(fg,'asahi-kani-vertical-case',.95,7.55,.44,x,10.23,.35,steel);
@@ -759,7 +781,7 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
 ,{url:'https://ebisubashi-magazine.com/tokei-souko-tokia-ebisubashi/',articlePublished:'2020-02-08',referenceOnly:true,photoDateVerified:false}];
    fronts.push({id:record.id,buildingId:b.gmlId,height:roof,ground,source:record.source,fullEnvelope:true,inferredStoreys:3,qualityReview:'pending',currentAppearanceVerified:false});
   }else if(record.id==='tsutaya-ebisubashi'){
-   const shell=createWallSkin('metal','#8e948f',surfaceMaterials),charcoal=new THREE.MeshStandardMaterial({color:'#242c2d',roughness:.52,metalness:.45}),silver=new THREE.MeshStandardMaterial({color:'#a7afa7',roughness:.38,metalness:.70}),cafeGlass=lit('#6e8077',.018,.22),screen=lit('#557c8c',.03,.31),yellow=lit('#e6d541',.025,.26),tBlue=lit('#23487e',.01,.16),paper=lit('#d5d1ae',.02,.22),green=lit('#176447',.01,.25);
+    const shell=createWallSkin('metal','#8e948f',surfaceMaterials),charcoal=new THREE.MeshStandardMaterial({color:'#242c2d',roughness:.52,metalness:.45}),silver=new THREE.MeshStandardMaterial({color:'#a7afa7',roughness:.38,metalness:.70}),cafeGlass=lit('#6e8077',.018,.22),screen=lit('#3974a0',.03,1.22),yellow=lit('#e6d541',.025,1.10),tBlue=lit('#23487e',.01,.16),paper=lit('#d5d1ae',.02,.22),green=lit('#176447',.01,.25);
    const cafePane=new THREE.MeshStandardMaterial({color:'#a9bdb2',transparent:true,opacity:.12,depthWrite:false,roughness:.16,metalness:.08}),recess=new THREE.MeshStandardMaterial({color:'#202c28',roughness:.8}),cafeWood=new THREE.MeshStandardMaterial({color:'#6e4f35',roughness:.82}),lamps=lit('#dab98a',.025,.65);
    for(const wall of b.surfaces.filter(s=>s.kind==='WallSurface')){
     const geo=surfaceGeometry(wall.rings);if(!geo)continue;const n=new THREE.Vector3().fromBufferAttribute(geo.attributes.normal,0);geo.dispose();const ring=wall.rings[0].slice(0,-1),axis=Math.abs(n.x)>.6?2:0,lo=Math.min(...ring.map(p=>p[axis])),hi=Math.max(...ring.map(p=>p[axis])),cut=(x0,x1,y0,y1)=>clip(clip(clip(clip(ring,axis,x0,true),axis,x1,false),1,y0,true),1,y1,false);
@@ -804,7 +826,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    }
    const signW=w*.73,signTop=roof-7.05,signBottom=9.65,signH=signTop-signBottom;
    box(g,'tsutaya-main-screen-frame',signW+.42,signH+.42,.32,0,(signTop+signBottom)/2,.27,charcoal);
-   box(g,'tsutaya-main-screen',signW,signH,.10,0,(signTop+signBottom)/2,.49,screen);
+    box(g,'tsutaya-main-screen',signW,signH,.10,0,(signTop+signBottom)/2,.49,screen);
+    displayHousing(g,'tsutaya',[0,(signTop+signBottom)/2,.54,signW+.20,signH+.20],charcoal,'#8adcf3',1.48);
    for(let i=0;i<7;i++){
     const book=new THREE.Group();book.position.set((i-3)*signW*.101,signBottom+signH*.45+Math.sin(i*.9)*1.2,.59);book.rotation.z=(i-3)*.075;g.add(book);
     box(book,'tsutaya-screen-book',signW*.075,signH*.32,.055,0,0,0,i%2?paper:tBlue);box(book,'tsutaya-screen-book-spine',.07,signH*.32,.065,-signW*.034,0,.045,silver);
@@ -899,7 +922,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    }
    g.userData.mosaicDesign='original-inferred-portrait-not-photo-reproduction';
    for(const x of[-w*.48,w*.48])box(g,'comrade-south-edge',.24,top,.28,x,top/2,.20,steel);
-   box(g,'comrade-historical-ad-case',w*.98,signH,.22,0,signY,.30,cyan);
+    box(g,'comrade-historical-ad-case',w*.98,signH,.22,0,signY,.30,cyan);
+    displayHousing(g,'comrade-carl',[0,signY,.43,w*.98,signH],ink,'#ffda8d',1.10,{printed:true});
    for(const x of[-w*.32,w*.33]){box(g,'comrade-ad-upright',.08,signH+.16,.18,x,signY,.49,steel);box(g,'comrade-ad-support',.12,.16,.8,x,signY-signH/2,.2,steel);}
    // 昔のカール看板の立体化。元写真の画像/人物をテクスチャとして転用しない。
    const oval=(name,at,scale,mat)=>{const o=new THREE.Mesh(new THREE.SphereGeometry(1,20,12),mat);o.name=name;o.position.set(...at);o.scale.set(...scale);g.add(o);return o;};
@@ -1529,7 +1553,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    }
    const adBottom=portalH+.7,adTop=Math.min(mainH-.7,portalH+4.0),adH=adTop-adBottom;
    box(g,'gigo-vision-case',ew,adH+.3,.34,ex,(adBottom+adTop)/2,.27,metal);
-   box(g,'gigo-vision-inferred-field',ew-.25,adH,.04,ex,(adBottom+adTop)/2,.47,visionDark);
+    box(g,'gigo-vision-inferred-field',ew-.25,adH,.04,ex,(adBottom+adTop)/2,.47,visionDark);
+    displayHousing(g,'gigo',[ex,(adBottom+adTop)/2,.49,ew-.06,adH+.16],metal,'#6cceff',1.9);
    const adY=(adBottom+adTop)/2,adPink=lit('#c92a89',.12,.65),adBlue=lit('#027ea5',.12,.65),adWhite=lit('#cbdedc',.06,.5);
    for(let i=0;i<8;i++){const bar=box(g,'gigo-inferred-vision-light-bar',.14,adH*.85,.02,ex-ew*.42+i*ew*.12,adY,.51,i%2?adBlue:adPink);bar.rotation.z=.18;}
    for(const x of[ex-3.1,ex-1.0])box(g,'gigo-vision-crane-outline',.055,2.35,.02,x,adY,.55,adWhite);
@@ -1717,7 +1742,7 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    labels.push({id:'g100-shochikuza',ko:'오사카 쇼치쿠자 · 참고 조형',ja:'大阪松竹座・参考造形',point:[f.x+f.nx*.9,ground+3.7,f.z+f.nz*.9],normal:[f.nx,0,f.nz],size:.3,fictional:false,surfaceLettering:true});
   }else if(record.id==='ebisubashi'){
    const maximum=b.baseY+b.height.meters;
-    const blueGlass=lit('#132b45',.015,.09),blueMetal=new THREE.MeshStandardMaterial({color:'#214b82',metalness:.5,roughness:.36}),white=lit('#e8ece8',.02,.6),haierBlue=lit('#0066c5',.025,.75),adGreen=lit('#008b35',.03,.65),adLight=lit('#b8df5d',.025,.45);
+     const blueGlass=lit('#132b45',.015,.09),blueMetal=new THREE.MeshStandardMaterial({color:'#214b82',metalness:.5,roughness:.36}),white=lit('#dfedeb',.02,1.28),haierBlue=lit('#0567dc',.025,1.47),adGreen=lit('#008b35',.03,1.40),adLight=lit('#b8df5d',.025,1.08);
    // 공식 벽면을 자른 띠라 상층 단차와 원본 구멍을 사각형으로 메우지 않아.
    for(const wall of b.surfaces.filter(s=>s.kind==='WallSurface'||s.kind==='RoofSurface')){
     const geo=surfaceGeometry(wall.rings);if(!geo)continue;const normal=new THREE.Vector3().fromBufferAttribute(geo.attributes.normal,0),front=normal.z>.7||normal.x>.7,p=geo.attributes.position;if(wall.kind==='RoofSurface'&&normal.y>.85){geo.dispose();continue;}
@@ -1739,7 +1764,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
     const panel=new THREE.Group();panel.name=def.id+'-official-roof-ad';panel.position.set(def.x+def.nx*.18,ground,def.z+def.nz*.18);panel.rotation.y=Math.atan2(def.nx,def.nz);root.add(panel);panel.updateMatrixWorld(true);
     const y=roofTop-ground-4,face=box(panel,'roof-backlit-'+def.word,def.width,8,.18,0,y,0,def.material);
     for(const x of[-def.width/2,def.width/2])box(panel,'roof-ad-side-frame',.1,8,.3,x,y,.04,steel);
-    for(const dy of[-4,4])box(panel,'roof-ad-horizontal-frame',def.width,.09,.3,0,y+dy,.04,steel);
+     for(const dy of[-4,4])box(panel,'roof-ad-horizontal-frame',def.width,.09,.3,0,y+dy,.04,steel);
+     displayHousing(panel,def.word.toLowerCase(),[0,y,.09,def.width,8],steel,'#cbe4ff',1.24);
      label(panel,'g100-roof-'+def.word,def.word,[0,y-.35,.36],{size:4.25,color:def.color,width:def.width-.5,landmarkSign:true});
      if(def.word==='AQUA')label(panel,'g100-aqua-tagline','心地よさという品質',[0,y+2.25,.36],{size:.7,color:'#537f91',ko:'편안함이라는 품질',landmarkSign:true});
     roofBoards.push({word:def.word,size:face.scale.toArray(),top:roofTop,source:record.source});
@@ -1748,7 +1774,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    // 2025 사진의 광고색·상호만 참고해. 인물 사진은 복제하지 않고 제품 도형은 추정으로 구분해.
    const adX=(-22.7357-g.position.x)*Math.cos(g.rotation.y),adY=23.5-ground;
    box(g,'salonpas-ad-structural-frame',13.5,19.3,.3,adX,adY,.35,steel);
-   box(g,'salonpas-lit-green-field',13.24,19,.035,adX,adY,.52,adGreen);
+    box(g,'salonpas-lit-green-field',13.24,19,.035,adX,adY,.52,adGreen);
+    displayHousing(g,'salonpas',[adX,adY,.55,13.42,19.12],steel,'#d3ffd9',1.36);
    box(g,'salonpas-light-green-product-field',5.4,18.8,.04,adX-3.82,adY,.55,adLight);
    box(g,'inferred-product-packet',4.35,6.6,.12,adX-3.7,adY-2.8,.64,white);
    for(const dy of[-2.7,-2.1,2.7])box(g,'product-packet-green-print',4.05,.3,.015,adX-3.7,adY-2.8+dy,.71,adGreen);
@@ -1762,13 +1789,14 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
     const eastShop=new THREE.Group();eastShop.name='ebisubashi-east-retail';eastShop.position.set(-10.39,ground,-25.5027);eastShop.rotation.y=Math.atan2(.9999,.01382);root.add(eastShop);g.attach(eastShop);
     // 2020년 동면 사진의 두 광고틀만 참고하고, 캠페인 사진 대신 자체 의류 도안을 사용해.
     const printStock=new THREE.MeshStandardMaterial({color:'#e4ddd5',emissive:'#e4ddd5',emissiveIntensity:.08,roughness:.82});
-    nightCallbacks.push(night=>{printStock.emissiveIntensity=night?.42:.08;});
+     nightCallbacks.push(night=>{printStock.emissiveIntensity=night?.76:.08;});
     const coat=new THREE.Shape();coat.moveTo(-.19,.62);coat.lineTo(-.42,.49);coat.lineTo(-.65,-.19);coat.lineTo(-.43,-.28);coat.lineTo(-.31,.04);coat.lineTo(-.35,-.67);coat.lineTo(.35,-.67);coat.lineTo(.31,.04);coat.lineTo(.43,-.28);coat.lineTo(.65,-.19);coat.lineTo(.42,.49);coat.lineTo(.19,.62);coat.lineTo(0,.43);coat.closePath();
     const coatGeo=new THREE.ShapeGeometry(coat);
     for(const [index,x,width]of[[1,-5.18,7.90],[2,3.48,8.75]]){
      const panel=new THREE.Group();panel.name='hm-fashion-board-'+index;panel.position.set(x,9.56,.48);panel.userData.currentCampaignVerified=false;eastShop.add(panel);
      box(panel,'hm-fashion-case',width,4.42,.31,0,0,0,shopTrim);
-     box(panel,'hm-fashion-print',width-.15,4.27,.035,0,0,.16,printStock);
+      box(panel,'hm-fashion-print',width-.15,4.27,.035,0,0,.16,printStock);
+      displayHousing(panel,'hm-fashion-'+index,[0,0,.18,width-.035,4.36],shopTrim,'#f3e2c6',.92,{printed:true});
      box(panel,'hm-fashion-color-field',width*.57,4.20,.018,-width*.208,0,.183,index===1?shopWarm:shopInterior);
      for(const [cx,cy,scale,tilt,i]of (index===1?[[-1.8,0,2.65,-.11,0]]:[[-2.65,.33,2.22,.08,2],[-.84,-.43,1.98,-.18,1]])){
       const garment=new THREE.Mesh(coatGeo,apparel[i]);garment.name='hm-fashion-illustration';garment.position.set(cx,cy,.202);garment.scale.setScalar(scale);garment.rotation.z=tilt;panel.add(garment);
@@ -1925,7 +1953,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    }
    const adY=21.1-ground,adU=-2.1;
    // 2025 원본의 약국 위 남면을 대조했고 과거 서면의 검정 광고와 분리해.
-   box(g,'yamamoto-source-ad-frame',14.3,17.3,.24,adU,adY,.3,steel);box(g,'yamamoto-source-ad-green',14.05,17.05,.03,adU,adY,.44,green);
+    box(g,'yamamoto-source-ad-frame',14.3,17.3,.24,adU,adY,.3,steel);box(g,'yamamoto-source-ad-green',14.05,17.05,.03,adU,adY,.44,green);
+    displayHousing(g,'deka-barley',[adU,adY,.48,14.27,17.27],steel,'#e2ffbb',1.22,{printed:true});
    if(!artReady){
    const cup=new THREE.Mesh(new THREE.LatheGeometry([[1.0,-3.7],[1.0,-3.5],[1.6,3.3],[1.68,3.4],[1.62,3.5]].map(p=>new THREE.Vector2(...p)),40),cream);cup.name='inferred-green-drink-cup';cup.position.set(adU+1.1,adY-.2,.65);cup.scale.z=.1;g.add(cup);
    const juice=new THREE.Mesh(new THREE.LatheGeometry([[1.05,-3.45],[1.5,3.1],[0,3.1]].map(p=>new THREE.Vector2(...p)),40),lime);juice.name='inferred-barley-drink';juice.position.copy(cup.position);juice.position.z+=.05;juice.scale.z=.1;g.add(juice);
@@ -1933,7 +1962,8 @@ export function createGlicoSourceFronts(data,heightAt,{adTextures={},surfaceMate
    label(g,'g100-deka-yamamoto','山本漢方製薬',[adU,adY-6.2,.92],{size:1.15,width:13.3});
    label(g,'g100-deka-barley','大麦若葉',[adU,adY+7.2,.92],{size:1.15,width:13.3});
    
-   box(west,'deka-reference-ad-case',13.5,17.3,.24,0,adY,.3,steel);box(west,'deka-inferred-spa-ad',13.3,17.1,.03,0,adY,.44,navy);box(west,'deka-reference-ad-footer',13.3,3.4,.035,0,adY-6.7,.48,steel);
+    box(west,'deka-reference-ad-case',13.5,17.3,.24,0,adY,.3,steel);box(west,'deka-inferred-spa-ad',13.3,17.1,.03,0,adY,.44,navy);box(west,'deka-reference-ad-footer',13.3,3.4,.035,0,adY-6.7,.48,steel);
+    displayHousing(west,'deka-spa',[0,adY,.48,13.48,17.28],steel,'#b4d7f4',1.08,{printed:true});
    if(!artReady){const bottle=new THREE.Mesh(new THREE.LatheGeometry([[0,-4],[1.5,-4],[1.6,-3.8],[1.6,2.6],[.75,3.2],[.75,4],[0,4]].map(p=>new THREE.Vector2(...p)),40),aluminium);bottle.name='inferred-beauty-product';bottle.position.set(-1.4,adY+.3,.65);bottle.scale.z=.1;west.add(bottle);}
    if(artReady)for(const [side,key,ww,hh,x]of[[g,'barley',14.05,17.05,adU],[west,'spa',13.3,17.1,0]]){
     const m=new THREE.MeshStandardMaterial({map:adTextures[key],emissiveMap:adTextures[key],color:'#ffffff',emissive:'#ffffff',emissiveIntensity:.015,roughness:.82});billboardLights.push({m,day:.015,night:.45});
