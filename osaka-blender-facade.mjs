@@ -28,9 +28,9 @@ function intersectRuns(a,b){
 }
 
 // Fit the manufactured bands to the actual PLATEAU plane, including holes in the wall.
-export function createBlenderFacades(buildings,{excludeBuildingIds=[],excludeSurfaceIds=[]}={}){
+export function createBlenderFacades(buildings,{excludeBuildingIds=[],excludeSurfaceIds=[],excludeBeltSurfaceIds=[]}={}){
  const group=new THREE.Group();group.name='osaka-blender-facades';
- const excluded=new Set(excludeBuildingIds),protectedSurfaces=new Set(excludeSurfaceIds),cells=new Map();
+ const excluded=new Set(excludeBuildingIds),protectedSurfaces=new Set(excludeSurfaceIds),protectedBelts=new Set(excludeBeltSurfaceIds),cells=new Map();
  const material=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.78,flatShading:true});
  const a=new THREE.Vector3(),b=new THREE.Vector3(),cross=new THREE.Vector3(),normal=new THREE.Vector3(),pose=new THREE.Object3D();
  let buildingCount=0,wallCount=0,instances=0;
@@ -54,7 +54,7 @@ export function createBlenderFacades(buildings,{excludeBuildingIds=[],excludeSur
    const horizontal=Math.hypot(normal.x,normal.z),nx=normal.x/horizontal,nz=normal.z/horizontal,tx=nz,tz=-nx;
    const levels=[['facadeCap',high-.20,.18]];
    const streetBelt=building.baseY+3.82;
-   if(low<building.baseY+.8&&streetBelt+.2<high-.40)levels.push(['facadeBelt',streetBelt,.15]);
+   if(!protectedBelts.has(wall.sourceId)&&low<building.baseY+.8&&streetBelt+.2<high-.40)levels.push(['facadeBelt',streetBelt,.15]);
    let hasDetail=false;
    for(const [profile,y,half] of levels){
     const rings=[ring,...holes];

@@ -549,7 +549,9 @@ export async function startDistrict({region,data,release}){
      ],surfaceMaterials:materials,namedOnly:true,
    }):null;
     if(frontages)scene.add(frontages);
+    const authoredShops=storeSignage?.children.filter(o=>o.userData.authoredBlender)??[];
     const blenderFacades=createBlenderFacades(data.buildings,{
+     excludeBeltSurfaceIds:authoredShops.map(o=>o.userData.wallId),
      excludeBuildingIds:[
       ...(region==='umeda'?umedaDedicatedExteriors:[]),
       ...photoBuildingIds,
@@ -577,7 +579,7 @@ export async function startDistrict({region,data,release}){
    }):null;
   const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.08;controls.minDistance=1;controls.maxDistance=span*3;controls.maxTargetRadius=Infinity;controls.maxPolarAngle=Math.PI*.49;controls.target.set(cx,0,cz);
    const mapSky=createMapSky(scene,renderer,new Sky(),new THREE.Vector3(cx,0,cz));
-  const collisionObjects=[];
+  const collisionObjects=[...authoredShops];
   if(storefronts)collisionObjects.push(storefronts);
   if(postOffice)collisionObjects.push(postOffice);
   if(postOfficeSides)collisionObjects.push(postOfficeSides);

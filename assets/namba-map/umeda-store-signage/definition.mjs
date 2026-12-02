@@ -18,8 +18,8 @@ export const signage = {
  "evidence": "OSM 상호와 건물 연결. 사진으로 대조한 입면, 추정 치수, 현재 운영 상태를 구분해.",
  "audit": {
   "rawPoiCount": 1651,
-  "mapLinkedCount": 362,
-  "reviewedCount": 4,
+  "mapLinkedCount": 361,
+  "reviewedCount": 5,
   "withheld": {
    "building_unresolved": 80,
    "duplicate_name_in_building": 1,
@@ -27,7 +27,7 @@ export const signage = {
    "indoor_or_other_level": 678,
    "outside_selection": 345,
    "overlapping_frontage": 9,
-   "replaced_by_review": 1,
+   "replaced_by_review": 2,
    "street_wall_unresolved": 173
   }
  },
@@ -1137,34 +1137,6 @@ export const signage = {
    ]
   },
   {
-   "osmId": "node/2293377565",
-   "name": "吉野家",
-   "brand": "吉野家",
-   "palette": {
-    "fascia": "#e1531c",
-    "stripeA": "#ffffff",
-    "stripeB": "#ffffff",
-    "text": "#ffffff"
-   },
-   "category": "fast_food",
-   "x": -401.068,
-   "z": -4033.321,
-   "normal": [
-    0.9807,
-    -0.1956
-   ],
-   "frontageMeters": 9.17,
-   "buildingGmlId": "bldg_e412bd80-5418-4584-9195-840d291e089a",
-   "poiDistanceMeters": 0.95,
-   "signWidth": 4.4,
-   "recordedLevel": "0",
-   "placementEvidence": "osm-building",
-   "sourcePoi": [
-    34.7054212,
-    135.4969092
-   ]
-  },
-  {
    "osmId": "node/13516918784",
    "name": "焼肉左近",
    "brand": null,
@@ -1186,6 +1158,32 @@ export const signage = {
     34.7054063,
     135.4953182
    ]
+  },
+  {
+   "palette": null,
+   "osmId": "node/2293377565",
+   "name": "吉野家 芝田町店",
+   "buildingGmlId": "bldg_e412bd80-5418-4584-9195-840d291e089a",
+   "wallId": "poly-e22bb401-8552-4e57-ba49-e9a2df8925d5",
+   "frontageStyle": "yoshinoya-shibata",
+   "signWidth": 5.38,
+   "recordedLevel": "0",
+   "category": "fast_food",
+   "placementEvidence": "photo-front",
+   "sourcePoi": [
+    34.7054212,
+    135.4969092
+   ],
+   "sourceUrl": "https://tabelog.com/osaka/A2701/A270101/27036821/dtlrvwlst/B535056774/",
+   "x": -401.37215,
+   "z": -4034.8539,
+   "normal": [
+    0.9806757765725278,
+    -0.19564002975840475
+   ],
+   "frontageMeters": 9.169,
+   "brand": null,
+   "poiDistanceMeters": null
   },
   {
    "osmId": "node/4224513092",

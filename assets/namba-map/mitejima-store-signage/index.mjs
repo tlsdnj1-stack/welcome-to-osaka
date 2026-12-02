@@ -1,6 +1,8 @@
 import * as THREE from '../../vendor/three/build/three.module.js';
 import {blenderKitGeometry} from '../street-furniture/blender-kit.mjs';
 import {supportingWall} from '../../../namba-public-frontages.mjs';
+import {reviewedMeshes} from './blender-frontages.mjs';
+import {pointInPolygon} from '../../../namba-explorer.mjs';
 
 const profiles={
   dining: ['#e9d4a9','#774b35','#a83e25','#33231b',.74],
@@ -298,7 +300,7 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
      countsByEvidence: {}, countsByConstruction: {}, unsupportedCount: 0};
   if (signage?.schema !== 'mitejima-store-signage-v1' || !['misenjima', 'namba', 'umeda'].includes(signage.region)
      || !Array.isArray(signage.signs) || typeof sampleGroundHeight !== 'function') return group;
-  const cabinets=[],mounts=[],rails=[],details=[],reviewedDetails=[],glazing=[],lit=[],transform=new THREE.Object3D();
+  const cabinets=[],mounts=[],rails=[],details=[],reviewedDetails=[],glazing=[],lit=[],authoredLights=[],transform=new THREE.Object3D();
   const storeParts={frame:[],glazing:[],pull:[],sill:[],awning:[],shutter:[]};
   const byId=buildings&&new Map(buildings.map(b=>[b.gmlId,b]));
   const center=new THREE.Vector3(),normal=new THREE.Vector3(),unit=new THREE.BoxGeometry(1,1,1);
@@ -322,6 +324,48 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     normal.set(nx,0,nz).normalize();
     const y=sampleGroundHeight(sign.x+normal.x*.3,sign.z+normal.z*.3);
     if (!Number.isFinite(y)) continue;
+    const building=byId?.get(sign.buildingGmlId);
+    const authored=Object.hasOwn(reviewedMeshes,sign.frontageStyle)&&reviewedMeshes[sign.frontageStyle];
+    if(authored){
+      const wall=building?.surfaces?.find(face=>face.kind==='WallSurface'&&face.sourceId===sign.wallId);
+      const [[left,low],[right,high]]=authored.bounds;
+      const ground=wall&&Math.max(y,Math.min(...wall.rings[0].map(point=>point[1])));
+      const middle=(left+right)/2;
+      // The buried toe of the threshold has no mounting area above the wall base.
+      const bottom=Math.max(.005,low);
+      center.set(sign.x+normal.z*middle,ground+(bottom+high)/2,sign.z-normal.x*middle);
+      const support=wall&&ground-y<=.36&&supportingWall(building,center,normal,right-left,high-bottom,sign.wallId);
+      const points=building?.points;
+      const outside=points?.length>=3&&pointInPolygon(sign.x-normal.x*.35,sign.z-normal.z*.35,points)
+        &&!pointInPolygon(sign.x+normal.x*.35,sign.z+normal.z*.35,points);
+      if(!support||!outside||sign.recordedLevel!=='0'||excludeSurfaceIds?.has(sign.wallId)||sign.placementEvidence!=='photo-front'){
+        group.userData.unsupportedCount++;continue;
+      }
+      const shop=new THREE.Group();
+      shop.name=`mitejima-sign-${sign.osmId.replace('/', '-')}`;
+      const x=sign.x+normal.x*support.offset,z=sign.z+normal.z*support.offset;
+      shop.position.set(x,ground,z);
+      shop.rotation.y=Math.atan2(nx,nz);
+      shop.userData={osmId:sign.osmId,name:sign.name,buildingGmlId:sign.buildingGmlId,wallId:sign.wallId,
+        evidence:sign.placementEvidence,sourceUrl:sign.sourceUrl,recordedLevel:sign.recordedLevel,captureMonth:sign.captureMonth??null,
+        frontageStyle:sign.frontageStyle,authoredBlender:true,currentAppearanceVerified:false,
+        storefrontSpan:{x:x+normal.z*middle,z:z-normal.x*middle,nx:normal.x,nz:normal.z,width:right-left}};
+      for(const [name,color,finish,positions,indices] of authored.parts){
+        const geometry=new THREE.BufferGeometry();
+        geometry.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+        geometry.setIndex(indices);geometry.computeVertexNormals();
+        const fill={light:[.26,.68],sign:[.23,.26],metal:[.19,.035],glass:[.16,.045],letters:[.08,.05],stone:[.09,.02]}[finish];
+        const material=new THREE.MeshStandardMaterial({color,metalness:finish==='metal'?.19:0,
+          roughness:finish==='glass'?.34:finish==='stone'?.83:.60,
+          emissive:fill?color:0,emissiveIntensity:0});
+        if(fill)authoredLights.push({material,day:fill[0],night:fill[1]});
+        const part=new THREE.Mesh(geometry,material);
+        part.name=name;shop.add(part);
+      }
+      group.add(shop);
+      group.userData.countsByEvidence['photo-front']=(group.userData.countsByEvidence['photo-front']??0)+1;
+      continue;
+    }
     const [fascia,stripeA,stripeB,text,brightness]=signProfile(sign);
     const p=sign.palette??{fascia,stripeA,stripeB,text};
     const reviewedFacade=reviewedFacadeStyles.has(sign.frontageStyle);
@@ -333,7 +377,6 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     const height=sign.signHeight??(blade?1.44:Math.min(isNamba?1.14:1.06,width*.31+.23));
     const depth=blade?.21:neon?.28:sign.category==='bar'?.28:.21;
     let panelY=y+(sign.mountHeight??(blade?3.75:3)),x=sign.x,z=sign.z,wallId=sign.wallId;
-    const building=byId?.get(sign.buildingGmlId);
     if(byId){
       center.set(x,panelY,z);
       let support=building?.surfaces?.length&&supportingWall(building,center,normal,width+.08,height+.06,sign.wallId);
@@ -462,6 +505,7 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
   if(lightRails)lightRails.material.userData.nightDriven=true;
   group.userData.setNight=night=>{
     for(const {material,color,brightness} of lit)material.color.copy(color).multiplyScalar(night?brightness:1);
+    for(const {material,day,night:afterDark} of authoredLights)material.emissiveIntensity=night?afterDark:day;
     if(lightRails)lightRails.material.color.setScalar(night?1.48:.29);
     if(glass)glass.material.emissiveIntensity=night?.28:.08;
     if(storefrontGlass)storefrontGlass.material.emissiveIntensity=night?.18:.045;
@@ -469,8 +513,8 @@ export function createMitejimaStoreSignage({signage, sampleGroundHeight, exclude
     if(reviewedSkin)reviewedSkin.material.emissiveIntensity=night?.016:.085;
   };
   group.userData.setNight(false);
-  group.userData.applied = lit.length > 0;
-  group.userData.signCount = lit.length;
+  group.userData.signCount = Object.values(group.userData.countsByEvidence).reduce((a,b)=>a+b,0);
+  group.userData.applied = group.userData.signCount > 0;
   group.userData.brandedCount = branded;
   return group;
 }

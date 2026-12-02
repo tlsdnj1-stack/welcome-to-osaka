@@ -3,64 +3,6 @@
   "entrypoint": "namba-public.html",
   "files": [
     {
-      "bytes": 12312,
-      "license": "Project code",
-      "path": "namba-photo-building-fronts.mjs",
-      "sha256": "c20c4a8be33613187a339e11f8b3bc4c05b5425cae33573e5136a7bd25c8ca46",
-      "source": "town-shop: original Blender facade meshes placed from photo references; no photo files"
-    },
-    {
-      "bytes": 3237,
-      "license": "Project-created; no blanket open-source license granted",
-      "path": "assets/osaka-app-icon.svg",
-      "sha256": "91ea230708e1d4b13784c897b938c27513a7374a544523c75eda7e464f80d7f5",
-      "source": "town-shop: original Dotonbori icon"
-    },
-    {
-      "bytes": 25160,
-      "license": "Project-created; no blanket open-source license granted",
-      "path": "assets/osaka-app-icon-180.png",
-      "sha256": "eba63f6ea7b27c0e32b61f59a582187735171aee703ef91edb1a034f47fe17f6",
-      "source": "town-shop: original Dotonbori icon"
-    },
-    {
-      "bytes": 5064,
-      "license": "Project code",
-      "path": "osaka-blender-facade.mjs",
-      "sha256": "00a37922b4a17d47f8a8d2d870508bcc835f99e29da5120e899cca8042962403",
-      "source": "town-shop: original Blender mesh placement"
-    },
-    {
-      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
-      "bytes": 8817,
-      "license": "CC-BY-SA-4.0",
-      "path": "assets/namba-map/authorized-appearance/ebisu-hm-east-sign-2020.jpg",
-      "permissionBasis": "open-license",
-      "sha256": "27e2d9e46f754f32f30d30488aa0e3d413b335dfd612c2878d238068e832dcc8",
-      "source": "https://commons.wikimedia.org/wiki/File:Ebisubashi_Building.jpg"
-    },
-    {
-      "bytes": 480640,
-      "license": "Project-created; no blanket open-source license granted",
-      "path": "assets/namba-art/glico100/asahi-corner-study.png",
-      "sha256": "8ccdfcb6ca69b1586f056a11d8be12a876c8d2fb229cdbef27b557027708fd6d",
-      "source": "town-shop: 2019년 코너 구성 사진을 참고한 자체 그림; 원본 사진 픽셀 미사용"
-    },
-    {
-      "bytes": 4361,
-      "license": "Project code",
-      "path": "namba-ebisu-billboard-annex.mjs",
-      "sha256": "064486aeac851eda321c8e816ac79723d00069020640b53832c3ced1b0bf98f3",
-      "source": "https://www.openstreetmap.org/way/222963565"
-    },
-    {
-      "bytes": 184293,
-      "license": "NASA-Media-Usage-Guidelines",
-      "path": "assets/namba-map/moon/lro-full-moon.jpg",
-      "sha256": "8a2463f575b6717baeb3b0f850b5069f7667e5e4a122b65549d66fc926b0aa8d",
-      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861"
-    },
-    {
       "authorizationLedger": "",
       "bytes": 5152,
       "license": "Project-created; no blanket open-source license granted",
@@ -71,11 +13,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 39382,
+      "bytes": 40072,
       "license": "Project-created; no blanket open-source license granted",
       "path": "PUBLIC-NOTICES.md",
       "permissionBasis": "",
-      "sha256": "23736f2748a685668512ffa634ba6e295e1a5c2c9d3b24c135b172a779e0d273",
+      "sha256": "1a11ac6cccc51aa82e5feedb8724c31b17348c4f8884db96903d178d2d3aca32",
       "source": "town-shop:project-created"
     },
     {
@@ -93,6 +35,13 @@
       "path": "assets/namba-art/glico100/art-manifest.json",
       "sha256": "5f4e64621d325ba87475f11dc74677086dc5118e50d6325f865899d8a55d8c3e",
       "source": "기존 Hermes openai-codex 텍스트 이미지 생성·프로젝트 변환; 외부 사진 입력 없음; OpenAI Terms of Use https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "bytes": 480640,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-art/glico100/asahi-corner-study.png",
+      "sha256": "8ccdfcb6ca69b1586f056a11d8be12a876c8d2fb229cdbef27b557027708fd6d",
+      "source": "town-shop: 2019년 코너 구성 사진을 참고한 자체 그림; 원본 사진 픽셀 미사용"
     },
     {
       "bytes": 616085,
@@ -215,6 +164,15 @@
       "permissionBasis": "open-license",
       "sha256": "5fdfb7bf06ac0f0bfd58e45158d6b6b9e407c3c5c0d487e11db46bc655723e24",
       "source": "https://commons.wikimedia.org/wiki/File:Don_Quijote_D%C5%8Dtombori_shop.jpg"
+    },
+    {
+      "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
+      "bytes": 8817,
+      "license": "CC-BY-SA-4.0",
+      "path": "assets/namba-map/authorized-appearance/ebisu-hm-east-sign-2020.jpg",
+      "permissionBasis": "open-license",
+      "sha256": "27e2d9e46f754f32f30d30488aa0e3d413b335dfd612c2878d238068e832dcc8",
+      "source": "https://commons.wikimedia.org/wiki/File:Ebisubashi_Building.jpg"
     },
     {
       "authorizationLedger": "assets/namba-map/authorized-appearance/manifest.json",
@@ -1340,6 +1298,13 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
+      "path": "assets/namba-map/mitejima-store-signage/blender-frontages.mjs",
+      "license": "Project-created geometry; Noto Sans CJK JP outlines from SIL OFL 1.1; no photo textures",
+      "source": "Blender meshes modeled from Yoshinoya Shibata facade references; https://tabelog.com/osaka/A2701/A270101/27036821/dtlphotolst/4/smp2/ ; https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+      "sha256": "3bd7dd385c5e36723a2edd35594fddbc5f461eb65e77da6d6b749eef4195625b",
+      "bytes": 470656
+    },
+    {
       "bytes": 115701,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/mitejima-store-signage/definition.mjs",
@@ -1347,10 +1312,10 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 25347,
+      "bytes": 28460,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "b82b474a0a375b650172690e6469110273fc1ecf681578f0bc17de190d0c0d74",
+      "sha256": "b3552cbd0b400c4c14900913b5847d295e16710651e0827cd8656ebf20465815",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1380,6 +1345,13 @@
       "path": "assets/namba-map/mitejima-storefronts/maruhachi-south-fascia-2011-v1.jpg",
       "sha256": "af53fb4afa218a76e53414d33086ef2732e42e02f20a0d5d8723cc5886df2f10",
       "source": "https://commons.wikimedia.org/wiki/File:Super_Maruhachi.jpg"
+    },
+    {
+      "bytes": 184293,
+      "license": "NASA-Media-Usage-Guidelines",
+      "path": "assets/namba-map/moon/lro-full-moon.jpg",
+      "sha256": "8a2463f575b6717baeb3b0f850b5069f7667e5e4a122b65549d66fc926b0aa8d",
+      "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861"
     },
     {
       "bytes": 2522,
@@ -1969,6 +1941,13 @@
       "source": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E6%80%A5%E5%A4%A7%E9%98%AA%E6%A2%85%E7%94%B0%E9%A7%85%E5%85%A8%E6%99%AF.jpg"
     },
     {
+      "bytes": 283677,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/namba-map/umeda-reference-details.mjs",
+      "sha256": "d2694d954f7d21bd883b1943b5b7fa3fbe19205c3c0a5874ac1f44ebe19c7624",
+      "source": "Project-created Blender meshes; no photograph embedded"
+    },
+    {
       "authorizationLedger": "assets/namba-map/umeda-sky-facade/local-authorization.json",
       "bytes": 4036,
       "license": "Project-created and source-data/photo-derived contributions; see module CREDITS.md",
@@ -2100,11 +2079,25 @@
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 184466,
+      "bytes": 184589,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/umeda-store-signage/definition.mjs",
-      "sha256": "745aab2a7da54fa5b4567d42bccc2a08b57eeb27a9051ac9a44a5fb0f6b42c46",
+      "sha256": "6543f5364254bf9f853a83f07e50aaae76b1e7cc20437f2413ac2cd5ed457a73",
       "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "bytes": 25160,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/osaka-app-icon-180.png",
+      "sha256": "eba63f6ea7b27c0e32b61f59a582187735171aee703ef91edb1a034f47fe17f6",
+      "source": "town-shop: original Dotonbori icon"
+    },
+    {
+      "bytes": 3237,
+      "license": "Project-created; no blanket open-source license granted",
+      "path": "assets/osaka-app-icon.svg",
+      "sha256": "91ea230708e1d4b13784c897b938c27513a7374a544523c75eda7e464f80d7f5",
+      "source": "town-shop: original Dotonbori icon"
     },
     {
       "authorizationLedger": "",
@@ -2409,6 +2402,13 @@
       "source": "Photo-referenced geometry; https://commons.wikimedia.org/wiki/File:DOTONBORI_HOTEL.jpg (2018-12-20); no photo texture included"
     },
     {
+      "bytes": 4361,
+      "license": "Project code",
+      "path": "namba-ebisu-billboard-annex.mjs",
+      "sha256": "064486aeac851eda321c8e816ac79723d00069020640b53832c3ced1b0bf98f3",
+      "source": "https://www.openstreetmap.org/way/222963565"
+    },
+    {
       "authorizationLedger": "",
       "bytes": 5014,
       "license": "Project-created; source photo and brand rights remain separate",
@@ -2648,6 +2648,13 @@
       "source": "https://www.geospatial.jp/ckan/dataset/plateau-27100-osaka-shi-2025; exact CityGML building/Polygon/ring UV, no geometry modification"
     },
     {
+      "bytes": 12312,
+      "license": "Project code",
+      "path": "namba-photo-building-fronts.mjs",
+      "sha256": "c20c4a8be33613187a339e11f8b3bc4c05b5425cae33573e5136a7bd25c8ca46",
+      "source": "town-shop: original Blender facade meshes placed from photo references; no photo files"
+    },
+    {
       "authorizationLedger": "",
       "bytes": 7727,
       "license": "Project-created; source photo and brand rights remain separate",
@@ -2800,10 +2807,17 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 73678,
+      "bytes": 5171,
+      "license": "Project code",
+      "path": "osaka-blender-facade.mjs",
+      "sha256": "b84e7c58a7bf7f12c46ae04f087d027ca5d60523becb435aa5bdf7d6c7fb52a3",
+      "source": "town-shop: original Blender mesh placement"
+    },
+    {
+      "bytes": 73852,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "736859a94ef9ef6897684c7625c5401d41bd6a2382aa8aed2821f08fedc52fdb",
+      "sha256": "47e60044940f7ded9cb5d5f36c55977c0836e4d4ba44db645dfdd8313d3a8f32",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2812,13 +2826,6 @@
       "path": "osaka-umeda-reference.mjs",
       "sha256": "89d792fd60b1ff11fd2fe624c2a95be136bfd6c807398eb07d1fa2185194954c",
       "source": "Photo-referenced materials and Blender details localized to PLATEAU geometry"
-    },
-    {
-      "bytes": 283677,
-      "license": "Project-created; no blanket open-source license granted",
-      "path": "assets/namba-map/umeda-reference-details.mjs",
-      "sha256": "d2694d954f7d21bd883b1943b5b7fa3fbe19205c3c0a5874ac1f44ebe19c7624",
-      "source": "Project-created Blender meshes; no photograph embedded"
     }
   ],
   "formatVersion": 1,
@@ -2829,8 +2836,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "blender-storefront-construction",
-  "liveRevision": "965107008f28092001beb6d0df41163f4220fb3897f562732e3502eaf5244c1e",
+  "liveBuilding": "吉野家 芝田町店 — 우메다 동벽",
+  "liveRevision": "21ee56dd019d14ce5aa645ff8298486c9433107b446ef6591c121b934f409fb7",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
