@@ -18,15 +18,15 @@ export const signage = {
  "evidence": "OSM 상호와 건물 연결. 사진으로 대조한 입면, 추정 치수, 현재 운영 상태를 구분해.",
  "audit": {
   "rawPoiCount": 293,
-  "mapLinkedCount": 223,
-  "reviewedCount": 2,
+  "mapLinkedCount": 222,
+  "reviewedCount": 3,
   "withheld": {
    "building_unresolved": 24,
    "duplicate_name_in_building": 2,
    "indoor_or_other_level": 3,
    "outside_selection": 11,
    "overlapping_frontage": 2,
-   "replaced_by_review": 1,
+   "replaced_by_review": 2,
    "street_wall_unresolved": 27
   }
  },
@@ -55,32 +55,39 @@ export const signage = {
    ]
   },
   {
+   "palette": {
+    "fascia": "#f3f2eb",
+    "stripeA": "#245ab2",
+    "stripeB": "#b3b6b5",
+    "text": "#154fa1"
+   },
    "osmId": "node/1708077704",
    "name": "ローソン",
-   "brand": "LAWSON",
-   "palette": {
-    "fascia": "#ffffff",
-    "stripeA": "#7cc5ea",
-    "stripeB": "#0072bc",
-    "text": "#0072bc"
-   },
-   "category": "convenience",
-   "x": -4160.901,
-   "z": -4739.39,
-   "normal": [
-    -1.0,
-    0.0
-   ],
-   "frontageMeters": 18.18,
    "buildingGmlId": "bldg_b0210814-46cc-478a-a982-5ac7841353ce",
-   "poiDistanceMeters": 3.16,
-   "signWidth": 4.4,
-   "recordedLevel": null,
-   "placementEvidence": "osm-building",
+   "wallId": "bldg_b0210814-46cc-478a-a982-5ac7841353ce:lod1Solid:polygon:3",
+   "frontageStyle": "lawson-mitejima",
+   "wallShift": -1.48,
+   "signWidth": 14.55,
+   "signHeight": 0.65,
+   "mountHeight": 3.37,
+   "recordedLevel": "0",
+   "category": "convenience",
+   "placementEvidence": "photo-front",
+   "captureMonth": "2025-08",
    "sourcePoi": [
     34.7117873,
     135.4558876
-   ]
+   ],
+   "sourceUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4OjVVmsIerTobLBCi3tpng&heading=80&pitch=5&fov=84",
+   "x": -4160.90097,
+   "z": -4742.43865,
+   "normal": [
+    -0.9999999998638373,
+    1.6502285547653643e-05
+   ],
+   "frontageMeters": 18.179,
+   "brand": null,
+   "poiDistanceMeters": null
   },
   {
    "osmId": "node/2869922201",

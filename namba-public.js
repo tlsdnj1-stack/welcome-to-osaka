@@ -246,11 +246,14 @@ console.time('boot:glico100');
    const {loadDistrictStoreSignage}=await import('./osaka-district.mjs');
    // The authored Kinryu front and Nakaza directory are at their own registered buildings.
    const excludeOsmIds=new Set(['way/222964062','node/4236889591']);
-   if(glico100m){
-    for(const id of ['node/1671341600','node/2326962162'])excludeOsmIds.add(id);
+    if(glico100m){
+     // The last pin conflicts with the authored luggage display on the same wall.
+     for(const id of ['node/1671341600','node/2326962162','node/14156515155'])excludeOsmIds.add(id);
     for(const o of glico100m.userData.sourceSpecific.children)if(o.userData.replacedOsmSignId)excludeOsmIds.add(o.userData.replacedOsmSignId);
    }
-   const g=await loadDistrictStoreSignage({region:'namba',data,release:window.__nambaRelease,sampleGroundHeight:walkableHeight,failures:[],excludeOsmIds});
+   const g=await loadDistrictStoreSignage({region:'namba',data,release:window.__nambaRelease,
+    sampleGroundHeight:walkableHeight,failures:[],excludeOsmIds,excludeSurfaceIds:protectedPhotoWalls,
+    excludeStorefrontBuildingIds:new Set([...protectedFacadeFinishIds,...recognizablePlaces.userData.decoratedBuildingIds])});
    if(g?.userData.applied){scene.add(g);return g;}
   }catch(error){console.warn('점포 간판 로딩 실패 시 절차형 외관을 그대로 둡니다',error);}
   return null;

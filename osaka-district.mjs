@@ -443,7 +443,7 @@ export async function loadDistrictStationExit1({region,data,release,sampleGround
   return createMitejimaStationExit1({sampleGroundHeight});
  }catch(error){failures.push({path,error:String(error)});return null;}
 }
-export async function loadDistrictStoreSignage({region,data,release,sampleGroundHeight,failures,excludeOsmIds,excludeSurfaceIds,excludeBuildingIds}){
+export async function loadDistrictStoreSignage({region,data,release,sampleGroundHeight,failures,excludeOsmIds,excludeSurfaceIds,excludeBuildingIds,excludeStorefrontBuildingIds}){
  const dir={misenjima:'mitejima-store-signage',umeda:'umeda-store-signage',namba:'namba-store-signage'}[region];
  if(!dir)return null;
  const path='assets/namba-map/mitejima-store-signage/index.mjs';
@@ -453,7 +453,7 @@ export async function loadDistrictStoreSignage({region,data,release,sampleGround
   const [{signage}]=await Promise.all([import(`./assets/namba-map/${dir}/definition.mjs`)]);
   if(signage.region!==region)throw Error('점포 간판 정의 지역 불일치');
   const {createMitejimaStoreSignage}=await import('./assets/namba-map/mitejima-store-signage/index.mjs');
-    return createMitejimaStoreSignage({signage,sampleGroundHeight,excludeOsmIds,buildings:data.buildings,excludeSurfaceIds,excludeBuildingIds});
+    return createMitejimaStoreSignage({signage,sampleGroundHeight,excludeOsmIds,buildings:data.buildings,excludeSurfaceIds,excludeBuildingIds,excludeStorefrontBuildingIds});
  }catch(error){failures.push({path,error:String(error)});return null;}
 }
 export async function loadDistrictStreetFurniture({region,data,release,sampleGroundHeight,getListenerPosition,getNight,failures}){
@@ -536,12 +536,15 @@ export async function startDistrict({region,data,release}){
       ...(postOfficeSides?.userData.appliedSourceIds??[]),...(resonaFascia?.userData.applied?[resonaFascia.userData.sourceId]:[]),
       ...(maruhachiFrontage?.userData.appliedSourceIds??[]),...(donkiFrontage?.userData.appliedSourceIds??[]),
     ]);
+    const photoBuildingIds=Object.entries(officialAppearance?.stats.byBuilding??{})
+      .filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id);
     const storeSignage=await loadDistrictStoreSignage({region,data,release,sampleGroundHeight:walkableHeight,failures:appearanceFailures,
-      excludeSurfaceIds:protectedShopSurfaces,excludeBuildingIds:new Set(region==='umeda'?umedaDedicatedExteriors:[])});
+      excludeSurfaceIds:protectedShopSurfaces,excludeBuildingIds:new Set(region==='umeda'?umedaDedicatedExteriors:[]),
+      excludeStorefrontBuildingIds:new Set(photoBuildingIds)});
     if(storeSignage?.userData.applied){scene.add(storeSignage);storeSignage.userData.productionConnected=true;}
    const frontages=region==='umeda'?await createUmedaStreetFrontages(data,walkableHeight,{
     excludedBuildingIds:[
-     ...Object.entries(officialAppearance?.stats.byBuilding??{}).filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id),
+     ...photoBuildingIds,
      ...(storeSignage?.children??[]).map(mesh=>mesh.userData.buildingGmlId).filter(Boolean),
      ],surfaceMaterials:materials,namedOnly:true,
    }):null;
@@ -549,7 +552,7 @@ export async function startDistrict({region,data,release}){
     const blenderFacades=createBlenderFacades(data.buildings,{
      excludeBuildingIds:[
       ...(region==='umeda'?umedaDedicatedExteriors:[]),
-      ...Object.entries(officialAppearance?.stats.byBuilding??{}).filter(([,value])=>value.consumedSurfaces>0).map(([id])=>id),
+      ...photoBuildingIds,
      ],
      excludeSurfaceIds:[
       ...(postOfficeSides?.userData.appliedSourceIds??[]),

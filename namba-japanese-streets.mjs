@@ -25,7 +25,7 @@ function index(items){
  return lookup;
 }
 
-export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],surfaceMaterials={},detailedSignboards=false,blenderDetails=false,roadFrontagesOnly=false,namedOnly=false}={}){
+export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[],occupiedFrontages,surfaceMaterials={},detailedSignboards=false,blenderDetails=false,roadFrontagesOnly=false,namedOnly=false}={}){
  // 브라우저 중첩 setTimeout의 최소 지연을 피하면서 입력·화면 갱신에는 실행권을 양보해.
  const tick=()=>typeof globalThis.scheduler?.yield==='function'?globalThis.scheduler.yield():new Promise(r=>setTimeout(r,0));let yielded=0;
  const excluded=new Set(excludedBuildingIds);
@@ -80,8 +80,9 @@ export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[
  }
  for(const b of data.buildings){
   if(++yielded%64===0)await tick();
-  if(excluded.has(b.gmlId))continue;
-  if(!Number.isFinite(b.height?.meters)||b.height.meters<2.6)continue;
+   if(excluded.has(b.gmlId))continue;
+   if(!Number.isFinite(b.height?.meters)||b.height.meters<2.6)continue;
+   const reserved=occupiedFrontages?.get(b.gmlId);
   for(let i=1;i<b.points.length;i++){
    const a=b.points[i-1],c=b.points[i],len=Math.hypot(c[0]-a[0],c[1]-a[1]);if(len<2.05)continue;
    const ux=(c[0]-a[0])/len,uz=(c[1]-a[1])/len;
@@ -98,9 +99,14 @@ export async function createJapaneseStreets(data,heightAt,{excludedBuildingIds=[
    }
    if(!edgeFront)continue;
    const count=Math.max(1,Math.round(usable/6.2)),width=Math.min(7.2,usable/count);if(width<1.7)continue;
-   for(let s=0;s<count;s++){
-    const t=(s+.5)*usable/count-usable/2,x=mx+ux*t,z=mz+uz*t;
-    const y=heightAt(x,z),height=Math.min(b.height.meters,b.baseY+b.height.meters-y);if(!Number.isFinite(y)||height<2.6)continue;
+    for(let s=0;s<count;s++){
+     const t=(s+.5)*usable/count-usable/2,x=mx+ux*t,z=mz+uz*t;
+     if(reserved?.some(front=>{
+      const dx=x-front.x,dz=z-front.z;
+      return nx*front.nx+nz*front.nz>.96 && Math.abs(dx*nx+dz*nz)<.27
+        && Math.abs(dx*ux+dz*uz)<(width+front.width)/2;
+     }))continue;
+     const y=heightAt(x,z),height=Math.min(b.height.meters,b.baseY+b.height.meters-y);if(!Number.isFinite(y)||height<2.6)continue;
     const f={buildingId:b.gmlId,sourceEdge:i-1,segment:s,position:new THREE.Vector3(x,y,z),normal:new THREE.Vector3(nx,0,nz),width,height,compact:width<3||height<3.5,style:styles[(hash(b.gmlId)+s)%4]};
     if(!safeFace(f))continue;
     // 3.5m 미만의 골목은 실제 도로 연결이 있는 얕은 입면만 허용해.

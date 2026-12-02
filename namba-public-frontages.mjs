@@ -6,7 +6,14 @@ import {createJapaneseStreets} from './namba-japanese-streets.mjs';
 const bladeCopy=[['다방','喫茶'],['식사','食事処'],['잡화','雑貨'],['수리','修理']];
 
 export async function createPublicFrontages(data,heightAt,options={}){
- const root=await createJapaneseStreets(data,heightAt,{...options,detailedSignboards:true,blenderDetails:true});
+ const occupiedFrontages=new Map();
+ for(const mesh of options.storeSigns??[]){
+  const {buildingGmlId,storefrontSpan}=mesh.userData;
+  if(!storefrontSpan)continue;
+  if(!occupiedFrontages.has(buildingGmlId))occupiedFrontages.set(buildingGmlId,[]);
+  occupiedFrontages.get(buildingGmlId).push(storefrontSpan);
+ }
+ const root=await createJapaneseStreets(data,heightAt,{...options,occupiedFrontages,detailedSignboards:true,blenderDetails:true});
  const bladeLabels=[];
  for(const [i,front] of root.userData.frontages.entries()){
   const label=root.userData.labels[i];

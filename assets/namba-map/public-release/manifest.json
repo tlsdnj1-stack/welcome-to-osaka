@@ -1333,24 +1333,24 @@
       "source": "https://www.openstreetmap.org/api/0.6/way/1073078468/full"
     },
     {
-      "bytes": 1915,
+      "bytes": 2550,
       "license": "Project-authored documentation; ODbL-1.0 store-name attribution",
       "path": "assets/namba-map/mitejima-store-signage/README.md",
-      "sha256": "1fac91fbd951f10d76714784a92a1048c596ee5aae03061ad34af3ff4d2d45c7",
+      "sha256": "d3ebb6be4dddeb899e34123b071643549c5b6a457f8878a32f0a335c05ec4cd1",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 115323,
+      "bytes": 115701,
       "license": "Project-authored geometry; ODbL-1.0 store names derived from OpenStreetMap",
       "path": "assets/namba-map/mitejima-store-signage/definition.mjs",
-      "sha256": "8767a80cf7c51b91234358e90e7f5d206cd8459298479c134e80ffb81a69b0d6",
+      "sha256": "93990a0e0cbdea0dd23ce681e0038549e4a4b462bd429eae3acb6e5df389a88b",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
-      "bytes": 17859,
+      "bytes": 25347,
       "license": "Project-authored runtime; renders ODbL-1.0 store names and observed color families",
       "path": "assets/namba-map/mitejima-store-signage/index.mjs",
-      "sha256": "96f27a31678cb850758ee2763d03e74bd762d05e99e773cadcbb8d9cf6fd4246",
+      "sha256": "b82b474a0a375b650172690e6469110273fc1ecf681578f0bc17de190d0c0d74",
       "source": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -1808,10 +1808,10 @@
       "source": "https://plateau.mlit.go.jp/"
     },
     {
-      "bytes": 146183,
+      "bytes": 156929,
       "license": "Project-authored Blender geometry and procedural maps (MIT)",
       "path": "assets/namba-map/street-furniture/blender-kit-data.mjs",
-      "sha256": "dfb9d03e731b3212b6bacde2a838d5230307d97d299a748c4add9e37965b4028",
+      "sha256": "85161f7f1417d446f0274daffd3ac39acc016c6794b056a062ccd330e7b88c66",
       "source": "tools/build_osaka_street_kit.py"
     },
     {
@@ -2554,11 +2554,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 26625,
+      "bytes": 26914,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-japanese-streets.mjs",
       "permissionBasis": "",
-      "sha256": "79e53f0b474c7b6adf13e54e5b2bb0630b64ca7f226a396f7828d28de6c9e1de",
+      "sha256": "17f18117c88107f8c288068070bfc2309bb0bd7933c3ffaa2f6a626aea4d6a78",
       "source": "town-shop:project-created"
     },
     {
@@ -2658,11 +2658,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 19337,
+      "bytes": 19668,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public-frontages.mjs",
       "permissionBasis": "",
-      "sha256": "0af8b0c71bcb59dfec308835b96422cec72fda3a36d0baf72ac85b693bcb334f",
+      "sha256": "886e921912b48d3b148c3584464014a27140dfb2a11f0f268528cb1d75685349",
       "source": "town-shop:project-created"
     },
     {
@@ -2676,11 +2676,11 @@
     },
     {
       "authorizationLedger": "",
-      "bytes": 62909,
+      "bytes": 63181,
       "license": "Project-created; no blanket open-source license granted",
       "path": "namba-public.js",
       "permissionBasis": "",
-      "sha256": "449f57131a136dda902e508da55681f8f0b11bb4afa82b03167028c92197efa7",
+      "sha256": "2adaeda287d9ac4153695bb8e94324c293a94a16fea728c64c23a30f7529be21",
       "source": "town-shop:project-created"
     },
     {
@@ -2800,10 +2800,10 @@
       "source": "town-shop:project-created"
     },
     {
-      "bytes": 73607,
+      "bytes": 73678,
       "license": "Project-created; no blanket open-source license granted",
       "path": "osaka-district.mjs",
-      "sha256": "a67cc8e68de584245d7d3cc4f2f00621f3a458697d3b189b47714edaf4bd8137",
+      "sha256": "736859a94ef9ef6897684c7625c5401d41bd6a2382aa8aed2821f08fedc52fdb",
       "source": "Project-created independent region renderer; PLATEAU geometry preserved"
     },
     {
@@ -2829,8 +2829,8 @@
     "https://polyhaven.com/license",
     "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE"
   ],
-  "liveBuilding": "three-district-observed-frontages",
-  "liveRevision": "ba03d78bba95efcedc61e365d4c584f4cf00462d923aedb68b3c9e7f49c1f331",
+  "liveBuilding": "blender-storefront-construction",
+  "liveRevision": "965107008f28092001beb6d0df41163f4220fb3897f562732e3502eaf5244c1e",
   "notices": "PUBLIC-NOTICES.md",
   "title": "웰컴투 오사카 · 명소·사진 외관 적용본"
 }
